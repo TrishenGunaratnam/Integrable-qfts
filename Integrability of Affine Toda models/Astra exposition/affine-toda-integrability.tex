@@ -1,7 +1,7 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[margin=27mm,top=26mm,bottom=27mm]{geometry}
 \usepackage[T1]{fontenc}
-\usepackage{mathpazo,amsmath,amssymb,amsthm,mathtools,microtype,booktabs,xcolor}
+\usepackage{mathpazo,amsmath,amssymb,amsthm,mathtools,microtype,booktabs,xcolor,tcolorbox}
 \usepackage[hypertexnames=false,colorlinks=true,linkcolor=teal!60!black,citecolor=teal!60!black,urlcolor=teal!60!black]{hyperref}
 \definecolor{ink}{RGB}{23,68,81}
 \usepackage{fancyhdr}
@@ -49,12 +49,22 @@
 
 \hypersetup{pdftitle={Real and imaginary affine Toda fields},pdfauthor={Blume research notes},bookmarksnumbered=true}
 \thispagestyle{plain}
+\begingroup
+\renewcommand{\thefootnote}{\fnsymbol{footnote}}%
+\begin{tcolorbox}[colback=ink!4,colframe=ink,boxrule=0.6pt,leftrule=3pt,arc=2pt,left=10pt,right=10pt,top=6pt,bottom=6pt]
+\small Prompted by Trishen S. Gunaratnam\footnotemark[1] using GPT 6.3 Astra using a personal pro account.
+\end{tcolorbox}
+\footnotetext[1]{University College London (UCL), \texttt{trishen.gunaratnam@ucl.ac.uk}.}%
+\endgroup
+\vspace{3mm}
 \noindent{\color{ink}\small\textsc{Blume\quad /\quad Mathematical physics\hfill 13 December 2026}}
-\par\vspace{8mm}
+\par\vspace{5mm}
 {\noindent\color{ink}\Huge Real and imaginary affine Toda fields\par}
-\vspace{5mm}
+\vspace{4mm}
 {\noindent\large Local integrability, plane limits and exponential one-point functions\par}
-\vspace{7mm}
+\vspace{4.5mm}
+{\noindent\normalsize\itshape\color{ink}Dedicated to Michael Aizenman, J\"urg Fr\"ohlich, Antti Kupiainen, and Tom Spencer\par}
+\vspace{5mm}
 \noindent\textbf{Abstract.}
 We study the interactions attached to all indecomposable
 symmetrizable affine Cartan matrices, including the twisted

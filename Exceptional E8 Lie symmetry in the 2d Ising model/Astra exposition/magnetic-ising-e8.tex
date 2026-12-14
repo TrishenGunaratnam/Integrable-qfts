@@ -5,6 +5,7 @@
 \definecolor{pine}{HTML}{104854}
 \definecolor{rust}{HTML}{A24327}
 \definecolor{slate}{HTML}{425661}
+\usepackage{tcolorbox}
 \usepackage[colorlinks=true,allcolors=pine,bookmarksnumbered=true,pdftitle={Magnetic Ising and the E8 conjecture},pdfsubject={Collected proof and critical review}]{hyperref}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\color{pine}\textsc{Blume \quad / \quad Magnetic Ising}}
@@ -69,15 +70,25 @@
 \begin{document}
 
 \thispagestyle{empty}\pdfbookmark[0]{Magnetic Ising and the E8 conjecture}{title28}
+\begingroup
+\renewcommand{\thefootnote}{\fnsymbol{footnote}}%
+\begin{tcolorbox}[colback=pine!4,colframe=pine,boxrule=0.6pt,leftrule=3pt,arc=2pt,left=10pt,right=10pt,top=6pt,bottom=6pt]
+\small Prompted by Trishen S. Gunaratnam\footnotemark[1] using GPT 6.3 Astra using a personal pro account.
+\end{tcolorbox}
+\footnotetext[1]{University College London (UCL), \texttt{trishen.gunaratnam@ucl.ac.uk}.}%
+\endgroup
+\vspace{3mm}
 \noindent{\small\color{pine}\textsc{Blume\quad / \quad Mathematical physics}\hfill 14 December 2026}\Blbar
-\vspace{9mm}
-\noindent{\fontsize{33}{39}\selectfont\bfseries Magnetic Ising and the\\[2mm]$E_8$ conjecture\par}
 \vspace{5mm}
+\noindent{\fontsize{33}{39}\selectfont\bfseries Magnetic Ising and the\\[2mm]$E_8$ conjecture\par}
+\vspace{4mm}
 \noindent{\Large\color{rust}Spectrum, local currents and the affine Toda restriction\par}
-\vspace{8mm}
+\vspace{4mm}
+\noindent{\normalsize\itshape\color{slate}Dedicated to Michael Aizenman, J\"urg Fr\"ohlich, Antti Kupiainen, and Tom Spencer\par}
+\vspace{5mm}
 \begin{center}\Blgraph\par\smallskip
 {\small\color{slate}The nodes are numbered by increasing particle mass.}\end{center}
-\vspace{8mm}
+\vspace{5mm}
 \Blname{Abstract}
 \noindent Start with the ordinary square Ising model in a magnetic
 field at its critical temperature. The proposed proof compares

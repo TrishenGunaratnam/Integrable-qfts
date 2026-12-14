@@ -26,7 +26,7 @@
   urlcolor=accent,
   bookmarksnumbered=true,
   pdftitle={Spectrum of Sinh-Gordon and Sine-Gordon on the infinite cylinder},
-  pdfauthor={Trishen S. Gunaratnam}
+  pdfauthor={}
 ]{hyperref}
 \usepackage{bookmark}
 \pdfstringdefDisableCommands{\def\quad{ }\def\qquad{ }}
@@ -180,6 +180,8 @@
 % ==============================================================================
 \thispagestyle{plain}
 
+\begingroup
+\renewcommand{\thefootnote}{\fnsymbol{footnote}}%
 \begin{tcolorbox}[
   colback=softbg,
   colframe=accent,
@@ -192,11 +194,13 @@
   bottom=6pt
 ]
   \small\color{ink}
-  Prompted by Trishen S. Gunaratnam using GPT 6.3 Astra using a personal pro account.
+  Prompted by Trishen S. Gunaratnam\footnotemark[1] using GPT 6.3 Astra using a personal pro account.
   Manuscript written by Gemini 4 Neon swarm using a Google Antigravity for Scientists subscription.
 \end{tcolorbox}
+\footnotetext[1]{University College London (UCL), \texttt{trishen.gunaratnam@ucl.ac.uk}.}%
+\endgroup
 
-\vspace{8mm}
+\vspace{7mm}
 
 \begin{center}
   {\LARGE\bfseries\color{ink}
@@ -205,9 +209,9 @@
   \vspace{3.5mm}
   {\large\itshape\color{accent}
     Baxter eigenvalues, thermal determinants, and the identification of the Hamiltonian\par}
-  \vspace{5.5mm}
-  {\normalsize\bfseries\color{ink} Trishen S. Gunaratnam}\\[2pt]
-  {\small\color{ink!85!black} University College London (UCL) \quad {\color{accent}$\bullet$} \quad \texttt{trishen.gunaratnam@ucl.ac.uk}\par}
+  \vspace{5mm}
+  {\normalsize\itshape\color{ink}
+    Dedicated to Michael Aizenman, J\"urg Fr\"ohlich, Antti Kupiainen, and Tom Spencer\par}
 \end{center}
 
 \vspace{5mm}

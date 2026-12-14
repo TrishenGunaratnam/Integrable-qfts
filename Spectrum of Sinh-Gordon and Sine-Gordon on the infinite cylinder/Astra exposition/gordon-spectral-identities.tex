@@ -1,7 +1,7 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[margin=26mm,top=27mm,bottom=27mm]{geometry}
 \usepackage[T1]{fontenc}
-\usepackage{mathpazo,amsmath,amssymb,amsthm,mathtools,microtype,booktabs,xcolor,fancyhdr}
+\usepackage{mathpazo,amsmath,amssymb,amsthm,mathtools,microtype,booktabs,xcolor,fancyhdr,tcolorbox}
 \definecolor{ink}{RGB}{20,68,84}
 \usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,pdftitle={Finite-volume spectra of the Gordon models}]{hyperref}
 \pagestyle{fancy}\fancyhf{}\setlength{\headheight}{15pt}
@@ -26,13 +26,23 @@
 \newcommand{\secondcontents}{\clearpage\noindent{\Large\color{ink}\bfseries Contents continued}\par\medskip}
 \begin{document}
 \thispagestyle{plain}
+\begingroup
+\renewcommand{\thefootnote}{\fnsymbol{footnote}}%
+\begin{tcolorbox}[colback=ink!4,colframe=ink,boxrule=0.6pt,leftrule=3pt,arc=2pt,left=10pt,right=10pt,top=6pt,bottom=6pt]
+\small Prompted by Trishen S. Gunaratnam\footnotemark[1] using GPT 6.3 Astra using a personal pro account.
+\end{tcolorbox}
+\footnotetext[1]{University College London (UCL), \texttt{trishen.gunaratnam@ucl.ac.uk}.}%
+\endgroup
+\vspace{3mm}
 \noindent{\small\color{ink}\textsc{Research draft for verification \quad $\cdot$ \quad 13 December 2026}}
-\par\vspace{8mm}
+\par\vspace{5mm}
 \noindent{\huge\color{ink}The spectrum on an infinite cylinder\\[4pt]
 in sinh-Gordon and sine-Gordon theory\par}
-\vspace{4mm}
+\vspace{3.5mm}
 \noindent{\large Baxter eigenvalues and the identification of the Hamiltonian\par}
-\vspace{5mm}
+\vspace{4mm}
+\noindent{\normalsize\itshape\color{ink}Dedicated to Michael Aizenman, J\"urg Fr\"ohlich, Antti Kupiainen, and Tom Spencer\par}
+\vspace{4.5mm}
 \noindent\textbf{Abstract.}
 We give a proof of the sinh-Gordon energy and multiplicity formulas
 on a circle of arbitrary circumference in the subcritical range.
