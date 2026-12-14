@@ -1,6 +1,6 @@
 # Integrable QFTs
 
-Research manuscripts on integrable two-dimensional Euclidean quantum field theories and statistical mechanics, produced via GPT 6.3 Astra Ultra proof generation, Gemini 4 Neon xHigh mathematical exposition and audit, and iterative read-only independent verification passes.
+This repository contains proofs of four important problems in two-dimensional integrable quantum field theory by GPT 6.3 Astra. The most important of these is Zamolodchikov's conjecture on the emergence of exceptional E8 symmetry in the Ising model. There is also a report, centaur.pdf, which documents in full the experiment. 
 
 > **Verification note:** These manuscripts have been audited in natural language across multiple adversarial review cycles, but have not yet been formally verified in Lean. Formalization contributions are warmly welcomed.
 
