@@ -1,0 +1,2872 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=27mm,bottom=27mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo,amsmath,amssymb,amsthm,mathtools,microtype,booktabs,xcolor,fancyhdr}
+\definecolor{ink}{RGB}{20,68,84}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,pdftitle={The sinh-Gordon Wronskian and Claim 3}]{hyperref}
+\pagestyle{fancy}\fancyhf{}\setlength{\headheight}{15pt}
+\fancyhead[L]{\small\color{ink}The sinh-Gordon Wronskian and Claim 3}
+\fancyhead[R]{\small\color{ink}Research draft\quad\thepage}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Wick}[2]{\mathopen{:}#1\mathclose{:}_{#2}}
+\setlength{\emergencystretch}{1.5em}
+\setcounter{tocdepth}{1}\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+\newcommand{\topicgroup}[1]{\par\addvspace{9pt}\noindent{\color{ink}\bfseries #1}\par\nobreak\smallskip}
+\newcommand{\secondcontents}{\clearpage\noindent{\Large\color{ink}\bfseries Contents continued}\par\medskip}
+
+\begin{document}
+\thispagestyle{plain}
+\noindent{\small\color{ink}\textsc{Research draft for verification \quad $\cdot$ \quad 13 December 2026}}
+\par\vspace{8mm}
+\noindent{\huge\color{ink}The sinh-Gordon Wronskian\\[3pt]
+and Teschner's Claim 3\par}
+\vspace{3mm}
+\noindent{\large Classification of the entire scalar solutions\par}
+\vspace{6mm}
+\noindent
+For $r>0$, $0<a\le\pi/2$, put $H=\pi/2$, $d=H-a$ and $s=\sin a$.
+We consider complex entire functions satisfying
+\[
+ Q(z+\ii H)Q(z-\ii H)-Q(z+\ii d)Q(z-\ii d)=1,
+ \qquad
+ \log Q(z)\sim-\frac{r\cosh z}{2s}.
+\]
+The asymptotic is required as $|\operatorname{Re}z|\to\infty$
+\emph{uniformly} in $|\operatorname{Im}z|<H$, with a logarithm
+on each tail. The exact quantifier matters.
+\par\medskip
+\noindent\textbf{Main result.}
+Theorems~\ref{thm:g7-classification} and~\ref{thm:g7-endpoint}
+give one solution up to sign for every finite nondecreasing
+integer tuple, including the empty tuple. Reality and simplicity
+of all physical-strip zeros follow from the hypotheses. The
+proof excludes infinitesimal deformations by a sign integral,
+continues through potential collisions using contour moments,
+and bounds zeros along each connected component. With the
+asymptotic imposed only on strictly smaller strips,
+Theorem~\ref{thm:g7-all-data} instead gives a continuum of
+additional solutions even with all vacuum coefficients fixed.
+\par\medskip
+\noindent\textbf{Scope.}
+This note treats the scalar side of the journal's
+Claim~3 \cite[p.~411]{T}, numbered Claim~4 in the revised
+preprint \cite[Sec.~3.2]{Tv}.
+It uses no spectral theorem for a quantum field theory. Identifying
+the labels with a complete family of Hamiltonian eigenlines is
+a separate input. Section~\ref{sec:g7-heat} proves the operator
+identities on the space of labels after heat regularization.
+No critical Hamiltonian is asserted here.
+\par\bigskip
+\begingroup\small
+\makeatletter
+\renewcommand*\l@section{\@dottedtocline{1}{0em}{2.2em}}
+\makeatother
+\tableofcontents
+\endgroup
+\clearpage
+\section{Real quantization and the integer labels}\label{sec:setup}
+Time ranges over $\R$ and space has circumference $L>0$.
+Use the rapidity $z=\pi u/(2\delta)$ of \cite{T}. In the
+subcritical sinh-Gordon convention take
+\[
+ 0<b^2<1,\qquad a=\frac{\pi b^2}{1+b^2},\qquad
+ s=\sin a,\qquad r=mL>0 .
+\]
+Here $m>0$ is a parameter in the proposed energies.
+We treat the endpoint separately in Section~\ref{sec:g7-endpoint}.
+
+\subsection{Real roots and energy}
+We follow the published version of \cite[pp.~404--405]{T}. Write
+\[
+ S(x)=\frac{\sinh x-\ii s}{\sinh x+\ii s},\qquad
+ \sigma(x)=\frac{2s\cosh x}{\sinh^2 x+s^2},\qquad K_s(x)=\frac{\sigma(x)}{2\pi},
+\]
+\[
+ f_s(x)=\frac{\cosh x-s}{\cosh x+s},\qquad
+ A_s(x)=(\log f_s)'(x)=\frac{2s\sinh x}{\cosh^2x-s^2}.
+\]
+Let $k_1\le\cdots\le k_M$ be integers, possibly repeated. We seek
+$t_1<\cdots<t_M$, with $\ell=\log(1+Y)$ a bounded real function. Write
+$\dd\nu(x)=\dd x/(2\pi)$, and use Lebesgue measure in $K_s*\ell$.
+The equations and proposed energy are
+\begin{align}
+ \log Y(x)&=-r\cosh x+\sum_j\log f_s(x-t_j)+(K_s*\ell)(x),\tag{I}\\
+ r\sinh t_i+\sum_{j\ne i}\arg S(t_i-t_j)+\Phi_i(t)&=2\pi k_i,\qquad
+ \Phi_i(t)=\int_{\R} A_s(t_i-x)\ell(x)\,\dd\nu(x),\tag{B}\\
+ E^{\rm T}_k&=m\sum_j\cosh t_j-m\int_{\R}\cosh x\,\ell(x)\,\dd\nu(x).
+ \tag{E}\label{eq:ET}
+\end{align}
+In (E) the coefficient of the Lebesgue integral is $m/(2\pi)$
+as in the journal. The preprint \cite[Eq.~(1.3)]{Tv} prints a
+different coefficient. We take the principal argument at $x\ne0$,
+\[
+ \arg S(x)=-2\arctan(s/\sinh x)=\delta(x)-\pi\operatorname{sgn}(x),
+ \qquad \delta(x)=2\arctan(\sinh x/s).
+\]
+The smooth form of (B) on this chamber is
+\[
+ F_i(t):=r\sinh t_i+\sum_{j\ne i}\delta(t_i-t_j)+\Phi_i(t)
+ =2\pi I_i,\qquad I_i=k_i+i-(M+1)/2.
+\]
+This lift specifies the labeling in our results. Dropping the shift
+while changing the phase would alter the repeated-label problem.
+
+\subsection{The bounded integral equation for prescribed real roots}
+For each $t\in\R^M$ the map of (I) on $\ell$ preserves the interval
+$[0,B_r]$ where $B_r=-\log(1-e^{-r})$. In fact $K_s$ has mass one,
+as seen by substituting $\sinh x$. The derivative of
+$\log(1+e^u)$ on the relevant arguments is at most $e^{-r}$.
+Taking a supremum in (I) puts every bounded solution in the interval.
+This proves uniqueness and
+$\ell(x)\le e^{B_r-r\cosh x}$.
+
+We also record the momentum identity for a solution of (I), (B). Put $\mathcal K=K_s*$.
+Integrate $\ell(\log Y)'$ against $\nu$. Its integral vanishes by
+taking a primitive in $\log Y$, and
+$\langle\ell,\mathcal K\ell'\rangle=0$ by symmetry.
+Consequently $\sum_i\Phi_i=-r\int\sinh x\,\ell(x)\,\dd\nu(x)$, giving
+\[
+ m\sum_i\sinh t_i-m\int\sinh x\,\ell(x)\,\dd\nu(x)
+ =\frac{2\pi}L\sum_i k_i.
+\]
+
+\section{From real rapidities to entire Baxter functions}
+\label{sec:entire-baxter}
+
+We work in the rapidity variable $z$, with $0<a<\pi/2$,
+$s=\sin a$, $d=\pi/2-a$ and $p=\pi-a$. The closed physical strip is
+$|\operatorname{Im}z|\leq\pi/2$. For a tuple $t$ of distinct real rapidities put
+\[
+  G_t(x)=\prod_j f_s(x-t_j),\qquad
+  P_t(z)=\prod_j\tanh\frac{z-t_j}{2},\qquad
+  \mathcal C h(z)=\int_{\R}\frac{h(x)}{2\pi\cosh(z-x)}\,\dd x .
+\]
+The integral initially defines a holomorphic function in the open strip.
+The following result concerns the scalar equations in \cite[Sec.~3.2]{Tv}.
+
+\begin{theorem}\label{thm:entire-baxter}
+Suppose $\ell=\log(1+Y)$ solves (I) in the bounded real class for $t$.
+Then
+\begin{equation}\label{eq:baxter-first-strip}
+ Q(z)=P_t(z)\exp\left(-\frac{r\cosh z}{2s}+\mathcal C\ell(z)\right)
+\end{equation}
+extends to an entire function satisfying
+\begin{equation}\label{eq:baxter-wronskian}
+ Q(z+\ii\pi/2)Q(z-\ii\pi/2)-Q(z+\ii d)Q(z-\ii d)=1
+\end{equation}
+if and only if the quantization equations (B) hold for some integers.
+In this case there is an entire $\ii p$-periodic $T$ with
+\[
+ T(z)Q(z)=Q(z+\ii a)+Q(z-\ii a).
+\]
+The zeros of $Q$ in the closed physical strip are precisely the $t_j$.
+
+Conversely, consider entire solutions of \eqref{eq:baxter-wronskian}
+real on $\R$, with finitely many zeros in the closed physical strip,
+all real and simple. Assume, uniformly for $|y|\leq\pi/2$, that
+\begin{equation}\label{eq:closed-strip-bound}
+ \log|Q(x+\ii y)|+\frac{r\cosh x\cos y}{2s}
+     =o(e^{|x|})\qquad (|x|\to\infty).
+\end{equation}
+Modulo an overall sign, these functions correspond bijectively to the
+distinct-root solutions of (I), (B), modulo permutations.
+\end{theorem}
+
+\begin{proof}
+The bounded solution $\ell$ is smooth and decreases faster than exponentially
+at both ends, as follows from
+$Y=e^{-r\cosh x}G_t\exp(K_s*\ell)$.
+For real $u$ one has
+\begin{align*}
+ \frac{1}{2\pi}\left(\frac1{\cosh(u+\ii d)}+
+                     \frac1{\cosh(u-\ii d)}\right)&=K_s(u),\\
+ \tanh\frac{u+\ii d}{2}\tanh\frac{u-\ii d}{2}&=f_s(u).
+\end{align*}
+Consequently $Q(x+\ii d)Q(x-\ii d)=Y(x)$. For $|y|<\pi/2$ the sum
+of the two kernels of $\mathcal C$ at heights $\pm y$ is
+\[
+  \frac{\cos y\cosh u}{\pi(\sinh^2 u+\cos^2 y)}.
+\]
+This is an approximate identity as $y\uparrow\pi/2$, by the substitution
+$v=\sinh u$. The individual boundary values exist continuously, by
+subtracting $\ell(x)$ near the Cauchy singularity of the kernel.
+The factors in $P_t$ have modulus one on the boundaries.
+Thus $|Q(x+\ii\pi/2)|^2=e^{\ell(x)}=1+Y(x)$, proving the
+Wronskian on the real line. The same kernel bound gives
+\eqref{eq:closed-strip-bound}.
+
+For $\pi/2<\operatorname{Im}w<\pi$ set
+\[
+ Q(w)=\frac{1+Q(w-\ii a)Q(w-\ii p)}{Q(w-\ii\pi)} .
+\]
+The denominator has no zeros there. The formula first applies in a band
+of width $a$, and then successively up to height $\pi$. The boundary
+identity just proved gives continuous matching at height $\pi/2$, hence
+holomorphic gluing by Morera's theorem. Reflection gives the lower
+extension. The Wronskian now holds wherever all four arguments lie in
+$|\operatorname{Im}z|<\pi$.
+
+Direct division in \eqref{eq:baxter-first-strip} gives
+\begin{equation}\label{eq:baxter-root-phase}
+ \frac{Q(t_j+\ii a)}{Q(t_j-\ii a)}
+ =-\exp\left[-\ii\left(r\sinh t_j+\Phi_j+
+                \sum_{k\ne j}\arg S(t_j-t_k)\right)\right].
+\end{equation}
+Indeed the difference of the shifted reciprocal cosines is $-\ii A_s(u)$,
+and the ratio of the shifted hyperbolic tangents is $1/S(u)$.
+The minus sign is the factor at $u=0$.
+If $Q$ is entire and satisfies \eqref{eq:baxter-wronskian}, that identity
+at $z=t_j-\ii\pi/2$ and $z=t_j-\ii d$ gives
+$Q(t_j-\ii a)Q(t_j-\ii p)=-1$ and
+$Q(t_j+\ii a)Q(t_j-\ii p)=1$. This proves necessity.
+
+For sufficiency define $T$ by the indicated quotient on
+$|\operatorname{Im}z|<p$. It is meromorphic there and holomorphic on
+$|\operatorname{Im}z|<\pi/2$ by \eqref{eq:baxter-root-phase},
+(B), and simplicity of the roots. Subtract the two identities
+\[
+ Q(z+\ii\pi)Q(z)-Q(z+\ii a)Q(z+\ii p)=1,\qquad
+ Q(z+\ii p)Q(z-\ii a)-Q(z)Q(z+\ii(p-a))=1 .
+\]
+This gives $T(z+\ii p)=T(z)$ meromorphically for
+$-p<\operatorname{Im}z<0$. Since $p/2<\pi/2$, periodic continuation
+from the central band removes all remaining poles and gives an entire $T$.
+The linear recurrence for $Q$ now continues it to the whole plane in
+steps of size $a$. The Wronskian persists by analytic continuation.
+
+Finally, suppose $Q$ satisfies the converse hypotheses. Put
+$\ell(x)=\log(1+|Q(x+\ii d)|^2)$, which is smooth and rapidly decreasing
+by \eqref{eq:closed-strip-bound}. Divide $Q$ by the right side of
+\eqref{eq:baxter-first-strip} formed with its own zeros and this $\ell$.
+The log modulus of the quotient is harmonic, vanishes on both boundaries
+by the Wronskian, and is $o(e^{|x|})$ uniformly on the closed strip.
+It is identically zero. Indeed, in the rectangle $|x|<R$, $|y|<\pi/2$,
+the harmonic measure of the vertical sides at any fixed interior point
+is $O(e^{-R})$ by separation of variables. The expansion of their
+boundary value $1$ uses the modes
+$4(-1)^n\cos((2n+1)y)/(\pi(2n+1))$, each multiplied by
+$\cosh((2n+1)x)/\cosh((2n+1)R)$.
+The quotient is therefore a constant of modulus one, real by reflection.
+The first two product identities yield (I), and the necessity argument
+gives (B).
+\end{proof}
+
+The energy can be read from this normalized scalar solution. Define
+\[
+ b_\pm=\lim_{x\to\infty}e^x\left(\log|Q(\pm x)|+
+                      \frac{r\cosh x}{2s}\right).
+\]
+Expanding the finite product in \eqref{eq:baxter-first-strip} and using
+dominated convergence in the integral gives
+$b_\pm=-2(\sum_j e^{\pm t_j}-\int e^{\pm u}\ell(u)\,\dd\nu(u))$.
+Thus $E_k^{\rm T}=-m(b_++b_-)/4$.
+
+\section{What the Baxter asymptotics control at the two edges}
+\label{sec:g7-strip}
+
+For the sinh-Gordon equation use $H=\pi/2$, $0<a<H$,
+$d=H-a$, $p=\pi-a$, $s=\sin a$, $r=mL>0$, and set
+\[
+             A(z)=\frac{r\cosh z}{2s}.
+\]
+In the variable $z=\pi u/(2\delta)$ of
+\cite[Definition 3]{T}, condition (Q2) concerns the leading
+term $-A(z)$ of $\log Q(z)$ as $|\operatorname{Re}z|\to\infty$
+with $|\operatorname{Im}z|<H$. A logarithm at each end is
+understood on a zero-free tail. We distinguish the following
+quantifiers.
+\begin{itemize}
+\item A uniform limit on the open strip uses one threshold
+for $|x|$ for all $|y|<H$, where $z=x+\ii y$.
+\item A limit locally uniform in height uses a threshold for
+each $|y|\le H-\eta$, with $\eta>0$ fixed first.
+\end{itemize}
+Here the error is measured relative to $e^{|x|}$, equivalently
+to $|A(z)|$ on the tails. A uniform open-strip limit implies
+\eqref{eq:closed-strip-bound} by continuity. The converse for
+entire Wronskian solutions follows below. The weaker quantifier
+allows additional solutions, even real ones with no strip
+zeros. In particular, one must specify the uniformity when
+using the asymptotic condition to select states.
+
+\subsection{Finite divisors and a possible additional function}
+
+We first impose only the locally uniform log-modulus condition
+\begin{equation}\label{eq:g7-substrip}
+  \sup_{|y|\le H-\eta}
+   \big|\log|Q(x+\ii y)|+\operatorname{Re} A(x+\ii y)\big|
+                 =o(e^{|x|})\qquad(0<\eta<H).
+\end{equation}
+All assertions in the next theorem allow complex solutions.
+
+\begin{theorem}\label{thm:g7-strip}
+Suppose $Q$ is entire and satisfies
+\eqref{eq:baxter-wronskian} and \eqref{eq:g7-substrip}.
+There are only finitely many zeros in the closed physical
+strip. Write $Z$ for the interior zeros and $Z_e$ for the
+zeros on the two edges, with multiplicities, and put
+\[
+ P(z)=\prod_{w\in Z}\tanh\frac{z-w}{2},\qquad
+ W(z)=\prod_{w\in Z_e}(z-w),\qquad
+ F(z)=1+Q(z+\ii d)Q(z-\ii d).
+\]
+Choose a continuous logarithm
+\[
+       \ell(x)=\log\frac{F(x)}{W(x+\ii H)W(x-\ii H)}
+\]
+after the indicated removals. Then on the closed strip
+\begin{equation}\label{eq:g7-factorization}
+ Q(z)=\pm P(z)W(z)\exp\big(-A(z)+\mathcal C\ell(z)+h(z)\big)
+\end{equation}
+for a unique entire $h$ with $h(z+\ii\pi)=-h(z)$.
+Here $\mathcal C$ is the transform in
+Section~\ref{sec:entire-baxter}. The function $h$ is
+$o(e^{|x|})$ locally uniformly in height on $|y|<H$.
+The following conditions are equivalent.
+\begin{enumerate}
+\item $h=0$.
+\item The complex asymptotic (Q2) holds uniformly on the
+open strip.
+\item The closed log-modulus estimate
+\eqref{eq:closed-strip-bound} holds.
+\item For some $C<\infty$,
+$\log^+|Q(x+\ii y)|\le C e^{C|x|}$ on $|y|\le H$.
+\end{enumerate}
+If $Q$ is real on the real axis then $Z_e$ is empty,
+$\ell$ can be chosen real and $h$ is real on the real axis.
+\end{theorem}
+
+\begin{proof}
+For $|\operatorname{Im}z|\le a/2$ we have, uniformly as
+$|x|\to\infty$,
+\begin{equation}\label{eq:g7-collar}
+ Q(z+\ii H)Q(z-\ii H)=F(z)=1+O(\exp(-c e^{|x|}))
+\end{equation}
+for some $c>0$. Indeed $|\operatorname{Im}(z\pm\ii d)|\le
+H-a/2$ and $A(z+\ii d)+A(z-\ii d)=r\cosh z$.
+Thus both edges, including collars of width $a/2$ on
+either side, have zero-free tails. The rest of the strip
+has zero-free tails by \eqref{eq:g7-substrip}. Compactness
+proves finiteness. On the real axis every vanishing order
+of $F$ is the sum of the two orders at the corresponding
+edge points. The quotient defining $\ell$ is therefore
+nonzero and analytic near the real axis. It has a smooth
+logarithm there. On the tails
+\[
+   |\ell(x)|\le C(1+\log(2+|x|)),\qquad
+   |\ell'(x)|\le C
+\]
+by the polynomial factors and the differentiated estimate
+\eqref{eq:g7-collar} on a smaller collar. More precisely, if
+$e=|Z_e|$, on each tail we have
+\[
+       \ell(x)=-2e\log|x|+2\pi\ii m_\pm+O(1/|x|)
+                    \qquad(x\to\pm\infty)
+\]
+for integers $m_\pm$ which may be different. This follows
+from $F(x)=1+o(1/|x|)$ and the monic polynomial of degree
+$2e$ in the denominator. We need no agreement of the two
+logarithm determinations at infinity.
+
+In particular $\mathcal C\ell$ has continuous boundary
+values, their sum is $\ell$, and the transform is
+$O(1+\log(2+|x|))$ throughout the closed strip. To see this,
+subtract $\ell(x)$ from the integrand, using
+$\mathcal C1=1/2$. The difference at $x+u$ is $O(|u|)$
+and $|\cosh(u+\ii y)|\ge|\sinh u|$, so dominated convergence
+gives the boundary values. The two remaining kernels cancel
+in their sum there. Each factor of $P$ has product one
+at points $x\pm\ii H$, by the elementary identity for
+the two shifted hyperbolic tangents.
+
+The quotient $Q/(PW)$ is holomorphic and nonzero near
+every point of the closed strip. Its logarithm on the
+interior extends locally to the boundaries. Put
+\[
+           h_0=\log(Q/(PW))+A-\mathcal C\ell .
+\]
+The sum $h_0(x+\ii H)+h_0(x-\ii H)$ is a constant in
+$2\pi\ii\Z$ by continuity and the Wronskian. Subtract half
+this constant to obtain $h$. The boundary values now
+match under antiperiodic extension, which is entire by
+Morera's theorem. The two logarithms were chosen continuously
+on connected sets. A change by $2\pi\ii l$ in $\log(Q/(PW))$
+and by $2\pi\ii j$ in $\ell$ adds $2\pi\ii l-\pi\ii j$
+to $h_0$ since $\mathcal C1=1/2$. Subtracting half the new
+boundary sum cancels this constant exactly. Equivalently
+any two such $h$ differ by a constant and antiperiodicity
+makes it zero. The real part of $h$ has the bound
+\eqref{eq:g7-substrip} with the driving term removed.
+Interior harmonic gradient estimates on disks of fixed
+radius give $|h'|=o(e^{|x|})$ on each smaller substrip.
+Integration along the real axis and then vertically gives
+the asserted complex bound for $h$.
+
+When $h=0$, the log of each factor of $P$ is bounded on
+each tail with a suitable branch, and $\log W$ grows at
+most logarithmically. The estimates above prove the
+uniform complex asymptotic. The next two implications
+follow by continuity and the growth of $A$. For the last
+implication let $u=\operatorname{Re}h$. It is harmonic,
+antiperiodic and bounded above by $C_1e^{C_1|x|}$ on the
+closed strip by the fourth condition.
+On each of the two edges the corresponding lower bound
+follows from the upper bound on the opposite edge.
+
+Here are details that extend this lower bound into the
+strip. Work on an inward half-disk centered at $x+\ii H$
+or $x-\ii H$, of a fixed radius smaller than $H/2$.
+The function $v=B_x-u$ is nonnegative there for
+$B_x=C_2 e^{C_2|x|}$ sufficiently large. On its diameter
+$v\le 2B_x$ by the two edge bounds. At the point halfway
+along the inward normal radius we also have $v\le 2B_x$
+by the substrip bound. These facts imply $v\le C B_x$
+on the concentric half-disk of half the radius. Indeed
+rescale to the upper unit half-disk and decompose $v$
+into the two nonnegative harmonic extensions of its data
+on the diameter and on the arc separately. The diameter
+term is bounded by $2B_x$. The arc term is given by the
+difference of the two Poisson kernels at conjugate points
+of the unit circle, by odd reflection. Up to a common
+constant its kernel at $\zeta$ is
+\[
+ \frac{(1-|\zeta|^2)\,4\operatorname{Im}\zeta\,\sin t}
+      {|\zeta-e^{\ii t}|^2|\zeta-e^{-\ii t}|^2},
+                 \qquad 0<t<\pi .
+\]
+For $|\zeta|\le1/2$ this is bounded by a constant times
+the kernel at $\ii/2$. This proves the asserted estimate.
+
+Consequently $|u|\le C_3 e^{C_3|x|}$ on the whole plane
+by the substrip bound and antiperiodicity. Harmonic gradient
+estimates, followed by integration as above, give the same
+kind of bound for $h$. Its $2\pi\ii$-periodicity writes
+$h(z)=D(e^z)$ with $D$ holomorphic on $\C^*$. The bound
+gives at most poles at zero and infinity, so $D$ is a
+Laurent polynomial. The estimate on the real axis at both
+ends allows only a constant, which is zero by
+antiperiodicity. Finally for real $Q$ we have
+$F(x)=1+|Q(x+\ii d)|^2>0$, hence no edge zeros. The
+interior factors are real in product on the axis, and
+the real logarithm for $\ell$ makes $h$ real by
+conjugation and uniqueness.
+\end{proof}
+
+\begin{cor}\label{cor:g7-transfer-growth}
+For the $Q$ of Theorem~\ref{thm:g7-strip} the transfer
+\[
+          T(z)=\frac{Q(z+\ii a)+Q(z-\ii a)}{Q(z)}
+\]
+is entire and $\ii p$-periodic. The four conditions there
+are also equivalent to
+$\log^+|T(x+\ii y)|\le C e^{C|x|}$ on a full period.
+\end{cor}
+\begin{proof}
+The Wronskian gives the identity
+\[
+ T(z)=Q(z+\ii\pi)Q(z-\ii a)-Q(z+\ii(p-a))Q(z+\ii a).
+\]
+Indeed multiply the right side by $Q(z)$ and use the
+Wronskian twice. The identity and periodicity also follow
+by eliminating the common factors from the two shifted
+Wronskians of Section~\ref{sec:entire-baxter}. If $T$ has
+the stated bound, set $\varepsilon=\min(a/2,H-a)$. On
+$H-\varepsilon<y\le H$ the recurrence
+\[
+       Q(z)=T(z-\ii a)Q(z-\ii a)-Q(z-2\ii a)
+\]
+gives the upper growth bound for $Q$, since both shifted
+arguments lie in a fixed smaller substrip. Use the opposite
+shifts at the lower edge.
+Conversely with the closed growth condition for $Q$ we
+also have $|\log |Q||\le C e^{|x|}$ on the tails throughout
+the closed strip. For $H\le y\le H+a/2$ the identity
+\[
+ Q(z)Q(z-\ii\pi)=1+Q(z-\ii a)Q(z-\ii p)
+\]
+extends the upper bound by division, since all the other
+arguments are in the closed strip. The same applies below.
+Now take $|y|\le p/2$ in the quotient for $T$, observing
+that $p/2+a=H+a/2$. The compact part is covered by
+entireness.
+\end{proof}
+
+\section{Real and simple zeros at large circumference}
+\label{sec:g7-complex}
+
+Here is a converse to the scalar construction which does not assume
+a real structure on the proposed solution. The constants are uniform
+as the scattering angle tends to either endpoint. We use rapidity
+units as in Section~\ref{sec:entire-baxter}, so
+$H=\pi/2$, $0<a<H$, $s=\sin a$, $d=H-a$ and $p=2H-a$.
+We use the uniform asymptotic hypothesis
+\eqref{eq:closed-strip-bound}. In particular this argument applies if
+the complex logarithmic asymptotic in \cite[Definition 3]{T} is
+uniform throughout the open strip. Indeed the log-modulus error is
+then $o(e^{|x|})$ uniformly there, and the two bounds on the modulus
+pass to the closed strip by continuity. An asymptotic asserted only
+on each strictly smaller strip needs a separate boundary argument.
+
+\begin{theorem}\label{thm:g7-complex}
+Let $r\ge 2$. Every entire complex solution of
+\eqref{eq:baxter-wronskian} with \eqref{eq:closed-strip-bound}
+is, up to overall sign, one of the functions
+\eqref{eq:baxter-first-strip} associated with a unique sorted
+integer tuple. In particular it is real on the real axis and
+all its zeros in the closed physical strip are real and simple.
+\end{theorem}
+
+\begin{proof}
+\emph{A modulus bound before choosing a logarithm.}
+Set $Q^*(z)=\overline{Q(\bar z)}$,
+$Y(z)=Q(z+\ii d)Q(z-\ii d)$ and
+$M=\sup_{x\in\R}|Y(x)|$. This is finite by the decay in the
+interior. The subharmonic function
+\[
+ \log|Q(z)Q^*(z)|+\frac r s\operatorname{Re}\cosh z
+\]
+is at most $\log(1+M)$ on both strip edges by the Wronskian.
+This remains true at possible zeros. The harmonic measure argument
+of Theorem~\ref{thm:entire-baxter} gives the same bound throughout
+the strip, since the upper bound on the vertical sides at $\pm X$
+is $o(e^X)$. At height $d$ it gives
+\begin{equation}\label{eq:g7-complex-bound}
+       |Y(x)|\le(1+M)e^{-r\cosh x},\qquad
+       M\le(e^r-1)^{-1}.
+\end{equation}
+In particular $M<1$. Thus $Q$ has no zeros on either edge,
+and $\ell(x)=\log(1+Y(x))$ is given by the power series at
+one, with zero limit at both ends. All its derivatives decay
+rapidly by interior Cauchy estimates.
+
+The zeros $z_j$ in the strip are finite in number by the uniform
+lower bound at the two ends in \eqref{eq:closed-strip-bound}.
+List them with multiplicity and put
+\[
+       P(z)=\prod_j\tanh((z-z_j)/2),\qquad
+       G(z)=\prod_j f_s(z-z_j).
+\]
+We do not assume conjugate pairing. The identity
+$P(x+\ii H)P(x-\ii H)=1$ holds factor by factor. Choose an
+analytic logarithm $h$ of $Q/P$ in the strip, continuous up to
+its edges, removing the common zeros first. The function
+\[
+              g(z)=h(z)+\frac{r\cosh z}{2s}
+                                  -\mathcal C\ell(z)
+\]
+satisfies $g(x+\ii H)+g(x-\ii H)=2\pi\ii N$ for one integer
+$N$. Indeed the boundary sum of the two Cauchy integrals is
+$\ell(x)$ by the approximate identity in the proof of
+Theorem~\ref{thm:entire-baxter}, also for complex $\ell$.
+The individual integrals are bounded continuously up to the
+edges by subtraction at the kernel singularity. After subtraction
+of $\pi\ii N$, $g$ thus extends to an entire function
+antiperiodic under $\ii\pi$, by gluing continuous traces.
+Its real part is uniformly $o(e^{|x|})$ over a period. It vanishes
+identically because the Fourier modes in the vertical coordinate have
+odd integral frequencies $j$, and harmonicity gives coefficients
+of the form $c_j e^{|j|x}+d_j e^{-|j|x}$. The two bounds at
+infinity kill both terms. The remaining imaginary constant must
+also vanish by antiperiodicity. Consequently
+\begin{equation}\label{eq:g7-complex-first}
+ Q=(-1)^N P\exp\left(-r\cosh(z)/(2s)+\mathcal C\ell\right),
+ \qquad
+ Y(x)=G(x)\exp\left(-r\cosh x+(K_s*\ell)(x)\right).
+\end{equation}
+
+\emph{A complex contraction on displaced lines.}
+Let $y=\max_j|\operatorname{Im}z_j|$, with $y=0$ for the
+empty list. For $0\le v\le H/2$ such that $y+v\le H$ we have
+$|G|\le1$ on $|\operatorname{Im}z|\le v$, since
+$\operatorname{Re}\cosh(z-z_j)\ge0$ for every factor. Put
+\[
+ R_*=\frac r{\sqrt2},\qquad q_*=(e^{R_*}-1)^{-1}<1/3,
+ \qquad L_*=-\log(1-q_*)<\log(3/2).
+\]
+The expression
+\begin{equation}\label{eq:g7-complex-picard}
+ \mathcal F(F)(z)=G(z)\exp\left(-r\cosh z+
+          \int_{\R} K_s(u)\log(1+F(z-u))\,\dd u\right)
+\end{equation}
+uses only translates by real numbers. On the ball of radius $q_*$ one has
+$\operatorname{Re}\log(1+F)\le\log(1+q_*)$, so
+$\|\mathcal F(F)\|_\infty\le e^{-R_*}(1+q_*)=q_*$
+by positivity and unit mass of $K_s$. The derivative norm is
+at most $q_* /(1-q_*)<1$. Thus iteration from zero gives an
+analytic fixed point in the open strip, continuous on the
+closed strip and bounded by $q_*$. When $v=0$ this assertion
+concerns only bounded continuous real-line functions with
+complex values. By \eqref{eq:g7-complex-bound} and uniqueness
+the fixed point on the real line is $Y$. Analytic continuation
+therefore proves $|Y|\le q_*$ and $|\ell|\le L_*$ on each
+of the stated strips, with the same principal logarithm.
+
+If $y\ge H/2$, replace $Q$ by $Q^*$ if necessary and choose
+a zero $z_*=x+\ii y$. The Wronskian gives
+$Y(z_*-\ii H)=-1$. Taking $v=H-y$ in the last estimate makes
+this impossible. It remains to consider $0<y<H/2$.
+
+\emph{Control of the phase uniformly in $a$.}
+Now $v=H/2$ is allowed. Let $h_s=-\log f_s$ on the real line
+and write
+\[
+       h_s'(u)=-\frac{2s\sinh u}{\sinh^2u+\sin^2 d},\qquad
+       (\mathcal P F)(z)=\int_\R h_s'(u)F(z+u)\,\dd\nu(u).
+\]
+For any bounded analytic $F$ in $|\operatorname{Im}z|<H/2$,
+continuous on the closed strip, we claim
+\begin{equation}\label{eq:g7-complex-phase}
+                    \|\mathcal P F\|_\infty\le3\|F\|_\infty .
+\end{equation}
+For $d\ge H/4$ the integral of $|h_s'|$ against $\nu$
+is $(2/\pi)\log\cot(d/2)<3$. For $d<H/4$ and
+$\operatorname{Im}z\ge0$, move the $u$ contour down by
+$\ii H/2$, taking a limit from inside if necessary.
+The pole at $-\ii d$ has residue $-1$ in $h_s'$ and contributes
+at most $\|F\|_\infty$. On the new line,
+$|\sinh(u-\ii H/2)|^2=\sinh^2 u+1/2$ for real $u$, so
+\[
+ |h_s'(u-\ii H/2)|
+ \le\frac{2\sqrt2}{(1-2\sin^2(H/4))\cosh u}
+ =\frac4{\cosh u}.
+\]
+Its integral against $\nu$ is at most two. Exponential decay
+at both ends justifies the shift. For $\operatorname{Im}z<0$
+move the contour upwards instead. This proves the claim.
+
+Taking the quotient of the two shifted formulas in
+\eqref{eq:g7-complex-first} first on the real axis gives
+\begin{equation}\label{eq:g7-complex-B}
+ \frac{Q(z-\ii a)}{Q(z+\ii a)}
+   =\exp\left(\ii r\sinh z+\ii(\mathcal P\ell)(z)\right)
+                  \prod_j S(z-z_j).
+\end{equation}
+This identity continues meromorphically throughout the strip
+of height $H/2$ on either side by the real-translate formula
+for $\mathcal P$. This step does not require shifting a
+Cauchy integral through a pole.
+
+\emph{Scaling the imaginary parts.}
+For $z_j=x_j+\ii y_j$ replace every $z_j$ in $G$ by
+$x_j+\ii\lambda y_j$, $|\lambda|<H/(2y)$. The same disk
+bound for the product holds throughout
+$|\operatorname{Im}z|\le H/2$, since
+$|\operatorname{Re}\lambda|y<H/2$. Denote the logarithm
+obtained by iteration of \eqref{eq:g7-complex-picard} for
+this product by $\ell_\lambda$. Uniform convergence gives
+joint holomorphy inside the strip and the parameter disk.
+At $\lambda=0$ it is real on $\R$, and at $\lambda=1$
+it is the original $\ell$. Choose the highest zero $z_*=x+\ii y$
+after conjugation as above. Then
+\[
+         F(\lambda)=(\mathcal P\ell_\lambda)(x+\ii\lambda y)
+\]
+is analytic in that disk with modulus at most $3L_*$ and
+$F(0)\in\R$. Apply Schwarz's lemma to
+$(F(\lambda)-\overline{F(\bar\lambda)})/(2\ii)$, which
+vanishes at zero. We obtain
+\[
+ |\operatorname{Im}(\mathcal P\ell)(z_*)|
+      \le 3L_*\,\frac{2y}{H}
+      < R_*\,\frac{2y}{H}
+      \le r\sin y .
+\]
+Here $3\log(3/2)<\sqrt2$ and concavity of sine was used on
+$[0,H/2]$. Every $S(z_*-z_j)$ has modulus at most one because
+the imaginary part of its argument lies in $[0,2y]\subset[0,\pi]$.
+Thus the right side of \eqref{eq:g7-complex-B} has modulus
+strictly below one at $z_*$. The left side equals $-1$, with
+both factors nonzero, by the two shifted Wronskian identities
+in the proof of Theorem~\ref{thm:entire-baxter}.
+This excludes $y>0$.
+
+All zeros are now real. The iteration in
+\eqref{eq:g7-complex-picard} is real and nonnegative on $\R$,
+so \eqref{eq:g7-complex-first} gives reality of $Q$ on $\R$.
+By Cauchy's estimate on a disk of radius tending to $H/2$
+centered at $x\in\R$, we have
+$|(\mathcal P\ell)'(x)|\le 6L_*/H<r$. Thus the derivative
+of the phase of \eqref{eq:g7-complex-B} at $x$ is strictly
+positive, since each real scattering factor contributes
+$2s\cosh(x-z_j)/(\sinh^2(x-z_j)+s^2)>0$.
+At each real zero of $Q$ this makes the quotient plus one
+vanish simply. The identity
+\[
+ Q(z-\ii p)\big(Q(z+\ii a)+Q(z-\ii a)\big)
+      =Q(z)\big(Q(z-\ii p+\ii a)+Q(z-\ii\pi)\big)
+\]
+from the Wronskian implies simplicity of the zero of $Q$
+as well, since $Q(z-\ii p)$ and $Q(z+\ii a)$ are nonzero there.
+Theorem~\ref{thm:entire-baxter} now supplies the integers
+in (B). The increasing phase just proved has lift
+$r\sinh x+\Phi(x)+\sum_j\delta(x-z_j)$ up to an additive
+constant. Its ordered values at distinct roots differ by
+at least $2\pi$. Thus the $I_i$ are strictly increasing
+and the $k_i$ are nondecreasing. The roots determine these
+integers uniquely.
+\end{proof}
+
+\section{Reality and infinitesimal uniqueness for the entire Wronskian}
+\label{sec:g7-reality}
+
+Write $H=\pi/2$, $p=\pi-a$, $d=H-a$, $s=\sin a$,
+and $f^\#(z)=\overline{f(\bar z)}$. We call an entire function real
+if it equals its reflection $f^\#$. Throughout this section
+$0<a<\pi/2$ and $r>0$.
+
+\begin{theorem}\label{thm:g7-reality}
+Let $Q$ be any complex entire solution of \eqref{eq:baxter-wronskian}
+satisfying \eqref{eq:closed-strip-bound}. Then $Q$ is real.
+Suppose also that $V$ is entire and that the coefficient of
+$\epsilon$ in the Wronskian of $Q+\epsilon V$ vanishes.
+If $V/Q=o(e^{|x|})$ uniformly for $z=x+\ii y$, $|y|\le H$,
+as $|x|\to\infty$, then $V=0$.
+\end{theorem}
+
+No assumption about reality, placement or simplicity of the
+zeros in a bounded part of the strip enters the theorem.
+The proof uses an integral with a sign. The test function
+in the integral must be $\ii a$-periodic, whereas the transfer
+whose sign it must follow is $\ii p$-periodic. In the change
+of periods the leading exponent in the vertical contour
+estimate cancels exactly.
+
+\subsection{The expansion at either end}
+
+Put $c=r/(4s)$ and $\zeta=e^z$ near the right end. For some
+$R$ sufficiently large there is a single analytic logarithm
+\[
+     L(\zeta)=\log Q(\log\zeta)+c(\zeta+\zeta^{-1})
+\]
+on $|\zeta|>R$, $|\arg\zeta|\le H$, since the modulus bound
+excludes zeros there. We also consider
+$D(\zeta)=(V/Q)(\log\zeta)$ in the linearized problem.
+
+\begin{lemma}\label{lem:g7-odd-asymptotic}
+After subtracting $\pi\ii k$ for one integer $k$ from $L$,
+either $F=L-\pi\ii k$ or $F=D$ extends at infinity to every
+closed sector $|\arg\zeta|\le H+a-\eta$, $0<\eta<a$, and
+there are coefficients $F_j$ such that
+\begin{equation}\label{eq:g7-gevrey}
+ \left|F(\zeta)-\sum_{1\le j<N}F_j\zeta^{-j}\right|
+         \le C^{N+1}N!|\zeta|^{-N},
+ \qquad N\ge1,\qquad F_{2j}=0 .
+\end{equation}
+Here $C$ and the inner radius can depend on the sector.
+The same assertions hold at the left end with $\zeta=e^{-z}$.
+\end{lemma}
+
+\begin{proof}
+For $|\arg u|\le a-\eta$ put
+$Y(u)=Q(\log u+\ii d)Q(\log u-\ii d)$. The strip bound implies
+$|Y(u)|\le C e^{-\delta |u|}$ for some $\delta>0$ there.
+The Wronskian gives
+\[
+                L(\ii u)+L(-\ii u)
+                        =2\pi\ii k+\log(1+Y(u))
+\]
+first on the positive ray, with constant $k$ by continuity
+and the logarithm near one. For $D$ the corresponding sum is
+\[
+            \frac{Y(u)}{1+Y(u)}
+                  \big(D(e^{\ii d}u)+D(e^{-\ii d}u)\big).
+\]
+These equations extend both functions to the indicated sectors
+by solving for the value past the edge. The extension of
+$L$ remains a logarithm after undoing its explicit correction,
+and that of $D$ agrees with the meromorphic quotient by the
+identity theorem. Thus for both choices
+\[
+ F(\ii u)+F(-\ii u)=O(e^{-\delta' |u|})
+\]
+with a possibly smaller positive constant. In the enlarged
+sectors $\operatorname{Re}F=o(|\zeta|)$. On slightly smaller
+sectors $F'=o(1)$ by the interior gradient estimate for the
+harmonic real part on disks of radius proportional to $|\zeta|$.
+Radial integration gives $F=o(|\zeta|)$ there.
+
+Here are details for the expansion, including the remainder.
+Fix the desired sector and use a slightly larger angle
+$\theta$ strictly between $H+a-\eta$ and $H+a$.
+On $|\arg v|<\theta$ take the function $F(v)$ and on the
+remaining sector take $-F(-v)$, outside a common inner circle.
+Across the two rays $\arg v=\pm\theta$ the jumps are
+$O(e^{-\delta''|v|})$ by the sum identity. Apply Cauchy's
+derivative formula on both parts of an annulus and let its
+outer circle tend to infinity. The outer integrals tend to
+zero by sublinear growth. Thus $F'(\zeta)$ in the desired
+sector is the derivative of a Cauchy integral with kernel
+$1/(v-\zeta)$ over the fixed inner arcs and the two rays,
+with bounded data on the arcs and exponentially decreasing
+jumps on the rays. Therefore $F$ is this integral plus a
+constant. The latter vanishes by the sum identity, since
+the integral is $O(1/|\zeta|)$ on both imaginary rays.
+For $|\zeta|$ at least twice the inner radius,
+$|v-\zeta|\ge c_\eta(|v|+|\zeta|)$ on the contours.
+Expanding the kernel through $\zeta^{-N+1}$ bounds the
+remainder by $C|\zeta|^{-N}$ times the absolute moment of
+order $N-1$ of these data, giving \eqref{eq:g7-gevrey}.
+The sum identity kills every even coefficient. Replace $z$
+by $-z$ for the other end.
+\end{proof}
+
+We give the proof of Theorem~\ref{thm:g7-reality} first for
+the reality assertion and then for the real tangent, using
+the same argument in both cases. A complex tangent splits
+into two real ones once $Q$ is real.
+
+Let $T=(Q(\cdot+\ii a)+Q(\cdot-\ii a))/Q$. The Wronskian
+implies the meromorphic identity $T(z)=T(z-\ii p)$ by
+subtracting the two shifted equations as in the proof of
+Theorem~\ref{thm:entire-baxter}. Moreover $Q(z)$ and
+$Q(z-\ii p)$ never vanish together, by
+\[
+ Q(z+\ii a)Q(z-\ii p)-Q(z)Q(z+\ii(a-p))=1 .
+\]
+Thus $T$ is entire. The same calculation modulo $\epsilon^2$
+for $Q+\epsilon V$ gives an entire periodic first variation
+$\dot T$, using whichever denominator is nonzero locally.
+Consider the following real $\ii p$-periodic entire function
+and the associated end correction,
+\[
+ \begin{array}{c|c|c}
+       & F(z) & U(\zeta)\\ \hline
+ \text{reality}&(T-T^\#)/(2\ii)&(L-L^\#)/(2\ii)-\pi k\\
+ \text{real tangent}&\dot T&D
+ \end{array}
+\]
+where the reflection of an end function is in the $\zeta$
+variable. All the coefficients of $U$ in
+\eqref{eq:g7-gevrey} are real.
+
+If at either end all coefficients $U_j$ for which
+$e^{\ii ja}\ne1$ vanish, then
+\[
+       U(e^{\ii a/2}\zeta)-U(e^{-\ii a/2}\zeta)
+\]
+is exponentially small in $|\zeta|$ uniformly in the closed
+right half-plane outside a disk. Indeed all powers cancel
+and one can use $N=\lfloor |\zeta|/(2C)\rfloor$ in
+\eqref{eq:g7-gevrey}, enlarging $C$ if necessary. The
+difference must vanish identically. To see this, take a
+positive real point $x_0$ far out where it is nonzero, if
+one exists. The map $w\mapsto x_0-1+(1+w)/(1-w)$ sends the
+disk into this half-plane region. The log modulus on the
+circle $|w|=\rho$ is bounded above by a constant minus
+$c/|1-\rho e^{\ii\theta}|$, whose average tends to minus
+infinity, contrary to the submean inequality at zero.
+
+In the first case exponentiation now shows that $Q/Q^\#$
+is $\ii a$-periodic. Its poles are impossible because they
+would give a pair of zeros of $Q^\#$ separated by $\ii a$,
+excluded by the shifted Wronskian. Its limits at both ends
+are one on a full period by Lemma~\ref{lem:g7-odd-asymptotic},
+so Liouville's theorem gives $Q=Q^\#$. In the second case
+the identical argument for $V/Q$ gives $V=0$. Consequently
+it suffices to treat the case of a first nonzero nonresonant
+coefficient $U_{n_\pm}$ at each end. Both $n_\pm$ are positive
+odd integers.
+
+\subsection{The two sequences of real zeros}
+
+Set
+\[
+  B=\frac r4,\qquad A=\frac{B}{\cos(a/2)},\qquad
+  q=\frac{2\pi}{p},\qquad \gamma=\frac{2\pi}{a}.
+\]
+At the right end put $n=n_+$ and $b=U_n(e^{-\ii na}-1)\ne0$.
+For $|\arg\zeta|\le p/2$ we have
+\begin{align}
+ F(\log\zeta)
+ =\zeta^{-n}\big\{
+       e^{A e^{-\ii p/2}\zeta}(b+O(|\zeta|^{-1}))
+      +e^{A e^{\ii p/2}\zeta}(\bar b+O(|\zeta|^{-1}))\big\}.
+                           \label{eq:g7-F-end}
+\end{align}
+Indeed both shifted logarithms are in the sectors of
+Lemma~\ref{lem:g7-odd-asymptotic}, since $p/2+a=H+a/2$.
+The leading exponential in $Q(z+\ii a)/Q(z)$ is given by
+$c(1-e^{\ii a})=A e^{-\ii p/2}$. After dividing out this
+exponential the ratio tends to one. In the difference of
+this ratio and the corresponding one for $Q^\#$ the first
+coefficient after division by $2\ii$ is $b$, by the
+difference of the shifted and unshifted logarithms. In
+the first variation one multiplies the undifferentiated
+ratio by $D(e^{\ii a}\zeta)-D(\zeta)$, giving the same
+coefficient. The second term follows by the opposite shift.
+The formula for $F(-\log\zeta)$ is identical with the
+corresponding left-end constants, interchanging the roles
+of the two shifts.
+
+In particular
+\begin{equation}\label{eq:g7-F-edge}
+      \log|F(\pm x+\ii p/2)|=A e^x-n_\pm x+O(1)
+                                      \qquad(x\to+\infty).
+\end{equation}
+All zeros sufficiently far out at either end in one
+period are simple and real, and the positive distances
+$t_j$ along the real axis at that end can be enumerated as
+\begin{equation}\label{eq:g7-F-zeros}
+       e^{t_j}=\frac{\pi}{B}(j+\omega)+O(j^{-1}),
+                       \qquad j\ge j_0,
+\end{equation}
+for a real $\omega$ depending on the end. To prove this,
+divide the expression in braces in \eqref{eq:g7-F-end}
+by $e^{A\cos(p/2)\zeta}$. The leading sum becomes
+$b e^{-\ii B\zeta}+\bar b e^{\ii B\zeta}$ and the error is
+$O(e^{B|\operatorname{Im}\zeta|}/|\zeta|)$. The leading sum
+is bounded below in modulus by $c_1 e^{B|\operatorname{Im}\zeta|}$
+times the minimum of one and the distance to its evenly
+spaced real zeros. Outside disks of radius $C/j$ about
+the large positive zeros it dominates. On their boundaries
+Rouch\'e's theorem gives one simple zero per disk, necessarily
+real by reflection. This gives \eqref{eq:g7-F-zeros}.
+
+Writing $u=e^{qz}$, the periodic function $F$ is holomorphic
+on $\C^\times$ in $u$ and has a product expansion
+\begin{equation}\label{eq:g7-period-product}
+ F(z)=C_0 e^{qm z}
+       \prod_{t\in\mathcal Z_+}(1-e^{q(z-t)})
+       \prod_{t\in\mathcal Z_-}(1-e^{-q(z-t)}),
+          \qquad m\in\Z,\ C_0\ne0 ,
+\end{equation}
+where one lists the zeros with multiplicity in one period
+according to $\operatorname{Re}t\ge0$ or $<0$.
+Indeed both products converge by \eqref{eq:g7-F-zeros}.
+For detail, after dividing by the products, an integer
+power of $u$ accounts for the winding on the unit circle,
+leaving the exponential of a holomorphic function $h(u)$
+on $\C^\times$. At the positive end take $X=e^x$ with
+\[
+                 BX/\pi=j+\omega+1/2.
+\]
+On $|u|=X^q$, each factor in the first product with
+$X/2<e^{\operatorname{Re}t}<2X$ has modulus at least
+$c_2/X$ by the zero spacing, and there are $O(X)$ such
+factors. The farther zeros with $e^{\operatorname{Re}t}>2X$
+cost $O(X)$ in the sum of negative log moduli, by
+$q>1$ and \eqref{eq:g7-F-zeros}. The remaining factors
+cost $O(1)$ there. At the other end use $|u|=X^{-q}$
+with the corresponding $\omega$ for that end. The
+bounds of \eqref{eq:g7-F-end} therefore give
+$\operatorname{Re}h\le C X\log X$ on these circles.
+Its circular mean is constant, so also its mean
+absolute real part is $O(X\log X)$. Comparing the
+nonzero Fourier coefficients of $\operatorname{Re}h$
+at both ends shows that all nonconstant Laurent
+coefficients of $h$ vanish. This proves
+\eqref{eq:g7-period-product}.
+
+\subsection{Changing the period without losing the vertical bounds}
+
+Take $g$ to be the product \eqref{eq:g7-period-product}
+with $q$ replaced by $\gamma$, with all nonreal roots
+removed and with a real constant in place of $C_0$.
+Here real roots mean real modulo $\ii p$ and are represented
+on the real line. The integer $m$ is kept unchanged.
+Thus $g$ is entire and $\ii a$-periodic. Its real zeros with
+multiplicity coincide with those of $F$, so its constant
+can be chosen such that $gF\ge0$ on $\R$.
+
+We claim that at the midpoints $X=e^x$ just used, chosen
+separately for the two ends, one has
+\begin{equation}\label{eq:g7-test-bound}
+ \log|g(\pm x+\ii y)|\le
+    \frac{B\cos(y-a/2)}{\sin(a/2)} e^x
+             -\frac{\gamma}{q} n_\pm x + O(1)
+                   \qquad(0\le y\le a)
+\end{equation}
+uniformly as $x\to+\infty$. For $h>1$ let
+\[
+ J_{h,y}(v)=\log|1-e^{-h|v|+\ii h y}|,\qquad
+ D_y(v)=J_{\gamma,y}(v)-\frac{\gamma}{q}J_{q,p/2}(v).
+\]
+On subtracting $(\gamma/q)\log|F(\pm x+\ii p/2)|$
+from the left side of \eqref{eq:g7-test-bound}, the
+integer powers and the linear parts of the real factors
+cancel. The finitely many omitted nonreal factors in
+this difference are bounded above at both ends. The
+real factors from the opposite end cost $O(1)$ by
+exponential decay in $|v|$, including the sum over
+the infinite tail. Thus the difference is at most
+\begin{equation}\label{eq:g7-test-sum}
+                    \sum_{j\ge j_0}D_y(t_j-x)+O(1).
+\end{equation}
+All bounds here are uniform in the stated interval of $y$.
+
+We evaluate this sum with a bounded error. Put $M=BX/\pi$
+and $u_j=B e^{t_j}/\pi=j+\omega+O(j^{-1})$. Then
+\begin{equation}\label{eq:g7-midpoint}
+ \sum_{j\ge j_0}D_y(\log(u_j/M))
+          =M\int_\R e^v D_y(v)\,\dd v+O(1).
+\end{equation}
+To check uniformity near a real zero, write
+$f(u)=D_y(\log(u/M))$. For $u\le M/2$ the bounds
+for $|f^{(l)}(u)|$, $0\le l\le2$, are
+$C u^{-l}(u/M)^q$, by differentiating the logarithms.
+For $u\ge2M$ they are $C u^{-l}(M/u)^q$.
+Between these two ranges, off $u=M$,
+\[
+          |f'(u)|\le C/|u-M|,\qquad
+          |f''(u)|\le C/|u-M|^2 .
+\]
+Indeed the denominator in the logarithmic derivative
+is at least $1-e^{-h|\log(u/M)|}$ in modulus.
+Replacing $u_j$ by $j+\omega$ costs $O(1)$ in sum
+by the first derivative bounds and the half-step
+separation from $M$. Integrate on each interval of
+length one centered at $j+\omega$. Excluding the two
+intervals meeting $M$, the second derivative bounds
+give a summable midpoint error, uniformly bounded
+in $M$. On the two remaining intervals integrate
+the first derivative bound from the midpoint to each
+point. The resulting logarithmic singularity at the
+endpoint has bounded integral. The omitted initial
+interval is bounded as well, on taking $j_0$ sufficiently
+large and fixed. This proves \eqref{eq:g7-midpoint}
+by the substitution $u=M e^v$.
+
+Finally for $0\le y\le 2\pi/h$,
+\[
+ \int_\R e^v J_{h,y}(v)\,\dd v
+ =-2h\sum_{j\ge1}\frac{\cos(jh y)}{h^2j^2-1}
+ =\pi\frac{\cos(y-\pi/h)}{\sin(\pi/h)}-h .
+\]
+The first equality follows by integrating the log
+series, whose termwise absolute integrals are summable.
+For the second, integrate the cosine on the right
+against the Fourier modes on $[0,2\pi/h]$. Since
+$\sin(\pi/q)=\cos(a/2)$, substitution into
+\eqref{eq:g7-test-sum} and use of \eqref{eq:g7-F-edge}
+give exactly \eqref{eq:g7-test-bound}.
+
+
+\subsection{The sign integral}
+
+\begin{proof}[Proof of Theorem~\ref{thm:g7-reality}]
+In the remaining case of a nonzero nonresonant coefficient
+at both ends take $g$ as above. For the reality assertion put
+$(f_1,f_2)=(Q^\#,Q)$, and for the real tangent assertion
+put $(f_1,f_2)=(Q,V)$. Write
+\[
+        U(z)= f_1(z)f_2(z+\ii a)-f_2(z)f_1(z+\ii a).
+\]
+On the real axis the two transfer formulas give respectively
+\[
+ U(x)-U(x-\ii a)=
+ \begin{cases}
+    2\ii |Q(x)|^2 F(x),&\text{reality},\\
+    Q(x)^2 F(x),&\text{real tangent}.
+ \end{cases}
+\]
+These are entire identities with the first modulus square
+interpreted by reflection. On $z=\pm x-\ii y$, $0\le y\le a$,
+Lemma~\ref{lem:g7-odd-asymptotic} gives
+\[
+ |U(z)|\le C\exp\big(-2c\cos(a/2)\cos(y-a/2)e^x\big).
+\]
+Here the real tangent quotient is bounded at both ends
+and $a<H$ places both arguments in the physical strip.
+By reflection of the real test function, the bound
+\eqref{eq:g7-test-bound} holds also at the negative heights
+with $y$ replaced by its absolute value. Since
+$2c\cos(a/2)=B/\sin(a/2)$, the products $gU$ tend to zero
+uniformly on the vertical ends chosen above. Integrate $gU$
+around the rectangles with those ends and heights $-a,0$.
+Periodicity of $g$ implies that the integral of
+$g(x)|Q(x)|^2 F(x)$ over the horizontal interval tends
+to zero. But this integrand is nonnegative everywhere and
+strictly positive on an open interval. This contradiction
+excludes the remaining case. The argument first gives
+$Q=Q^\#$ and then $V=0$ for real tangents. Splitting
+a complex tangent into its two real components proves the
+last assertion.
+\end{proof}
+
+\section{Local continuation through multiple zeros}
+\label{sec:g7-deformation}
+
+We now turn the infinitesimal assertion of
+Theorem~\ref{thm:g7-reality} into an existence statement. The
+starting point can have multiple or nonreal zeros. Imposing
+a value of the Bethe equation at each distinct zero could
+lose equations when two zeros meet. Instead we impose the
+vanishing of the entire principal part of a periodic meromorphic
+function. Its possible poles are parametrized by the coefficients
+of one polynomial.
+
+Use $H=\pi/2$, $d=H-a$, $p=\pi-a$ as before. Fix $0<a<H$.
+In this section a real solution is entire, real on the real
+line, and satisfies \eqref{eq:baxter-wronskian} and
+\eqref{eq:closed-strip-bound}. The argument will only use
+the real tangent assertion at such solutions.
+
+\begin{theorem}\label{thm:g7-local}
+Let $r_0>0$ and let $Q_0$ be any real solution at $r_0$.
+There is an interval about $r_0$ on which $Q_0$ continues to
+real solutions $Q_r$, real analytically in the topology of
+uniform convergence on compact sets. The strip growth estimate
+\eqref{eq:closed-strip-bound} holds uniformly on this interval
+after shrinking it. The number of physical-strip zeros,
+counted with multiplicities, is constant on the interval.
+The continuation is locally unique among solutions with the
+same number of zeros and with their zero polynomials close
+to the initial one, after fixing the sign.
+\end{theorem}
+
+\subsection{A trial function with a prescribed zero polynomial}
+
+The growth assumption ensures that the strip has only finitely
+many zeros, and on either boundary the Wronskian gives
+\[
+       |Q_0(x+\ii H)|^2=1+|Q_0(x+\ii d)|^2\ge1 .
+\]
+Let $D_0$ be the real monic polynomial whose roots are all the
+zeros in the strip, with multiplicity. Put $M=\deg D_0$.
+Near $D_0$ use the $M$ real lower coefficients of a monic
+polynomial $D$ as coordinates. Its zeros $w_1,\ldots,w_M$ all
+remain in $|\operatorname{Im} w|<H-\rho$ and $|\operatorname{Re}w|<C$
+for some $\rho>0$ and $C<\infty$. Use the products
+\[
+       P_D(z)=\prod_j\tanh((z-w_j)/2),\qquad
+       G_D(x)=\prod_j f_s(x-w_j).
+\]
+They are analytic in the polynomial coefficients, including
+at collisions, on their indicated domains below. Indeed,
+the symmetric product of holomorphic factors on a union of
+small root disks is holomorphic in the coefficients. One proof
+is to evaluate the factor by holomorphic functional calculus
+on the companion matrix and take its determinant. This also
+works for a zero of the factor. For $P_D$ we use a slightly
+enlarged physical strip and for $G_D$ a small neighborhood of
+the real line. On the latter domain the potential poles of
+$f_s(x-w)$ stay away by a uniform positive distance. Both
+products and their parameter derivatives are uniformly
+bounded there on smaller parameter neighborhoods, and at
+either end $P_D$ tends to $1$ or $(-1)^M$ with error
+$O(e^{-|\operatorname{Re}z|})$ uniformly in the coefficients.
+
+For real coefficients $0\le G_D(x)\le1$ on $\R$. To see this,
+use conjugation for each pair and
+$\operatorname{Re}\cosh(x-w_j)\ge0$ for the upper bound.
+Thus
+\begin{equation}\label{eq:g7-real-map}
+ \ell_D(x)=\log\left(1+e^{-r\cosh x}G_D(x)
+                                \exp((K_s*\ell_D)(x))\right)
+\end{equation}
+has a unique bounded nonnegative solution by the contraction
+in Section~\ref{sec:setup}. Here and below the dependence on
+$r$ is understood. The derivative in $\ell$ has norm at most
+$e^{-r}<1$, so this solution depends real analytically on the
+parameters in the supremum norm. For the analytic implicit
+function theorem, use the branch of the logarithm from the
+positive real interval and $\operatorname{Re}r>0$ in a
+complex neighborhood. Its argument is near the real interval
+$[1,e^{B_r}]$ uniformly in $x$, for parameters sufficiently
+near the base point. There is a fixed small $\tau>0$ for which
+the same formula, convolving against the real line, extends
+$\ell_D$ holomorphically to $|\operatorname{Im}x|<2\tau$.
+Indeed $K_s$ is analytic with uniform integral bounds there
+after reducing $\tau$. At large $|\operatorname{Re}x|$ the
+logarithm's argument is $1+O(\exp(-c\cosh(\operatorname{Re}x)))$,
+and on a compact middle interval ordinary continuity suffices.
+The same rapid decay holds for $\ell_D$ and for every fixed
+finite number of parameter derivatives on smaller neighborhoods.
+
+Set
+\begin{equation}\label{eq:g7-trial}
+ q(z)=P_D(z)\exp\left(-\frac{r\cosh z}{2s}
+                                     +\mathcal C\ell_D(z)\right).
+\end{equation}
+In the upper half of the physical strip the integration line
+in $\mathcal C$ can be moved to $\R+\ii\tau$, and in the lower
+half to $\R-\ii\tau$. This proves joint analyticity through a
+fixed collar of the closed strip and
+$\mathcal C\ell_D(z)=O(e^{-|\operatorname{Re}z|})$ there, also
+after parameter differentiation. Take the collar thin enough
+that its union with the strip contains only the specified zeros
+of $P_D$ and no poles. The identities of
+Theorem~\ref{thm:entire-baxter} on the two horizontal lines
+still hold. Each conjugate pair contributes unit modulus on
+the outer line and contributes the corresponding product of
+$f_s$ factors on the inner pair of lines. Consequently the
+Wronskian holds for real centers by
+\eqref{eq:g7-real-map}, and hence for centers in a collar of
+the real axis. The converse harmonic argument of that theorem
+shows that every real solution with polynomial $D$ restricts
+to this $q$ up to sign. It uses only the finite zero divisor,
+conjugation and the growth bound. We may take $Q_0=q$ at the
+base point by fixing the sign.
+
+\subsection{The periodic quotient at the seam}
+
+For each trial function define a meromorphic function $T_D$
+on the cylinder $\C/(\ii p\Z)$. On the central region
+$|\operatorname{Im}z|\le d$ put
+\[
+                  T_D(z)=\frac{q(z+\ii a)+q(z-\ii a)}{q(z)} .
+\]
+On $-H\le\operatorname{Im} z\le-d$ put
+\begin{equation}\label{eq:g7-seam}
+ T_D(z)=
+ \frac{1+q(z+\ii a)q(z+\ii p)+q(z)q(z+\ii(p-a))}
+      {q(z)q(z+\ii p)} .
+\end{equation}
+Use the translate of \eqref{eq:g7-seam} by $\ii p$ on the
+upper region. Each formula is valid on a neighborhood of
+the stated closed region. All its arguments belong to the
+strip with its collar. For $z$ near height $-d$ use
+\[
+       q(z-\ii a)q(z+\ii p)-q(z)q(z+\ii(p-a))=1 .
+\]
+For $z$ near height $-H$ use
+\[
+           q(z+\ii\pi)q(z)-q(z+\ii a)q(z+\ii p)=1 .
+\]
+Both identities have center near the real line and prove
+meromorphic agreement at the two seams. These regions cover
+one period since $H+d=p$. Thus, modulo $\ii p$, every possible
+pole is among the prescribed $w_j$. The formula is real under
+conjugation because this holds on the central region.
+
+At the base point no two distinct zeros in the physical strip
+differ by $\ii p$. Otherwise the last Wronskian identity, now
+valid everywhere, would give $0=1$. No larger nonzero multiple
+of $\ii p$ fits between distinct points inside the strip.
+The quotient of an entire Wronskian solution is entire. For
+example,
+\[
+ q(z-\ii p)\big(q(z+\ii a)+q(z-\ii a)\big)
+       =q(z)\big(q(z-\ii p+\ii a)+q(z-\ii\pi)\big)
+\]
+and $q(z-\ii p)\ne0$ at each zero of $q$. This also handles
+multiple zeros. In particular $T_{D_0}$ is holomorphic.
+Conversely, if the trial $T_D$ has no poles, the recurrence
+\[
+         q(z+\ii a)=T_D(z)q(z)-q(z-\ii a)
+\]
+continues $q$ to an entire function. On the initial overlap
+it is just the defining identity, so successive translates
+give compatible analytic functions, using the reverse
+recurrence at the other end. The Wronskian continues by the
+identity theorem. Growth on the physical strip follows from
+\eqref{eq:g7-trial}. This proves the equivalence between
+holomorphy of $T_D$ and admissibility of the trial function.
+
+\subsection{The finite system and its derivative}
+
+For each distinct zero $u$ of $D_0$ of multiplicity $m_u$,
+choose a small circle $\Gamma_u$ about $u$ projecting
+injectively to the cylinder. Take the projected disks disjoint,
+in conjugate pairs where necessary, with all the moving
+projected zeros still in their interiors. On each disk one
+can use a single expression for $T_D$ with a local denominator
+having just the $m_u$ moving zeros including multiplicities.
+For a point on a seam use the overlapping expressions above
+and the absence of a second projected cluster there. Define
+\begin{equation}\label{eq:g7-local-moments}
+       \mathcal F_{u,j}(r,D)
+        =\frac1{2\pi\ii}\int_{\Gamma_u}(z-u)^j T_D(z)\,\dd z,
+                       \qquad 0\le j<m_u .
+\end{equation}
+Keep the real coordinates for a real center and the real and
+imaginary parts at just one of each conjugate pair of centers.
+This gives exactly $M$ real analytic equations in $M$ real
+coefficients. Their vanishing is necessary and sufficient for
+absence of all poles. In fact the testing polynomials of degree
+less than $m_u$ prescribe arbitrary jets through order $l-1$
+at each distinct moving point of multiplicity $l$, by the
+Chinese remainder theorem. Residue pairing therefore detects
+all the principal parts, even when the number of distinct
+points changes.
+
+\begin{proof}[Proof of Theorem~\ref{thm:g7-local}]
+Suppose a real coefficient direction $\dot D$ belongs to the
+kernel of the derivative of \eqref{eq:g7-local-moments} at
+fixed $r_0$. At the base point the derivative $\dot T$ has
+poles of order at most $m_u$ at $u$. Indeed for $T=N/B$
+the derivative is $(\dot N-T_{D_0}\dot B)/B$ there, with
+$T_{D_0}$ holomorphic. The moment equations for $\dot T$
+thus make it entire. The derivative $V=\dot q$ in the
+initial strip extends to an entire function by
+\[
+ V(z+\ii a)+V(z-\ii a)=T_{D_0}(z)V(z)+\dot T(z)Q_0(z).
+\]
+It is real, satisfies the linearized Wronskian everywhere
+by continuation, and by \eqref{eq:g7-trial} has
+$V/Q_0=O(e^{-|\operatorname{Re}z|})$ on the two closed-strip
+ends. The tangent conclusion of Theorem~\ref{thm:g7-reality}
+gives $V=0$.
+
+To recover the polynomial direction, on each root disk
+write $q=D L_D$ with $L_D$ nonvanishing and analytic also
+in the coefficients. This follows directly by removing the
+linear factors from the product in \eqref{eq:g7-trial}.
+Thus $\dot D$ vanishes to order at least $m_u$ at every $u$.
+It has degree less than $M$, so $\dot D=0$. The real derivative
+of the square system is invertible. The real analytic implicit
+function theorem now supplies $D(r)$ and the asserted local
+uniqueness. For $M=0$ the system is empty and the same conclusion
+follows directly from absence of any possible pole.
+
+For completeness the dependence of the entire continuation
+on $r$ is analytic also near the moving removable poles. Take
+the Cauchy integral of $T_{D(r)}$ on the fixed circles, using
+the already analytic dependence there, then apply the
+recurrence a finite number of times on any prescribed compact
+set. The formula on the original strip gives the uniform
+growth and the same number of zeros. This proves the theorem.
+\end{proof}
+
+\section{Bounds on zeros and compactness of components}
+\label{sec:g7-zeros}
+
+Here a real solution is an entire function real on the real axis.
+The positions of its strip zeros are unrestricted, and multiplicity
+is always included. Put $H=\pi/2$, $0<a<H$, $s=\sin a$,
+$d=H-a$, $p=\pi-a$. Fix $a$, a compact interval
+$I=[r_0,r_1]\subset(0,\infty)$ and a nonnegative integer $M$.
+Consider the pairs $(r,Q)$ for $r\in I$ satisfying
+\eqref{eq:baxter-wronskian}, \eqref{eq:closed-strip-bound},
+with $Q$ real and $M$ zeros in $|\operatorname{Im} z|\le H$.
+Use local uniform convergence in the entire plane and the ordinary
+topology of $I$.
+
+\begin{theorem}\label{thm:g7-zeros}
+The following statements hold.
+\begin{enumerate}
+\item There are $\eta>0$ and $X<\infty$ depending only on
+$a,I,M$ such that every strip zero satisfies
+$|\operatorname{Im}z|\le H-\eta$ and every strip zero with
+$|\operatorname{Re} z|\ge X$ is real and simple.
+\item In each connected subset of this space of pairs, all
+strip zeros stay in a fixed compact subset of the open strip.
+The bound may additionally depend on a single chosen member of
+the subset.
+\item Any sequence with its strip zeros in a fixed compact
+set has a subsequence converging to a pair in the same space.
+In particular each connected component over $I$ is compact.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\emph{Reconstruction and the two boundaries.}
+List the strip zeros as $z_1,\ldots,z_M$.
+The Wronskian on the real axis gives
+\[
+ |Q(x+\ii H)|^2=1+|Q(x+\ii d)|^2=e^{\ell(x)} .
+\]
+Thus no zero lies on a boundary. Conjugation of the zero set
+gives the representation
+\begin{align}
+ Q(z)&=\epsilon\,P(z)
+    \exp\left(-\frac{r\cosh z}{2s}+\mathcal C\ell(z)\right),
+ &P(z)&=\prod_{j=1}^M\tanh\frac{z-z_j}2,\qquad \epsilon\in\{1,-1\},
+         \label{eq:g7-recon}\\
+ e^{\ell(x)}&=1+F(x)\exp(-r\cosh x+(K_s*\ell)(x)),
+ &F(x)&=\prod_{j=1}^M f_s(x-z_j).
+         \label{eq:g7-feq}
+\end{align}
+In fact the modulus of $P$ on the boundaries is one by pairing
+the conjugates. The harmonic reconstruction of
+Theorem~\ref{thm:entire-baxter} applies with multiplicities,
+and multiplication at heights $\pm d$ gives
+\eqref{eq:g7-feq} even when $F(x)=0$. One has $|P|\le1$
+on the closed strip by the maximum principle and $0\le F\le1$
+on $\R$ by conjugation and $\operatorname{Re}\cosh(x-z_j)\ge0$.
+Consequently
+\begin{equation}\label{eq:g7-realbound}
+ 0\le \ell\le B:=-\log(1-e^{-r_0}),\qquad
+ \log |Q(x+\ii y)|\le -\frac{r\cosh x\cos y}{2s}+\frac B2
+                                      \quad (|y|\le H).
+\end{equation}
+For the first bound use the finite supremum of $\ell$ in
+\eqref{eq:g7-feq} and the unit mass of $K_s$. The second
+follows by the positive real part of the strip kernel of
+$\mathcal C$, of mass $1/2$, and continuity.
+
+There is a uniform holomorphic extension of $\ell$ to a thin
+strip. Indeed for $|\operatorname{Im}z|\le a/2$ every
+$f_s(z-z_j)$ is uniformly bounded. The nearest possible
+poles of $f_s$ are at imaginary parts $\pm(H+a)$, and at
+large real parts the quotient tends to one uniformly on
+this band of arguments. The integrals of
+$|K_s(x+\ii y)|$ in $x$ are uniformly bounded on
+$|y|\le a/2$. Thus the right side $G(z)$ of \eqref{eq:g7-feq} is
+holomorphic there with
+$|G(z)-1|\le C\exp(-c\cosh(\operatorname{Re} z))$.
+It is at least one on the real axis. Cauchy's estimate
+then bounds its real part below by $1/2$ on
+$|\operatorname{Im}z|\le 2\eta$, for some uniform
+$0<2\eta<a/2$. Its principal logarithm extends $\ell$
+with the same decay bound up to a constant. Moving the
+integration line of $\mathcal C\ell$ to $\R+\ii\eta$ for
+the upper half and to $\R-\ii\eta$ for the lower half
+continues that function to $|\operatorname{Im}z|<H+\eta$.
+The lines can be moved first near the real axis, where no
+kernel pole intervenes. If $|\operatorname{Im}z_j|>H-\eta$,
+a pole at $z_j\mp\ii\pi$ of its hyperbolic tangent factor
+would now be a pole of $Q$ there. No zero of $P$ is
+outside the closed physical strip in this larger band,
+and the exponential is nonvanishing. This proves the
+uniform margin.
+
+\emph{Nonreal zeros at large real parts.}
+At a zero $z=x+\ii y$ the Wronskian gives
+\[
+ Q(z-\ii a)Q(z-\ii p)=-1,\qquad Q(z+\ii a)Q(z-\ii p)=1.
+\]
+For $d\le y<H$ both arguments in the first identity
+belong to the closed strip. By \eqref{eq:g7-realbound},
+\[
+                       1\le e^{B-r\cosh x\sin y}.
+\]
+Thus every zero with $|y|\ge d$ satisfies $|x|\le X_0$
+for a fixed $X_0$, using conjugation as well.
+
+On $|\operatorname{Im}z|<d$ the quotient
+\[
+ \mathcal B(z)=\frac{Q(z-\ii a)}{Q(z+\ii a)}
+    =\exp(\ii r\sinh z+\ii\Phi(z))\prod_j S(z-z_j),
+ \qquad \Phi(z)=\int_{\R}h'(u-z)\ell(u)\,\dd\nu(u)
+\]
+follows from \eqref{eq:g7-recon} with $h=-\log f_s$ and
+$h'=-A_s$. It equals $-1$ at each
+zero in this narrower strip. We have
+\begin{equation}\label{eq:g7-Phi}
+ |\operatorname{Im}\Phi(x+\ii y)|\le C\sin y
+                           \qquad (0<y<d).
+\end{equation}
+For $y\le d/2$ this follows by reality and uniform
+integrability of the translates of $h''$. For $d/2<y<d$,
+the difference of the real parts of the two reciprocal
+cosine kernels in $\mathcal C$ at heights $y-a,y+a$
+gives the indicated imaginary part up to sign. Each
+has mass $1/2$ and is positive, so the bound follows
+from $\ell\le B$ and $\sin y\ge\sin(d/2)$.
+
+Join two strip zeros if their real parts differ by at most
+one, and use the connected components of this finite graph.
+Each component is invariant under conjugation and has
+horizontal diameter at most $M$. Suppose a component
+is outside $|\operatorname{Re}z|\le X_0$ and has a
+nonreal zero. Take a zero $z=x+\ii y$ of maximal height
+in it. Thus $0<y<d$. For each member $z_j$ of the component
+the factor $S(z-z_j)$ has modulus at most one, since
+$0\le\operatorname{Im}(z-z_j)\le 2y<\pi$.
+For any other component the logarithm of the modulus of
+its product of factors at $x$ is zero by conjugation.
+Since $S'/S$ is bounded on $|\operatorname{Re}z|\ge1$,
+that logarithm at $x+\ii y$ is at most $C y$ times
+the component's size. No pole is encountered. Combining
+these inequalities and \eqref{eq:g7-Phi} gives
+\[
+                 1=|\mathcal B(z)|
+                   \le\exp\big((-r_0\cosh x+C_M)\sin y\big).
+\]
+It follows that $|x|$ is bounded. The same holds for every
+member of this component by its diameter. Components meeting
+$|\operatorname{Re}z|\le X_0$ are already bounded. We have
+therefore confined all nonreal zeros, including those with
+imaginary parts arbitrarily close to zero.
+
+\emph{Integer labels of the far real zeros.}
+Take $X$ larger by at least two than the bound just obtained.
+For real $x\ge X$ use a real lift $\Theta_+$ of the phase of
+$\mathcal B$ given by
+\[
+       \Theta_+(x)=r\sinh x+\Phi(x)
+                              +\sum_j \Delta_+(x-z_j).
+\]
+For a real argument $u$ take
+$\Delta_+(u)=\delta(u)-\pi$, with $\delta$ as in
+Section~\ref{sec:setup}. This is a continuous argument of
+$S$ through $u=0$. For nonreal arguments use its holomorphic
+continuation to the right half-plane, namely
+$-\ii\log S$ with value tending to zero at positive infinity.
+The branch exists because the zeros and poles of $S$ are
+on the imaginary axis. It respects conjugation, and is
+bounded, together with its derivative, on
+$\operatorname{Re}u\ge1$, $|\operatorname{Im}u|\le H$.
+For $x\le-X$ use $\Theta_-$ with
+$\Delta_-(u)=\delta(u)+\pi$ and the continuation in the left
+half-plane tending to zero at negative infinity.
+In either case
+\[
+ |\Theta_\pm(x)-r\sinh x|\le C_M,\qquad
+       \Theta_\pm'(x)\ge r_0\cosh x-C_M>0
+\]
+after further increasing $X$. Indeed $\Phi,\Phi'$ are bounded
+by their integrable kernels, the nonreal contributions are
+bounded as above, and the real derivatives are positive.
+At a zero one has $\Theta_\pm(x)\in\pi+2\pi\Z$.
+The positive derivative forces a simple zero of $\mathcal B+1$.
+The shifted Wronskian identity
+\[
+ Q(z-\ii p)\big(Q(z+\ii a)+Q(z-\ii a)\big)
+       =Q(z)\big(Q(z-\ii p+\ii a)+Q(z-\ii\pi)\big)
+\]
+then forces a simple zero of $Q$ since $Q(x-\ii p)$ and
+$Q(x+\ii a)$ are nonzero. This proves the first assertion.
+
+At each pair in the stated space, the multiset of strip zeros
+is locally continuous. Indeed take disjoint small disks
+strictly inside the strip around its distinct zeros. Rouch\'e's
+theorem gives the same total multiplicity $M$ there for all
+nearby pairs, exhausting their full count. Also $\ell$ varies
+continuously on compact sets by its definition, and its common
+bound gives continuity of the convolutions on compact real sets.
+In particular the lifts are continuous in the pair as well as
+in $x$. A conjugate pair approaching the real line uses precisely
+the same branch as the real factors there, since these nonreal
+positions are confined away from the tails.
+
+Choose $A$ greater than the absolute values of both lifts at
+$\pm X$ for every pair, using their uniform bounds at these
+points. For each odd multiple $v$ of $\pi$ greater than $A$,
+the condition that a real zero $x>X$ with $\Theta_+(x)=v$
+exists is open and closed in the space. For openness use
+simplicity, reality and the discrete set of lifted phases.
+For closedness note that a sequence with this fixed phase
+has bounded $x$ by the phase bound and $r\ge r_0$.
+Its limit cannot reach $X$. The argument for $v<-A$ on
+the left is identical. On any connected subset only the
+finitely many such phases of a single member can therefore
+occur. The other phases occurring in the two tails are bounded
+by $A$ and the values at the endpoints, by monotonicity.
+The phase bound gives the second assertion.
+
+\emph{Compactness in the entire plane.}
+After taking subsequences we may assume that the parameter,
+the sign in \eqref{eq:g7-recon}, and the zero multisets
+converge, with the limiting zeros at distance at least
+$\eta$ from the edges. The logarithms in \eqref{eq:g7-feq}
+converge uniformly on the real axis. Indeed the maps
+\[
+      v\longmapsto
+      \log\big(1+F\exp(-r\cosh+K_s*v)\big)
+\]
+are contractions on $0\le v\le B$ with common constant
+$e^{-r_0}$, and converge there uniformly by the convergence
+of the parameters and the decay in $\cosh x$. Their fixed
+points converge. The analytic extensions on the thin strip
+converge locally uniformly by the same formulas, with
+uniform decay toward the ends. The shifted lines of
+integration now give local uniform convergence in
+\eqref{eq:g7-recon} on $|\operatorname{Im}z|<H+\eta$,
+with limiting function not identically zero by the same formula.
+
+To enlarge this strip upward use
+\[
+ Q(w)=\frac{1+Q(w-\ii a)Q(w-\ii p)}{Q(w-\ii\pi)}
+\]
+as a meromorphic identity. On a neighborhood of the old
+upper edge and a band of further width $a/2$ all three
+arguments on the right are in the previous strip. At a
+zero of the limiting denominator, take a small circle
+in that band on which it is nonvanishing. The entire
+functions converge uniformly on this circle and hence
+uniformly inside by the maximum principle. This gives
+local uniform convergence in the enlarged strip, using
+reflection for the lower half. Iteration gives convergence
+on the whole plane. The limit satisfies the Wronskian,
+has exactly the prescribed limiting strip zeros by
+\eqref{eq:g7-recon}, and obeys \eqref{eq:closed-strip-bound}
+since the finite product tends uniformly in modulus to one
+at either end and the real part of $\mathcal C\ell$ is
+bounded. This proves compactness, as connected components
+are closed in the space under consideration.
+\end{proof}
+
+\section{Classification of the entire scalar solutions}
+\label{sec:g7-classification}
+
+Put $H=\pi/2$, $0<a<H$, $s=\sin a$, $d=H-a$, $r>0$.
+Let $\mathcal Q_{a,r}$ consist of all complex entire functions
+satisfying \eqref{eq:baxter-wronskian} and the uniform bound
+\eqref{eq:closed-strip-bound}. By Theorem~\ref{thm:g7-strip}
+one can equivalently use the complex logarithmic asymptotic
+uniformly on the open strip. There are no conditions on the
+zeros in this definition.
+
+\begin{theorem}[Scalar classification]\label{thm:g7-classification}
+For every $a,r$ as above,
+\[
+  \mathcal Q_{a,r}
+    =\{\,\epsilon Q_k(\cdot\,;a,r)\ :\ \epsilon=\pm1,\quad
+       k=(k_1\le\cdots\le k_M)\in\Z^M,\quad M\ge0\,\}.
+\]
+Here $Q_k$ is given by \eqref{eq:baxter-first-strip} from
+the unique ordered solution of (I), (B) with label $k$.
+Each pair $(\epsilon,k)$ occurs exactly once. In particular
+every solution is real on $\R$ and all its closed-strip zeros
+are real and simple. For the positive normalization one has
+\[
+ \lim_{x\to+\infty}e^{r\cosh x/(2s)}Q_k(x)=1,\qquad
+ \lim_{x\to+\infty}e^{r\cosh x/(2s)}Q_k(-x)=(-1)^M .
+\]
+For fixed $a$ each solution continues uniquely over $0<r<\infty$
+among continuous families with a fixed number of strip zeros.
+This continuation is real analytic locally in $r$.
+\end{theorem}
+
+We give a proof that uses only the large-$r$ real quantization
+problem as initial data. In particular no global positivity
+result for the real Jacobian is required here.
+
+\begin{proof}
+\emph{A component projects bijectively onto a compact interval.}
+By Theorem~\ref{thm:g7-reality} every member is real.
+The strip has finitely many zeros, none on its boundary.
+In the space of pairs of Theorem~\ref{thm:g7-zeros} with
+$M$ fixed, both the monic polynomial of the zeros and
+the sign in the strip reconstruction are continuous.
+Indeed one takes disjoint disks about the distinct zeros
+of a given member. By Rouch\'e's theorem all $M$ zeros of
+a nearby member are accounted for in those disks.
+The reconstruction then gives continuity of the sign by
+evaluation at one real point to the right of the disks.
+Equivalently the product there is positive and the remaining
+factor, apart from the sign, is a positive exponential.
+
+Let $I\subset(0,\infty)$ be a compact interval. At each
+point over $I$, Theorem~\ref{thm:g7-local} and the preceding
+continuity give a neighborhood that is a single graph over
+a relative neighborhood in $I$. By shrinking we can take a
+connected graph, so it lies in the same connected component.
+Each component $C$ is compact by Theorem~\ref{thm:g7-zeros}.
+Hence its image is both relatively open and closed, and
+equals $I$. The projection $C\to I$ is a covering. Indeed
+each fiber is compact and discrete, hence finite. Take
+disjoint graph neighborhoods of its points, then shrink
+the base interval to miss the compact image of their
+complement. A connected covering of an interval has one
+sheet, as is also seen by following each local inverse
+successively to the two endpoints. Thus $C$ is a single
+graph. Enlarging $I$ gives consistent graphs by uniqueness.
+
+\emph{The labels at large $r$.}
+By Theorem~\ref{thm:g7-complex} the zeros at $r\ge2$ are
+real and simple. For clarity we give a direct existence
+and uniqueness argument at sufficiently large $r$ for
+fixed $a,M$. Allow $t\in\R^M$ without ordering and write
+\[
+   F_i(t)=r\sinh t_i+D_i(t),\qquad
+   D_i(t)=\sum_{j\ne i}\delta(t_i-t_j)+\Phi_i(t).
+\]
+For $r\ge2$ the correction $D$ is bounded and Lipschitz
+in the maximum norm by constants depending only on $a,M$.
+Indeed $\delta'$ and $A_s$ are bounded, $A_s,A_s'$ are
+integrable, and the fixed point for $\ell$ is bounded
+by $B_r=-\log(1-e^{-r})$. At fixed $\ell$ in $[0,B_r]$
+the derivative of its defining map in each $t_j$ is
+bounded by $e^{-r}\|A_s\|_\infty$. Its contraction factor
+in $\ell$ is at most $e^{-r}$. These bounds give the
+claimed Lipschitz estimate also for the integral in $\Phi$.
+
+For $r$ larger than this Lipschitz constant the map
+\[
+       t_i\longmapsto
+       \operatorname{arsinh}\big((2\pi I_i-D_i(t))/r\big)
+\]
+in all coordinates is a contraction on $\R^M$. Its unique
+fixed point has the ordering of the $I_i$. In fact swapping
+coordinates $i,j$ in the argument of $D$ gives
+$|D_i-D_j|\le\operatorname{Lip}(D)|t_i-t_j|$ by permutation
+symmetry. Thus $F_i-F_j$ has the strict sign of $t_i-t_j$
+when these coordinates differ. This also shows that a
+strictly ordered solution gives nondecreasing integer
+$k_i=I_i-i+(M+1)/2$ whenever (B) holds. Conversely each
+such tuple gives strictly increasing $I_i$ and hence a
+solution. For $M=0$ the fixed point for $\ell$ alone
+suffices. Theorem~\ref{thm:entire-baxter} gives exactly
+one normalized function per tuple at these large $r$.
+
+\emph{Propagation without a simplicity assumption.}
+Take any graph just constructed on an interval containing
+such a large $r$. Fix the tuple $k$ at that end. The set
+on the graph where all the zeros are real and simple and
+have this tuple is open by reflection, Rouch\'e's theorem
+and continuity of the lifted equations. It is closed as
+well. In fact the ordered real zeros converge as a multiset
+at any limit point. The fixed point for $\ell$ varies
+continuously, also at collisions, by uniform contraction
+on compact parameter intervals. The equations
+$F_i(t)=2\pi I_i$ therefore persist with their fixed
+right sides. Two coinciding coordinates would have
+equal left sides by permutation symmetry but different
+right sides. Hence the limiting zeros are distinct, and
+the tuple persists. The graph is connected.
+
+Every function at an arbitrary $r$ belongs to such a graph.
+Conversely every tuple at the large end continues to the
+given $r$. Two normalized solutions with the same label
+agree at the large end and so belong to the very same
+graph. The two limits in the theorem follow from the
+product formula and decay of $\mathcal C\ell$. This
+also fixes the sign along the entire graph.
+\end{proof}
+
+\begin{cor}\label{cor:g7-label}
+On any connected parameter set with $0<a<\pi/2$, $r>0$,
+a continuous family of normalized solutions with locally
+uniform \eqref{eq:closed-strip-bound} has one constant tuple.
+Here continuity in the entire variable means locally uniform
+convergence.
+\end{cor}
+
+\begin{proof}
+Near each parameter the uniform estimate confines the
+zeros to a fixed rectangle. The two horizontal edges are
+zero-free by reality and the Wronskian. Rouch\'e's theorem
+and simplicity give continuous ordered zeros and a locally
+constant number of them. The fixed point in (I) varies
+continuously since $K_s$ varies continuously in $L^1$,
+the contraction constant is locally below one and the
+driving exponential varies continuously in the supremum
+norm. The integers in (B) are continuous, hence locally
+constant. Connectedness proves the assertion.
+\end{proof}
+
+\section{The scalar Wronskian at the self-dual angle}
+\label{sec:g7-endpoint}
+
+\begin{theorem}\label{thm:g7-endpoint}
+Let $r>0$ and $a=H=\pi/2$, so $s=1$, $p=H$, $d=0$.
+Every complex entire solution of
+\eqref{eq:baxter-wronskian}, \eqref{eq:closed-strip-bound}
+is real with only simple real zeros in the closed physical strip.
+Modulo sign these functions correspond bijectively to the finite
+nondecreasing integer tuples, including the empty tuple. With
+the sign of \eqref{eq:baxter-first-strip}, each is the locally
+uniform limit on $\C$ for its label as $a\uparrow H$.
+\end{theorem}
+
+This is a scalar statement at $b^2=1$. The physical
+identification in the open subcritical range does not give a
+construction or a spectral identification at criticality.
+
+\begin{proof}
+First, Theorem~\ref{thm:g7-reality} holds also at $a=H$.
+In Lemma~\ref{lem:g7-odd-asymptotic} the angular sectors still
+have half-angle strictly less than $\pi$ and now $Y(u)=Q(\log u)^2$
+decays exponentially on $|\arg u|\le H-\eta$. Both the
+argument for vanishing nonresonant coefficients and
+\eqref{eq:g7-F-end} apply unchanged since $p/2+a=3\pi/4<\pi$.
+In the remaining case take the test function $g=F$ itself,
+as $p=a$. Indeed, for $0\le y\le a/2$,
+\[
+ |F(\pm x-\ii y)|
+ \le C\exp\big(A\cos(y-a/2)e^x-n_\pm x\big),
+                  \qquad x\longrightarrow+\infty ,
+\]
+directly from \eqref{eq:g7-F-end}. Periodicity and reflection
+give the same bound for $a/2\le y\le a$. Since
+$A=2c\cos(a/2)$ in this case, the bound on the Casoratian
+$U$ in the sign integral cancels the leading exponential.
+Both arguments of $U$ remain in the closed strip, including
+at the two endpoints of the contour. The remaining decay
+$e^{-n_\pm x}$ suffices. The integral now tests
+$|Q|^2 F^2$ and proves both reality and infinitesimal uniqueness.
+
+Next every such solution continues locally in $a$ from $H$
+to smaller angles, with the same number of strip zeros.
+Here are the details needed to apply the proof of
+Theorem~\ref{thm:g7-local} with this parameter. The boundary
+identity is $|Q(x+\ii H)|^2=1+Q(x)^2$. The strip zeros
+are finite by the growth condition and stay off the two edges.
+The trial construction \eqref{eq:g7-real-map}--\eqref{eq:g7-trial}
+is analytic in the coefficients and in $a$ near $H$.
+Indeed $f_1(u)=\tanh^2(u/2)$ and $K_1(u)=1/(\pi\cosh u)$,
+so the poles remain separated from the argument sets used
+in those formulas. The product in \eqref{eq:g7-real-map}
+allows zeros. The contraction constant is still $e^{-r}$
+and the holomorphic collar can be chosen uniformly near $H$.
+
+At $a=H$ the central quotient is defined on a neighborhood
+of the real line by the collar. The seam formula
+\eqref{eq:g7-seam} on the lower half becomes
+\[
+       \frac{1+q(z+\ii H)^2+q(z)^2}{q(z)q(z+\ii H)} .
+\]
+It agrees with the central quotient near height zero and
+with its translate near height $-H$ by the same two Wronskian
+identities. No two different strip zeros project to the same
+point modulo $\ii H$, since simultaneous zeros at $z,z+\ii H$
+contradict the Wronskian centered at $z$. For the moments
+\eqref{eq:g7-local-moments} take fixed small disks, using
+the central formula around real centers and the lower or
+upper seam formula around nonreal centers. Each of these
+choices remains valid for $a\le H$ close to $H$, including
+the translate by the varying period on the upper half.
+The formulas on the circles extend analytically in $a$
+across $H$ and their denominators stay nonzero there.
+The moment system thus has an analytic extension at $H$.
+Its derivative in the coefficients is invertible by the
+same principal part argument, using the tangent result just
+proved. This also covers multiplicities. For degree zero
+there are no conditions. The implicit function theorem
+and recurrence give the required continuation. Convergence
+on compact sets follows from the collar formulas and Cauchy
+integration around removable poles, then from finitely many
+recurrence steps with $a$ bounded away from zero.
+
+We record the phase bounds up to this angle. Fix $M$ and
+allow any real tuple $t$, including repetitions. Use the
+exponentiated version of (I), namely \eqref{eq:g7-real-map}
+with $D(z)=\prod_j(z-t_j)$. For $H/2\le a\le H$, $\ell$
+has a holomorphic extension to a thin strip, bounded by
+$C\exp(-c\cosh(\operatorname{Re}z))$ there uniformly in
+$a,t$. Indeed the $M$ shifted $f_s$ are uniformly bounded
+on $|\operatorname{Im}z|\le H/4$, the kernels $K_s$ there
+have uniformly bounded horizontal integrals of their moduli,
+and $\ell\le B_r$ on the real line. The argument of the
+logarithm in \eqref{eq:g7-real-map} is thus bounded there
+and at least one on $\R$. Cauchy's estimate gives a uniform
+smaller strip on which its real part exceeds $1/2$. The
+contraction and these formulas give continuity in $a,t$.
+Shifting the lines in $\mathcal C$ into this strip gives
+a common collar, so
+\[
+ \Phi_i(t)=\ii\big(\mathcal C\ell(t_i+\ii a)
+                         -\mathcal C\ell(t_i-\ii a)\big)
+\]
+is uniformly bounded and continuous even at collisions.
+For $a<H$ this is the phase in (B) by subtraction of the
+kernels. At $a=H$ the same value is given by the removable
+integrand in (B). Indeed for $a<H$ one can rewrite it as
+\[
+ A_s(t_i-x)\ell(x)=-f_s'(x-t_i)
+  e^{-r\cosh x+(K_s*\ell)(x)}
+  \prod_{j\ne i}f_s(x-t_j)\frac{\log(1+Y(x))}{Y(x)} .
+\]
+The right side passes to the limit by dominated convergence,
+with the last quotient set to one at zero.
+
+For $a<H$ the zeros on the continuation from the endpoint
+are real and simple by the subcritical classification. Their
+ordered limits are real, counted with multiplicities, by
+convergence of the zero polynomial. There can be no collision.
+Indeed the lifted left sides $F_i$ of Section~\ref{sec:setup}
+are continuous up to $s=1$. At a collision the two corresponding
+values agree by symmetry, whereas
+$F_{i+1}-F_i=2\pi(k_{i+1}-k_i+1)\ge2\pi$ before the limit.
+The labels are constant on the one-sided interval by continuity
+and integrality. The limiting tuple therefore solves the
+endpoint equations with these labels.
+
+Conversely, fix any nondecreasing integer tuple. The bounded
+phases and $|\delta|\le\pi$ give a uniform bound on
+$r|\sinh t_i|$ for the subcritical solutions as $a\uparrow H$.
+Extract a convergent subsequence. The same collision argument
+gives distinct limiting roots satisfying (B). For any such
+endpoint solution use \eqref{eq:g7-trial}. Its central quotient
+has removable poles at the simple real roots. Indeed
+\eqref{eq:baxter-root-phase} holds at $a=H$ by continuity
+at fixed distinct rapidities through the common collar, so
+$q(t_j+\ii H)+q(t_j-\ii H)=0$. The seam denominators in
+the open lower half $-H<\operatorname{Im}z<0$ have no zeros
+and periodicity deals with the other half. The recurrence
+gives an entire solution with the required growth, also for
+the empty tuple. Its local continuation back to $a<H$ has
+the given label by continuity of the lifted equations.
+Two endpoint solutions with the same label and fixed sign
+would therefore coincide for all sufficiently close smaller
+angles by subcritical uniqueness, hence also at $H$. This
+also proves convergence on every compact set along the
+full one-sided interval.
+\end{proof}
+
+\begin{cor}\label{cor:g7-jacobian}
+At every ordered solution of (I), (B), for $0<a\le H$ and
+$r>0$, the matrix $D_tF$ of the lifted equations is positive
+definite. The ordered roots for a fixed tuple are locally real
+analytic in $(r,s)$ up to $s=1$.
+\end{cor}
+
+\begin{proof}
+Near a solution with $M>0$ use the distinct real roots
+themselves as coordinates for the trial polynomial. This
+change of coordinates is invertible by simplicity. The
+moments \eqref{eq:g7-local-moments} are now the residues
+of the central quotient at the moving roots. By
+\eqref{eq:baxter-root-phase} they are
+\[
+ \frac{q(t_j-\ii a)}{q'(t_j)}
+       \big(1-\exp(-\ii(F_j(t)-2\pi I_j))\big).
+\]
+The prefactors are nonzero, also at $a=H$. Thus the invertible
+moment derivative in Theorem~\ref{thm:g7-local} and its
+endpoint version imply invertibility of $D_tF$.
+
+For $s<1$ this matrix is symmetric. Indeed with
+$n=1-e^{-\ell}$, $\mathcal K=K_s*$ and $p_j(x)=A_s(t_j-x)$
+one has $\partial_{t_j}\ell=(1-n\mathcal K)^{-1}n p_j$.
+The operator is symmetric on $L^2(\nu)$ by its Neumann series,
+since $\|n\|_\infty\le e^{-r}$ and $\mathcal K$ is symmetric
+of norm at most one. Thus the off-diagonal entries
+\[
+ -\delta'(t_i-t_j)+
+ \langle p_i,(1-n\mathcal K)^{-1}n p_j\rangle_{L^2(\nu)}
+\]
+are symmetric. At fixed $a<H,M$ the matrix is positive
+definite for large $r$ by the bounded Lipschitz estimate
+on the correction to $r\sinh t_i$ in the classification proof.
+Along each continued family it stays positive definite by
+invertibility.
+
+The product formula for the phase in the proof of
+Theorem~\ref{thm:g7-endpoint} makes $F$ real analytic in
+$(t,r,s)$ also at $s=1$. Indeed the analytic contraction
+argument for \eqref{eq:g7-real-map} applies to $s$ itself,
+and the removable quotient is holomorphic near the bounded
+nonnegative range of $Y$. The integrand on a small complex
+parameter neighborhood is bounded by $C e^{-c\cosh x}$.
+Consequently symmetry and nonnegativity pass to the limit,
+and invertibility gives strict positivity. The implicit
+function theorem proves the last assertion. For $M=0$
+the assertions are vacuous.
+\end{proof}
+
+\section{Additional solutions with asymptotics on smaller strips}
+\label{sec:g7-weak}
+We return to $0<a<\pi/2$ and the notation $A(z)=r\cosh z/(2s)$
+of Section~\ref{sec:g7-strip}. The constructions here show why
+the quantifier in the definition of the class matters.
+
+
+\begin{theorem}\label{thm:g7-weak-counter}
+Fix $0<a<\pi/2$ and $r>0$. There is a continuum of
+projectively distinct entire Wronskian solutions $Q$ which
+are positive on the real axis, have no zeros in the closed
+physical strip, and satisfy
+\[
+      \log Q(x+\ii y)=-A(x+\ii y)+O_\eta(e^{-|x|})
+           \qquad (|y|\le H-\eta)
+\]
+at both ends for every $\eta>0$, with the logarithm real
+on the axis. They have entire periodic transfers.
+The real-axis limits $b_\pm$ of
+Section~\ref{sec:entire-baxter} exist for each of them,
+and the numbers $-m(b_++b_-)/4$ from these solutions are
+unbounded below. None of the constructed solutions
+satisfies the uniform open-strip condition.
+\end{theorem}
+
+\begin{proof}
+We first give the analytic function needed to vary the
+solution. There exists a real entire function $g$ with
+$g(0)g(1)\ne0$, with $g(w)=O_\eta(|w|^{-1})$ at infinity in
+every sector $|\arg w|\le\pi-\eta$, and with
+$g(-u)\to+\infty$ as $u\to+\infty$.
+For a direct construction put
+\[
+ \Omega=\{w:\operatorname{Re}w<-1,\ |\operatorname{Im}w|<\pi\},
+ \quad f(w)=\exp(\exp(-w)),
+ \quad J(w)=\frac{1}{2\pi\ii}\int_{\partial\Omega}
+                         \frac{f(v)}{v-w}\,\dd v .
+\]
+Use the boundary with $\Omega$ on the left, and take $w$
+off the boundary. On either unbounded side
+$|f(v)|=\exp(-e^{-\operatorname{Re}v})$, so the boundary
+density is absolutely integrable. Define $g_0=f-J$ in
+$\Omega$ and $g_0=-J$ outside its closure. This is a
+single entire function. On any bounded disk truncate the
+tube to the left of that disk, and close its contour by
+the additional vertical segment. The closed integral
+equals $f$ inside the truncated tube and zero outside.
+Subtracting it leaves only integrals supported away from
+the disk and gives the analytic gluing, including at the
+corners. The definition is real by conjugation.
+At $-u$ in the tube the integral is bounded for $u>2$,
+whereas $f(-u)=\exp(e^u)$. In the stated sectors the
+distance from the contour is at least $c_\eta|w|$ for
+$|w|$ sufficiently large. This proves the two estimates.
+A fixed real translation of $g_0$ if necessary gives
+$g(0)g(1)\ne0$ without changing these properties, since
+the real zeros are isolated.
+
+For $M\ge0$ take
+\[
+       h_M(z)=e^{z+M}g(e^{2(z+M)})^2 .
+\]
+It is real entire, antiperiodic under $\ii\pi$ and
+nonzero. Its growth on every smaller substrip at the
+two ends is $O_{\eta,M}(e^{-|x|})$, by the sector estimate
+and analyticity at zero. In particular the real functions
+\[
+       D_M(x)=h_M(x+\ii d)+h_M(x-\ii d)
+\]
+are translates of one bounded function. Choose a fixed
+$\lambda>0$ so small that
+$\lambda\|D_0\|_\infty\le r/2$. Solve
+\begin{equation}\label{eq:g7-modified-vacuum}
+ \ell_M=\log\big(1+\exp(-r\cosh+\lambda D_M+K_s*\ell_M)\big).
+\end{equation}
+The map preserves $0\le\ell_M\le B=-\log(1-e^{-r/2})$ and
+has supremum norm Lipschitz constant at most $e^{-r/2}$
+on this interval, since $K_s$ is positive of mass one.
+Thus a unique such solution exists, smooth by the equation,
+and
+\[
+        0\le\ell_M(x)\le e^{B+r/2-r\cosh x}
+\]
+uniformly in $M$.
+
+On the first strip put
+\begin{equation}\label{eq:g7-newQ}
+          Q_M=\exp(-A+\lambda h_M+\mathcal C\ell_M).
+\end{equation}
+This has no zeros on the closed strip and satisfies the
+asserted complex estimate in each smaller strip, since the
+transform of $\ell_M$ there is $O_\eta(e^{-|x|})$.
+The boundary product is $e^{\ell_M}$, as the shifts of
+$h_M$ cancel. The product at heights $\pm d$ is
+$e^{\ell_M}-1$ by \eqref{eq:g7-modified-vacuum}. Thus
+the boundary Wronskian holds. The extension argument of
+Theorem~\ref{thm:entire-baxter} applies directly. In fact,
+the boundary product permits gluing out to
+$|\operatorname{Im}z|<\pi$ by division by the nonvanishing
+first-strip values, in successive bands of width at most $a$.
+The resulting shifted Wronskians give periodicity of
+the transfer quotient on the overlap. It is holomorphic
+on the first strip since $Q_M$ has no zeros there.
+Consequently it extends to an entire periodic function and
+the linear recurrence extends $Q_M$ to the whole plane.
+Reality and the Wronskian persist by analytic continuation.
+
+With the real logarithm, the additional term $h$ in
+\eqref{eq:g7-factorization} is exactly $\lambda h_M$.
+It is nonzero, excluding the uniform bound by
+Theorem~\ref{thm:g7-strip}. Distinct parameters give
+distinct functions $h_M$, since
+\[
+ \lim_{x\to+\infty}e^x h_M(-x)=e^M g(0)^2,\qquad
+ \lim_{x\to+\infty}e^x h_M(x)=0.
+\]
+Solutions proportional to each other would differ only
+by sign by the unit Wronskian and have the same $h$.
+Finally the transform contributes
+$2\int e^{\pm u}\ell_M(u)\,\dd\nu(u)$ to $b_\pm$,
+uniformly bounded by the estimate above. Hence
+\[
+  -\frac m4(b_++b_-)
+       =-\frac{m\lambda}4 e^M g(0)^2+O_{m,r}(1)
+                    \longrightarrow-\infty.
+\]
+This completes the proof.
+\end{proof}
+
+Thus under the locally uniform interpretation of (Q2),
+even the zero-free class with reality and fixed real-axis
+sign is too large for a one-to-one spectral labelling by
+joint lines. Its elements cannot all have the physical
+energy supplied by the real-axis limits of the canonical
+solutions. This conclusion concerns only the weaker
+quantifier. For a uniform limit over the full open strip
+the Wronskian already gives the required finite zero set
+and the additional entire function vanishes. Theorem~\ref{thm:g7-classification}
+then fixes the locations and multiplicities of the strip zeros
+through the integer tuple.
+
+
+\subsection{Matching finitely many real asymptotic coefficients}
+
+The failure in Theorem~\ref{thm:g7-weak-counter} persists
+if one requires the two real-axis coefficients to be the
+physical vacuum values. In fact any fixed finite number of
+the corresponding higher coefficients can be fixed at their
+vacuum values simultaneously.
+
+\begin{cor}\label{cor:g7-finite-data}
+Let $Q_{\varnothing}$ be the canonical positive vacuum
+solution at fixed $a,r$. For every integer $N\ge0$ there is
+a continuum of projectively distinct solutions of the
+Wronskian, positive on the real axis, with no zeros in the
+closed strip and satisfying
+\[
+ \log Q(\pm x+\ii y)-\log Q_{\varnothing}(\pm x+\ii y)
+         =O_\eta(e^{-(2N+3)x})\qquad
+             (x\to+\infty,\quad |y|\le H-\eta)
+\]
+for every $\eta>0$. The logarithms are real on the real
+axis. All the constructed solutions fail the uniform
+open-strip estimate.
+\end{cor}
+
+\begin{proof}
+Use the entire function $g$ constructed above. For
+$0\le j\le N+1$ set
+\[
+       u_j(z)=e^{(2j+1)z}
+                   \left(\frac{g(e^{2z})}{g(0)}\right)^{2N+3}.
+\]
+These real entire functions are antiperiodic. On each
+smaller substrip they are $O_\eta(e^{-(2N+3)x})$
+at $x=\operatorname{Re}z\to+\infty$ and have expansions
+at the negative end
+\[
+ u_j(z)=\sum_{n=j}^{N+1}c_{nj} e^{(2n+1)z}
+               +O_\eta(e^{(2N+5)x}),\qquad c_{jj}=1 .
+\]
+The first estimate uses $2j+1\le2N+3$ and the sector
+bound on $g$. The expansion follows from the Taylor series
+at zero. Write $c_{nj}=0$ for $n<j$.
+
+Fix a large positive $M$ and use the additional function
+\[
+ h(z)=\tau u_{N+1}(M+z)+
+         \sum_{\sigma=\pm1}\sum_{j=0}^N
+                 t_{\sigma j}u_j(M-\sigma z)
+\]
+with small real parameters $\tau,t_{\sigma j}$.
+Replace $\lambda h_M$ by $h$ in
+\eqref{eq:g7-modified-vacuum}--\eqref{eq:g7-newQ},
+replacing $\lambda D_M$ by $D(x)=h(x+\ii d)+h(x-\ii d)$.
+The smallness required for the same contraction is
+independent of $M$, by the uniform bounds for translated
+and reflected functions on those two lines.
+The resulting $\ell$ is continuously differentiable in
+the parameters in the supremum norm. Indeed the fixed
+point equation has derivative in $\ell$ of the form
+$I-vK_s*$, with
+\[
+       0\le v(x)=1-e^{-\ell(x)}
+          \le\min(e^{-r/2},e^{B+r/2-r\cosh x}).
+\]
+The derivative is invertible by its Neumann series.
+For each parameter $t$ the differentiated equation gives
+$\partial_t\ell=v(\partial_t D+K_s*\partial_t\ell)$,
+so $|\partial_t\ell(x)|\le C e^{-r\cosh x}$ with $C$
+independent of $M$. These estimates permit differentiation
+of every fixed exponential moment.
+
+At end $\sigma$, with $\sigma\operatorname{Re}z\to+\infty$,
+the coefficient of $e^{-\sigma(2n+1)z}$ in
+$\mathcal C\ell(z)$ is
+\[
+                   2(-1)^n\int_{\R}e^{\sigma(2n+1)u}
+                                           \ell(u)\,\dd\nu(u).
+\]
+This expansion through $n=N$ has error
+$O_\eta(e^{-(2N+3)|\operatorname{Re}z|})$ on each smaller
+substrip. Indeed the finite geometric expansion of
+$1/\cosh(z-u)$ in $e^{-2\sigma(z-u)}$ has remaining
+denominator $1+e^{-2\sigma(z-u)}$, bounded away from
+zero there, and the required moment is finite.
+
+For each end $\sigma$ and $0\le n\le N$ take the difference
+from the vacuum coefficient of $e^{-\sigma(2n+1)z}$ in
+$h+\mathcal C\ell$, multiplied by $e^{-(2n+1)M}$. At zero
+parameters these differences vanish. Their Jacobian with
+respect to $t_{\sigma' j}$ has entries
+\[
+           \mathbf{1}_{\{\sigma=\sigma'\}}c_{nj}
+                              +O(e^{-(2n+1)M}).
+\]
+The direct term is triangular at each end and the error
+comes from the moment derivatives just estimated.
+Hence for sufficiently large fixed $M$ the Jacobian is
+invertible. The implicit function theorem gives parameters
+$t_{\sigma j}(\tau)$ keeping all the differences zero on a
+neighborhood of $\tau=0$. The functions $h$ for distinct
+$\tau$ are distinct. Indeed their expansions first
+determine all $t_{\sigma j}$ by triangularity, after which
+the coefficient of $u_{N+1}(M+z)$ is unique. The parameter
+$\tau=0$ gives the vacuum. Omitting that parameter, apply
+Theorem~\ref{thm:g7-strip} to conclude.
+\end{proof}
+
+
+\subsection{Matching all orders at once}
+
+\begin{theorem}\label{thm:g7-all-data}
+The same continuum in Corollary~\ref{cor:g7-finite-data}
+can be chosen to work simultaneously for all $N\ge0$.
+In particular, each solution so obtained has the entire
+asymptotic expansion of the vacuum logarithm, on each
+smaller substrip and at both ends. This holds also after
+any fixed number of derivatives in $z$.
+\end{theorem}
+
+\begin{proof}
+We use profiles whose translates tend to zero also on
+compact sets meeting the edges. First the function $g$ in
+the proof of Theorem~\ref{thm:g7-weak-counter} has an
+expansion to all orders
+\begin{equation}\label{eq:g7-gseries}
+     g(w)=\frac1w+\sum_{l=2}^k \frac{\gamma_l}{w^l}
+                 +O_{\eta,k}(|w|^{-k-1}),
+                 \qquad |\arg w|\le\pi-\eta .
+\end{equation}
+Indeed all polynomial moments of $f$ on $\partial\Omega$
+converge absolutely. A finite geometric expansion of
+$-1/(v-w)$ under the integral gives the stated remainder,
+since $|v-w|\ge c_\eta |w|$ for large $|w|$ in the sector.
+For the coefficient of $1/w$ the horizontal integrals
+cancel by periodicity. The right vertical integral, directed
+upwards, gives
+\[
+   \frac1{2\pi}\int_{-\pi}^{\pi}
+                  \exp(\exp(1-\ii t))\,\dd t=1
+\]
+by the exponential series. A real translation preserves
+the expansion with this leading coefficient.
+
+For $j\ge0$ put $n_j=2j+1$ and
+\[
+ U_j(z)=e^{-z}\left(e^{-2z}g(e^{-2z})^2\right)^{j+1}.
+\]
+These real entire functions are antiperiodic. At the
+negative end \eqref{eq:g7-gseries} gives an expansion in
+positive odd powers of $e^z$ beginning with $e^{n_j z}$
+with coefficient one. At the positive end the Taylor
+series of $g$ at zero gives an expansion in positive odd
+powers of $e^{-z}$ starting at degree $n_j+2$. The
+first assertion is uniform on smaller substrips and the
+second is uniform in all heights. Thus for each real
+$M>0$ the profiles
+\[
+ V_{\sigma j,M}(z)=e^{-n_jM} U_j(M-\sigma z),
+                                    \qquad \sigma=\pm1,
+\]
+have coefficient one at degree $n_j$ at end $\sigma$,
+zero at the same degree at the opposite end, and no
+earlier coefficients. For $0\le q<n_j$, $0<\eta<H$,
+they satisfy
+\begin{equation}\label{eq:g7-vprofile}
+ \sup_{|\operatorname{Im}z|\le H-\eta}
+   e^{q|\operatorname{Re}z|}|V_{\sigma j,M}(z)|
+            \le C_{\eta,j,q} e^{-(n_j-q)M}.
+\end{equation}
+This follows from the corresponding weighted bound for
+$U_j$ and the triangle inequality. In addition
+$V_{\sigma j,M}\to0$ uniformly on each compact set of
+the whole plane as $M\to\infty$ for fixed $j$. Here it
+is essential that $M-\sigma z$ tends to the end with
+the ordinary Taylor expansion.
+
+Let $\mathfrak D$ be the closed ball of radius $r/2$ in
+bounded continuous real functions on $\R$ with supremum
+norm. For $D\in\mathfrak D$ write $\ell_D$ for the
+solution of \eqref{eq:g7-modified-vacuum} with $D$ in
+place of $\lambda D_M$. Then $\ell_0$ is the vacuum
+solution. For all $D,\widetilde D\in\mathfrak D$,
+\[
+    |\ell_D(x)-\ell_{\widetilde D}(x)|
+       \le C_r e^{-r\cosh x}\|D-\widetilde D\|_\infty .
+\]
+Indeed the contraction gives first the uniform Lipschitz
+bound with a constant depending only on $r$. Substitution
+in the equation and the mean value bound for the outer
+logarithm give the displayed estimate. In particular
+\[
+ c_{\sigma j}(D)=2(-1)^j\int_{\R}
+               e^{\sigma n_j u}(\ell_0-\ell_D)(u)\,\dd\nu(u)
+\]
+is bounded and Lipschitz for each fixed $j$. These are
+the target coefficients of the antiperiodic term.
+
+Put $U_*(z)=e^z g(e^{2z})^2/g(1)^2$, so $U_*(0)=1$.
+This function is real entire, antiperiodic and has
+expansions to all odd orders at both ends by
+\eqref{eq:g7-gseries}. For real $|\tau|\le1$ and
+$D\in\mathfrak D$ we seek
+\[
+ h_{\tau,D}=\tau U_*+R_{\tau,D},\qquad
+ R_{\tau,D}=\sum_{j\ge0}\sum_{\sigma=\pm1}
+               t_{\sigma j}(\tau,D)V_{\sigma j,M_j}.
+\]
+Use distance $|\tau-\widetilde\tau|+
+\|D-\widetilde D\|_\infty$ on the parameter set. Fix
+an arbitrarily small $\epsilon>0$. At stage $j$ let
+$t_{\sigma j}$ be $c_{\sigma j}(D)$ minus the coefficient
+at degree $n_j$ at end $\sigma$ of the partial sum for $h$
+through the preceding stage, including $\tau U_*$. This
+is bounded and Lipschitz on the whole parameter set by
+induction. Its bound may be large, but it is independent
+of the still unchosen $M_j$. Choosing $M_j$ cannot change
+the prescribed coefficients through degree $n_j$.
+
+Take $\eta_j=\min(a/2,1/(j+1))$. Choose $M_j$ so large
+that the sum over $\sigma$ of the two profiles multiplied
+by their $t_{\sigma j}$ has both supremum norm and
+Lipschitz constant at most $2^{-j-1}\epsilon$ in both norms below.
+\[
+ \sup_{|z|\le j+1}|\,\cdot\,|,
+ \qquad
+ \sup_{|\operatorname{Im}z|\le H-\eta_j}
+       e^{2j|\operatorname{Re}z|}|\,\cdot\,|.
+\]
+This is possible by the compact convergence and
+\eqref{eq:g7-vprofile}. In particular $R$ is entire in
+$z$ and both its bound and its parameter Lipschitz
+constant on $|\operatorname{Im}z|\le d$ are at most
+$\epsilon$. The series for $h$ has precisely the target
+coefficients to all orders. Indeed for any fixed smaller
+substrip and expansion through degree $n_J$, all
+sufficiently late profiles have a summable bound in the
+norm with weight $e^{(n_J+2)|\operatorname{Re}z|}$.
+The finitely many intermediate terms start no earlier
+than degree $n_J+2$, with their own finite bounds. This
+proves the required remainder estimate.
+
+Finally define
+\[
+ \mathcal M_\tau(D)(x)
+      =h_{\tau,D}(x+\ii d)+h_{\tau,D}(x-\ii d),
+       \qquad C_*=\sup_{|\operatorname{Im}z|\le d}|U_*(z)|.
+\]
+For $\epsilon$ sufficiently small and then $|\tau|$ small,
+$2(|\tau|C_*+\epsilon)\le r/2$ and $2\epsilon<1$.
+Thus $\mathcal M_\tau$ maps $\mathfrak D$ into itself and
+has contraction constant at most $2\epsilon$. The fixed
+point $D_\tau$ satisfies
+\[
+  \|D_\tau-D_{\widetilde\tau}\|_\infty\le
+          \frac{2(C_*+\epsilon)}{1-2\epsilon}
+                    |\tau-\widetilde\tau|.
+\]
+Consequently $\tau\mapsto h_{\tau,D_\tau}(0)$ is the
+identity plus a function of Lipschitz constant smaller
+than $1/2$ if $\epsilon$ was chosen small enough.
+At $\tau=0$ the zero deformation is a fixed point by the
+coefficient recursion and hence is the unique one.
+We obtain distinct nonzero terms at every distinct
+nonzero $\tau$ in the chosen interval.
+
+With $h=h_{\tau,D_\tau}$ use
+$Q=\exp(-A+h+\mathcal C\ell_{D_\tau})$. The fixed point
+identity is exactly the condition needed in the extension
+proof of Theorem~\ref{thm:g7-weak-counter}. The deformation
+is now analytic in the space variable, so the corresponding
+logarithm has the smoothness needed for that proof.
+The target coefficients cancel those of
+$\mathcal C(\ell_{D_\tau}-\ell_0)$ at every order. This
+gives the asserted asymptotics. Cauchy's inequalities on
+slightly larger substrips give the derivative assertion.
+The uniform open-strip condition would force $h=0$ by
+Theorem~\ref{thm:g7-strip}. Finally the uniqueness of $h$
+there proves projective distinctness.
+\end{proof}
+
+\section{Uniqueness for a fixed transfer and multiplicative factors}
+\label{sec:g7-gauge}
+
+Continue with $H=\pi/2$, $d=H-a$, $p=\pi-a$ and
+$0<a<H$. Write $U_c(z)=U(z+\ii c)$ for any function $U$,
+and $U^*(z)=\overline{U(\bar z)}$. We first establish
+uniqueness for a specified transfer. In this step we only
+need locally uniform asymptotics in height as in
+\eqref{eq:g7-substrip}.
+
+\begin{lemma}\label{lem:g7-sameT}
+Let $Q$ and $F$ be entire solutions of
+\eqref{eq:baxter-wronskian} and \eqref{eq:g7-substrip}
+at the same parameters. If
+\[
+             (Q_a+Q_{-a})F=(F_a+F_{-a})Q ,
+\]
+then $F=\pm Q$. In particular a real transfer implies a real
+solution.
+\end{lemma}
+\begin{proof}
+The mixed Casoratian
+\[
+           C=Q_{a/2}F_{-a/2}-F_{a/2}Q_{-a/2}
+\]
+is $\ii a$-periodic, by taking the difference
+$C_{a/2}-C_{-a/2}$. It tends to zero at both ends uniformly
+for $|\operatorname{Im}z|\le a/2$ since each factor is
+evaluated at height at most $a<H$. Thus $C=0$ by
+Liouville's theorem. Consequently $h=F/Q$ is meromorphic
+and $\ii a$-periodic. A pole at $z$ would require
+$Q(z)=Q(z+\ii a)=0$, contrary to
+\begin{equation}\label{eq:g7-unshift}
+                     Q Q_\pi-Q_a Q_p=1 .
+\end{equation}
+Interchanging $F$ and $Q$ also excludes zeros of $h$.
+Substitution in \eqref{eq:g7-unshift} gives $h h_p=1$.
+
+The harmonic function $u=\log|h|$ is $\ii a$-periodic,
+satisfies $u_p=-u$ and is $o(e^{|x|})$ uniformly on a
+period by the common leading asymptotics. Each Fourier
+coefficient of nonzero index $j$ solves
+$u_j''=(2\pi j/a)^2u_j$. Its growth at both ends forces
+it to vanish. The mean vanishes by $u_p=-u$. It follows
+that $|h|=1$, so $h$ is constant, and $h^2=1$.
+For the last assertion apply this to $F=Q^*$.
+If $Q^*=-Q$, the Wronskian on the real axis would give
+$1=-|Q_H|^2+|Q_d|^2$, impossible since $Q_d$ tends to
+zero at both ends by \eqref{eq:g7-substrip}.
+\end{proof}
+
+\begin{cor}\label{cor:g7-tangentT}
+Let $Q$ be as in Lemma~\ref{lem:g7-sameT}. Suppose that
+$V$ is entire, satisfies the first variation of
+\eqref{eq:baxter-wronskian} at $Q$, and
+$V/Q=o(e^{|x|})$ uniformly for $|y|\le a$ at both ends.
+If the transfer variation vanishes, that is,
+\[
+                    (V_a+V_{-a})Q=(Q_a+Q_{-a})V ,
+\]
+then $V=0$.
+\end{cor}
+\begin{proof}
+The mixed Casoratian with $V$ in place of $F$ is periodic
+and tends to zero by the same estimates. Hence $h=V/Q$
+is $\ii a$-periodic and entire by \eqref{eq:g7-unshift}.
+Varying \eqref{eq:g7-unshift} gives $h+h_p=0$.
+The Fourier coefficient argument of
+Lemma~\ref{lem:g7-sameT} applied to each of its real and
+imaginary parts gives $h=0$.
+\end{proof}
+
+\subsection{Factors preserving each of the two products}
+
+\begin{prop}\label{prop:g7-gauge}
+Let $Q$ be an entire solution of
+\eqref{eq:baxter-wronskian}. Suppose that $F=hQ$ is entire
+and the two products in that equation agree separately for
+$Q$ and $F$. If $a/\pi$ is irrational, or rational with
+even denominator in lowest terms, $h=\pm1$.
+If $a/\pi=m/n$ in lowest terms with $n$ odd, all possible
+factors are exactly the nonvanishing entire functions with
+\[
+               h_{2\pi/n}=h,\qquad h_{\pi/n}h=1 .
+\]
+If $Q$ and $F$ both satisfy \eqref{eq:g7-substrip}, the
+only possibilities in this last case are again $h=\pm1$.
+\end{prop}
+\begin{proof}
+As meromorphic identities we have $h_\pi h=h_{\pi-2a}h=1$,
+giving periods $2\ii a$ and $2\pi\ii$. Dense periods give
+the irrational assertion. In the rational case the period
+$2\pi\ii/n$ follows by B\'ezout's identity. For $n$ even
+this makes $h_\pi=h$, and for $n$ odd it makes
+$h_\pi=h_{\pi/n}$. When $n$ is odd one of $m$ and $n-m$
+is even, so either $\ii a$ or $\ii p$ is also a period.
+A pole is impossible by \eqref{eq:g7-unshift}, and
+$h_\pi h=1$ excludes zeros. The two conditions displayed in
+the proposition suffice since both $n$ and $n-2m$ are odd.
+Finally $n\ge3$, so the period of height $2\pi/n$ fits
+strictly inside the physical strip. Use the same harmonic
+argument as in Lemma~\ref{lem:g7-sameT}, with nonzero
+frequencies $nj$ and zero mean by the reciprocal relation.
+\end{proof}
+
+\subsection{What fails for limits on individual horizontal lines}
+
+For completeness we distinguish a still weaker reading of
+(Q2), with the asymptotic required at each fixed height but
+without uniformity on the smaller closed substrips. Under
+that reading there is an explicit nonuniqueness even when
+the entire zero divisor is prescribed.
+
+\begin{theorem}\label{thm:g7-ray-gauge}
+Take $a/\pi=m/n$ in lowest terms with $n$ odd, and any
+canonical real solution $Q$ of Theorem~\ref{thm:entire-baxter}.
+There is a real one-parameter family of entire solutions
+$F_t$, $F_0=Q$, distinct even modulo overall sign, with
+the following properties.
+\begin{enumerate}
+\item They are real on $\R$, with the same zeros as $Q$
+on the entire plane and both Wronskian products unchanged.
+\item For every fixed real $y$ the quotient has a logarithm
+satisfying
+\[
+   \log (F_t/Q)(x+\ii y)=O_{y,t}(e^{-n|x|})
+                  \qquad(|x|\to\infty).
+\]
+In particular each fixed line in the physical strip has
+the requested leading asymptotic. The two real-axis energy
+coefficients following Theorem~\ref{thm:entire-baxter}
+are unchanged.
+\item For $m$ even the transfers are also identical. For
+$m$ odd their quotients are $(F_t/Q)^{-2}$ relative to
+the original transfer.
+\end{enumerate}
+None with $t\ne0$ satisfies \eqref{eq:g7-substrip}.
+\end{theorem}
+\begin{proof}
+We construct a nonzero real odd entire function $G$ with
+$G(w)=O_\theta(|w|^{-1})$ on every fixed ray
+$w=|w|e^{\ii\theta}$ at infinity. Let
+\[
+ \Omega=\{u+\ii v:u>1,\ \pi<v<3\pi\},\qquad
+ B(w)=\exp(e^w),\qquad
+ I(w)=\frac1{2\pi\ii}\int_{\partial\Omega}
+                    \frac{B(\zeta)}{\zeta-w}\,\dd\zeta ,
+\]
+using the positive orientation. The horizontal sides have
+$|B(u+\ii v)|=\exp(-e^u)$, so the integral converges
+absolutely away from the contour. Define $D=I$ outside
+$\overline\Omega$ and $D=I-B$ inside $\Omega$.
+This defines an entire function across the contour,
+including the corners. Indeed one can deform a compact
+piece of boundary past any chosen point, with the two
+values of the integral differing by $B(w)$ by the residue
+theorem.
+
+Every fixed ray eventually lies outside the strip
+$\overline\Omega$. On $|\zeta|\le|w|/2$ the Cauchy
+integral costs $O(1/|w|)$, and on the rest the boundary
+weight has a superexponentially small tail. The distance
+of the ray from the contour is bounded below for all
+sufficiently large radii, even on the positive real ray.
+This proves the desired estimate for $D$ on every ray.
+Take
+\[
+                 G(w)=D(w)+D^*(w)-D(-w)-D^*(-w).
+\]
+It is real and odd. At $w=u+2\pi\ii$ as $u\to\infty$,
+every integral involved is bounded by its distance from
+the contour and the integrability of the boundary weight.
+Only the first term contains the interior subtraction.
+Thus $G(u+2\pi\ii)=-\exp(e^u)+O(1)$, proving nontriviality.
+
+Now take $h_t(z)=\exp(tG(e^{nz}))$ and $F_t=h_t Q$.
+The oddness of $G$ gives the reciprocal relation in
+Proposition~\ref{prop:g7-gauge}. The ray estimate gives
+the positive-end bound, and $G(0)=0$ gives the other
+end. Distinct parameters give distinct quotients even up
+to sign since $G$ is nonconstant. As $e^{\pm\ii na}=(-1)^m$,
+the two terms in the transfer numerator acquire the same
+factor $h_t$ for even $m$ and $1/h_t$ for odd $m$.
+The last assertion follows from
+Proposition~\ref{prop:g7-gauge}.
+\end{proof}
+
+In particular $a=2\pi/5$ gives examples with the same
+transfer, Wronskian products, entire zeros and real-axis
+energy coefficients. The horizontal-line condition alone
+cannot parametrize distinct orthogonal joint lines on the
+separable physical space. These examples do not apply to
+the locally uniform or full-strip interpretation of (Q2).
+
+\section{Separation by odd asymptotic coefficients at one end}
+\label{sec:g7-highcharges}
+
+Fix $0<a<\pi/2$ and $r>0$. For the canonical functions
+$Q_k$ of Theorem~\ref{thm:entire-baxter}, define
+$L_{j,k}^{\sigma}$ at the end $\sigma\in\{+1,-1\}$ by
+\[
+ \log|Q_k(\sigma x)|+\frac{r\cosh x}{2s}
+       \sim\sum_{j\ge1,\ j\ {\rm odd}} L_{j,k}^{\sigma}e^{-jx}
+                         \qquad(x\to+\infty).
+\]
+These are real coefficients independent of overall sign.
+Writing $t_i$ for the rapidities of $k$, one has
+\begin{equation}\label{eq:g7-odd-moment}
+ L_{j,k}^{\sigma}
+  =-\frac2j\sum_i e^{\sigma jt_i}
+    +\frac{(-1)^{(j-1)/2}}{\pi}
+               \int_\R e^{\sigma j u}\ell_k(u)\,\dd u .
+\end{equation}
+Indeed the product in \eqref{eq:baxter-first-strip} gives
+the first sum by the series of $\log((1-v)/(1+v))$.
+In the integral expand $2v/(1+v^2)$ with $v=e^{\sigma u-x}$
+by the finite geometric identity. The remainder is bounded
+by twice the first omitted power of $v$ and all exponential
+moments of $\ell_k$ exist. By uniqueness of asymptotic
+coefficients these are also the coefficients of the corrected
+sectorial logarithm of Lemma~\ref{lem:g7-odd-asymptotic}.
+
+\begin{theorem}\label{thm:g7-highcharges}
+For two distinct labels $k,k'$ and a fixed end $\sigma$,
+let $\Delta L_j=L_{j,k}^{\sigma}-L_{j,k'}^{\sigma}$.
+There exists a least positive odd $h$ such that
+$\sin(ha)\Delta L_h\ne0$. As $j$ tends to infinity through
+odd integers,
+\begin{equation}\label{eq:g7-odd-asymptotic}
+ \Delta L_j
+   =\frac{(-1)^{(j-1)/2}}{\pi}\,
+         2\cos(hd)\Delta L_h\,\Gamma(j-h)
+          (2/r)^{j-h}\big(1+O(j^{-1})\big).
+\end{equation}
+In particular all sufficiently high odd coefficients at
+either chosen end distinguish the two labels.
+\end{theorem}
+
+\begin{proof}
+By reflection we may take $\sigma=+1$.
+Let $U(\zeta)$ be the difference of the two corrected
+logarithms in Lemma~\ref{lem:g7-odd-asymptotic}, with
+$\zeta=e^z$. Its coefficients are $\Delta L_j$.
+Suppose first that every coefficient with $\sin(ja)\ne0$
+vanishes. Unless $a/\pi=m/n$ in lowest terms with $n$ odd,
+this makes the whole expansion zero. In that case $U=0$
+by \eqref{eq:g7-gevrey} and the half-plane submean argument
+following that lemma. Exponentiation then gives
+$Q_k=\pm Q_{k'}$.
+
+In the exceptional case put $\delta=\pi/n\le a$.
+Every surviving index is an odd multiple of $n$. Hence
+\[
+         U(e^{\ii\delta/2}\zeta)+U(e^{-\ii\delta/2}\zeta)
+\]
+has zero expansion, with \eqref{eq:g7-gevrey} uniform in
+the closed right half-plane outside a disk since
+$\delta/2<a$. The same submean argument makes this sum
+identically zero. Exponentiating gives the meromorphic
+identity $f(z+\ii\delta)f(z)=1$ for $f=Q_k/Q_{k'}$,
+as the two constant signs square to one. In particular
+$2\ii\delta$ is a period. Since one of $m,n-m$ is even,
+either $\ii a$ or $\ii p$ is a period. A pole would require
+two zeros of $Q_{k'}$ separated by that period, contrary
+to \eqref{eq:g7-unshift}. Thus $f$ is entire. At both
+ends it is bounded uniformly on $|\operatorname{Im}z|\le
+\delta$ by Lemma~\ref{lem:g7-odd-asymptotic}. This covers
+a period, so Liouville's theorem gives $f=\pm1$.
+In both cases the strip zeros would coincide, forcing
+identical labels by (I), (B). This proves existence of $h$.
+
+For the size of the difference, use
+$Y_k(x)=Q_k(x+\ii d)Q_k(x-\ii d)$.
+The expansion at the two heights gives
+\[
+  \log Y_k(x)\sim -r\cosh x+
+     \sum_{j\ge1,\ j\ {\rm odd}}2\cos(jd)L_{j,k}^{+}e^{-jx}.
+\]
+Here the logarithm is real on the positive tail and the
+constant phase drops out. For odd $j$,
+$\cos(jd)=(-1)^{(j-1)/2}\sin(ja)$. Subtracting, then using
+$\ell_k=\log(1+Y_k)$, yields
+\[
+  \ell_k(x)-\ell_{k'}(x)
+     =2\cos(hd)\Delta L_h\,e^{-r\cosh x-hx}
+                                    (1+O(e^{-x})).
+\]
+On a fixed positive tail the substitution $u=e^x$ in
+\eqref{eq:g7-odd-moment} now gives the gamma integral
+\[
+  \int_0^\infty u^{j-h-1} e^{-ru/2}\,\dd u
+       =\Gamma(j-h)(2/r)^{j-h}
+\]
+up to a lower cutoff and a relative error $O(1/j)$.
+Indeed $e^{-r/(2u)}=1+O(u^{-1})$ there, and decreasing
+the gamma index by one costs a factor $r/(2(j-h-1))$.
+The omitted bounded interval, the complementary part of
+the original moment and the finite rapidity sums are all
+$O(C^j)$ for a fixed $C$, negligible at this precision.
+This gives \eqref{eq:g7-odd-asymptotic}.
+\end{proof}
+
+\section{The Wronskian on the full space after heat regularization}
+\label{sec:g7-heat}
+
+We work at fixed $0<a<\pi/2$ and $r=mL>0$. The following
+bounds are scalar and use only the solutions just classified.
+Write $M_k$ for the length of $k$, $E_k=E_k^{\rm T}$, and
+$T_k$ for the periodic transfer of $Q_k$.
+
+\begin{lemma}\label{lem:g7-sublinear}
+For each compact $D\subset\C$ there is a $C_D$ such that
+\[
+ \sup_{z\in D}(|Q_k(z)|+|T_k(z)|)\le
+                \exp(C_D(1+M_k)).
+\]
+As $k$ leaves finite subsets of the label set,
+$E_k\to+\infty$ and $(1+M_k)/E_k\to0$.
+In particular, for every $\tau>0$ and $B<\infty$,
+\begin{equation}\label{eq:g7-heat-sum}
+       \sum_k \exp(-\tau E_k+B M_k)<\infty .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Write $M=M_k$ and omit $k$ on the scalar functions. In the
+physical strip the representation \eqref{eq:baxter-first-strip}
+has
+\[
+       |P_t|\le1,\qquad 0\le\operatorname{Re}\mathcal C\ell
+                  \le B_r/2 .
+\]
+The exponential factor is thus bounded above and away from
+zero on every bounded part of this strip, uniformly in $k$.
+Moreover
+\[
+ \left|\tanh\frac{x+\ii y}{2}\right|^2
+           =\frac{\cosh x-\cos y}{\cosh x+\cos y}.
+\]
+Consequently on any bounded part with $|y|\ge\eta>0$
+in the strip, $|Q|\ge\exp(-C_\eta(1+M))$. The shifted
+Wronskian
+\[
+ Q(w)Q(w-\ii\pi)=1+Q(w-\ii a)Q(w-\ii p)
+\]
+therefore bounds $|Q|$ above by $\exp(C(1+M))$ for
+$H\le\operatorname{Im}w\le H+a/2$ on a fixed bounded
+horizontal range. Both numerator arguments are in the
+physical strip, and the denominator has absolute height
+at least $H-a/2$. Reflection gives the lower band.
+
+Fix $X>0$. To bound the transfer quotient on
+$|\operatorname{Re}z|\le X$, $|\operatorname{Im}z|\le p/2$,
+enlarge the rectangle on each vertical side by a distance
+between one and two. Each new real coordinate $x$ can
+be chosen to satisfy
+\[
+ \sum_{j=1}^M -\log|\tanh((x-t_j)/2)|
+       \le M\int_\R -\log|\tanh(u/2)|\,\dd u .
+\]
+Indeed the integral is finite and the average over the
+unit interval is bounded by this right side. The displayed
+identity for the modulus of the hyperbolic tangent gives
+the same lower bound on the product along that entire
+vertical side. On the horizontal sides use $|y|=p/2$.
+The numerator of $T$ is controlled by the preceding
+extension since $p/2+a=H+a/2$. The entire transfer therefore
+satisfies the desired upper bound on the rectangle by
+the maximum principle. Use periodicity and finitely many
+applications of the linear recurrence for $Q$ to cover $D$.
+
+To control the number of roots, $\ell(x)\le e^{B_r-r\cosh x}$ gives
+$E_k=m\sum_i\cosh t_i+O(1)$ uniformly. Multiplying (B)
+by $\operatorname{sgn}k_i$ and summing gives
+\[
+ 2\pi\sum_i|k_i|\le r\sum_i|\sinh t_i|+
+                       M B_r\int_\R|A_s|\,\dd\nu .
+\]
+Indeed the pair contributions are nonpositive by the
+ordering of the labels and the principal scattering phase.
+It follows that $E_k\ge c(M+\sum_i|k_i|)-C$ with $c>0$.
+In particular the unweighted heat sum is finite by comparison
+with the product of geometric sums over all integers $j$
+with ratios $\exp(-c\tau(1+|j|))$.
+
+Suppose along a sequence that $M\to\infty$ but $E_k/M$
+is bounded above. The empirical probabilities
+$\mu_M=M^{-1}\sum_i\delta_{t_i}$ have uniformly bounded
+$\cosh$ moment and thus a weakly convergent subsequence
+with probability limit $\mu$. On any bounded interval $(u,v)$
+the first and last roots therein, if present, have lifted
+phases differing by at least $2\pi$ times their index
+difference. The term $r\sinh x+\Phi(x)$ is bounded on
+the interval independently of $M$. The remaining phase is
+$\sum_j\delta(x-t_j)$ with derivative $2\pi\sum_j K_s(x-t_j)$.
+Consequently
+\[
+  \mu_M((u,v))\le \int_u^v(K_s*\mu_M)(x)\,\dd x
+                           +\frac{C_{u,v}}M .
+\]
+Pass to the limit using the open-set inequality for weak
+convergence and continuity of the integrated kernel.
+This gives $\mu\le (K_s*\mu)\,\dd x$ on intervals and
+hence on Borel sets by regularity. Both sides have mass
+one, so equality holds. The characteristic function of
+$K_s\,\dd x$ has modulus strictly less than one at every
+nonzero frequency since its density is positive. The
+convolution identity would force the characteristic function
+of $\mu$ to vanish at every nonzero frequency, contrary
+to continuity at zero. This proves the asserted ratio
+limit for unbounded lengths, and bounded lengths are
+covered by the first energy bound. Absorb $B M_k$ into
+$\tau E_k/2$ outside a finite set to obtain
+\eqref{eq:g7-heat-sum}.
+\end{proof}
+
+Take the Hilbert space with orthonormal basis indexed by
+the tuples. Write $\Pi_k$ for its coordinate projections,
+and $\mathsf H,\mathsf P,\mathsf C$ for the diagonal
+operators with entries $E_k$, $2\pi\sum k_i/L$ and
+$(-1)^{M_k}$ on their maximal domains. For $\tau>0$ put
+\[
+ \mathsf Q_\tau(z)=\sum_k e^{-\tau E_k}Q_k(z)\Pi_k,\qquad
+ \mathsf T_\tau(z)=\sum_k e^{-\tau E_k}T_k(z)\Pi_k .
+\]
+This formulation makes explicit which statements can be
+transported by any unitary spectral identification.
+
+\begin{theorem}\label{thm:g7-heat}
+The two families are entire in the trace norm. For every
+$\tau,\upsilon>0$ the following hold in trace class on
+the full Hilbert space.
+\begin{align*}
+ \mathsf Q_\tau(z+\ii H)\mathsf Q_\upsilon(z-\ii H)
+ -\mathsf Q_\tau(z+\ii d)\mathsf Q_\upsilon(z-\ii d)
+               &=e^{-(\tau+\upsilon)\mathsf H},\\
+ \mathsf T_\tau(z)\mathsf Q_\upsilon(z)
+     &=\mathsf Q_{\tau+\upsilon}(z+\ii a)
+                           +\mathsf Q_{\tau+\upsilon}(z-\ii a).
+\end{align*}
+Let $C_+=1$ and $C_-=\mathsf C$. The following limits also
+hold in trace norm.
+\begin{equation}\label{eq:g7-b-heat}
+ \lim_{x\to+\infty}e^x
+ \left(C_\pm e^{r\cosh x/(2s)}\mathsf Q_\tau(\pm x)
+              -e^{-\tau\mathsf H}\right)
+   =-\frac2m(\mathsf H\pm\mathsf P)e^{-\tau\mathsf H}.
+\end{equation}
+At $\tau=0$, the undamped $\mathsf Q_0(z)$ is bounded on
+the closed physical strip and the Wronskian holds there
+as an identity of bounded operators for real centers.
+\end{theorem}
+
+\begin{proof}
+The lemma gives absolute, locally uniform convergence in
+trace norm. The product identities follow coordinatewise,
+and boundedness for $\tau=0$ follows from
+$|Q_k(x+\ii y)|\le e^{B_r/2}$ for $|y|\le H$.
+For the limits, on the real line use
+\[
+ e^x\left|(\pm1)^{M_k} P_t(\pm x)-1\right|
+       \le 2\sum_i e^{\pm t_i},\qquad
+ 0\le e^x\mathcal C\ell(\pm x)
+          \le 2\int_\R e^{\pm u}\ell(u)\,\dd\nu(u).
+\]
+The first bound follows by telescoping a product of factors
+of modulus at most one. The second is uniform in the label by the same decay of $\ell$.
+The rescaled diagonal difference before the heat weight is
+bounded by a constant times $1+\sum_i\cosh t_i$, which is
+summable after the heat weight by the lemma. Its limit is
+$b_\pm$ from Section~\ref{sec:entire-baxter}. The energy
+and momentum identities there and in Section~\ref{sec:setup}
+give \eqref{eq:g7-b-heat} by dominated convergence.
+\end{proof}
+
+\section{What the scalar result gives for Claim 3}
+In \cite[Claim 3]{T} the other side of the proposed bijection
+consists of states of the continuum sinh-Gordon Hamiltonian.
+Suppose a complete orthogonal family of simultaneous eigenlines
+has been constructed, one per sorted tuple $k$ with the energy
+and momentum in Section~\ref{sec:setup}. In the open subcritical
+range Theorem~\ref{thm:g7-classification} then gives precisely a
+bijection between those lines and the solutions normalized by
+$Q(x)e^{r\cosh x/(2s)}\to1$ as $x\to+\infty$. Indeed both
+sides have the identical label set. The inverse map takes the
+zeros in increasing order and computes (B). With $b_\pm$
+as in Section~\ref{sec:entire-baxter}, the energy and momentum
+are $-m(b_++b_-)/4$ and $-m(b_+-b_-)/4$.
+Sending each coordinate vector to a unit vector on the
+corresponding physical line transports the trace class
+identities of Theorem~\ref{thm:g7-heat} to that space.
+The resulting operators are independent of the chosen phases.
+
+Counting both signs would give two functions for each line.
+At a multiple energy, arbitrary superpositions in that energy
+space need not be simultaneous eigenvectors. The scalar
+classification alone neither constructs the Hamiltonian nor
+identifies any particular integral kernel with a conserved
+operator on it. Those are independent operator questions.
+
+\begin{thebibliography}{9}
+\bibitem{T} J. Teschner, \emph{On the spectrum of the sinh-Gordon model
+in finite volume}, Nuclear Physics B \textbf{799} (2008), 403--429.
+\href{https://doi.org/10.1016/j.nuclphysb.2008.01.021}{Journal version}.
+\bibitem{Tv} J. Teschner, \emph{On the spectrum of the Sinh-Gordon
+model in finite volume}, revised preprint,
+\href{https://arxiv.org/abs/hep-th/0702214v6}{hep-th/0702214v6} (2017).
+\end{thebibliography}
+\end{document}
