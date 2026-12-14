@@ -228,10 +228,10 @@
 ]
   \noindent{\small\bfseries\color{accent}\textsc{Abstract.}}\enspace
   {\small
-  We prove the sinh-Gordon energy and multiplicity formulas on a spatial circle of arbitrary circumference throughout the subcritical coupling range $0 < b^2 < 1$.
+  We prove the Sinh-Gordon energy and multiplicity formulas on a spatial circle of arbitrary circumference throughout the subcritical coupling range $0 < b^2 < 1$.
   Individual physical eigenlines are constructed by continuation from the Baxter integral kernel at small charge.
-  Under a uniform asymptotic condition on the open strip, we classify all entire sinh-Gordon Wronskian solutions up to sign, and we exhibit counterexamples showing that the weaker substrip asymptotic fails to select the physical spectrum.
-  For compact sine-Gordon theory, we carry out a scalar reconstruction from two chiral Baxter equations throughout the attractive regime $0 < a < 1/2$.
+  Under a uniform asymptotic condition on the open strip, we classify all entire Sinh-Gordon Wronskian solutions up to sign, and we exhibit counterexamples showing that the weaker substrip asymptotic fails to select the physical spectrum.
+  For compact Sine-Gordon theory, we carry out a scalar reconstruction from two chiral Baxter equations throughout the attractive regime $0 < a < 1/2$.
   Continuation of the thermal coefficients then yields a spectral determinant across the full subcritical range $0 < g^2 < 8\pi$ that retains winding, Bloch twist, spatial momentum, and multiplicity.
   At the resonant couplings we fix the additive energy normalization by a finite part.
   We also establish an infrared obstruction showing that infinitely many energy branches are excluded from regular counting configurations at fixed charge.}
@@ -248,8 +248,8 @@
 \markboth{Main results and scope}{}
 \noindent{\large\bfseries\color{ink} Main results and scope}\par\smallskip
 \noindent
-Write $L > 0$ for the spatial circumference, $R = L/(2\pi)$ for the circle radius, $r = mL$ in sinh-Gordon theory, and $b^2 = g^2/(8\pi) \in (0,1)$ for the dimensionless coupling.
-In the compact sine-Gordon model write $a = b^2 \in (0,1)$ (whereas in the sinh-Gordon quantization equations of Part~I, the symbol $a$ locally denotes the scattering angle $\pi b^2/(1+b^2) \in (0,\pi/2)$).
+Write $L > 0$ for the spatial circumference, $R = L/(2\pi)$ for the circle radius, $r = mL$ in Sinh-Gordon theory, and $b^2 = g^2/(8\pi) \in (0,1)$ for the dimensionless coupling.
+In the compact Sine-Gordon model write $a = b^2 \in (0,1)$ (whereas in the Sinh-Gordon quantization equations of Part~I, the symbol $a$ locally denotes the scattering angle $\pi b^2/(1+b^2) \in (0,\pi/2)$).
 Theorem~\ref{thm:g6-final} on page~\pageref{thm:g6-final} collects both Hamiltonian energy rules and their exact normalizations.
 Table~\ref{tab:main-results} summarizes the scope and key theorem pointers across the monograph, and Figure~\ref{fig:gordon-architecture} maps the logical dependencies among the twenty parts.
 
@@ -272,7 +272,7 @@ Table~\ref{tab:main-results} summarizes the scope and key theorem pointers acros
       Theorem~\ref{thm:g6-realcontinuation} establishes invariance of the physical eigenlines under the Fourier Baxter kernels for $b^2 < 1/4$ and their projective identification for $b^2 < 1/5$.
       The full spectral formula extends across $0 < b^2 < 1$ via continuation of the normalized eigenvalues. \\
     \addlinespace[4pt]
-    Compact sine-Gordon spectrum & $0 < a < 1$ ($0 < g^2 < 8\pi$) &
+    Compact Sine-Gordon spectrum & $0 < a < 1$ ($0 < g^2 < 8\pi$) &
       Theorem~\ref{thm:g6-scalar-all} determines the initial heat sums for $0 < a < 1/2$.
       Theorems~\ref{thm:g6-thermalabsolute} and~\ref{thm:g6-thermalmomentum} carry out the continuation and yield spectral determinants whose zeros at $\ee^{tE}$ have order equal to the multiplicity of $E$ at fixed momentum.
       Theorem~\ref{thm:g6-thermalfields} constructs the limiting operators with time-slice fields, and Corollary~\ref{cor:g6-thermal-os} gives the ground-state reconstruction. \\
@@ -427,15 +427,15 @@ Table~\ref{tab:main-results} summarizes the scope and key theorem pointers acros
     \draw[sgarr] (sg6.south) -- ( 3.85, 0 |- final.north);
 
   \end{tikzpicture}
-  \caption{Logical architecture of the twenty parts of the monograph, separating the sinh-Gordon ($0 < b^2 < 1$) and compact sine-Gordon ($0 < a < 1$) spectral programs while showing shared continuum and chiral links (dashed arrows).}
+  \caption{Logical architecture of the twenty parts of the monograph, separating the Sinh-Gordon ($0 < b^2 < 1$) and compact Sine-Gordon ($0 < a < 1$) spectral programs while showing shared continuum and chiral links (dashed arrows).}
   \label{fig:gordon-architecture}
 \end{figure}
 
 
 \clearpage
 \monographpart{I}{Quantization and weak coupling}{%
-  We formulate the finite-volume sinh-Gordon quantization equations and prove global strict monotonicity, uniqueness, real analyticity, and common-strip holomorphy of their roots across the full scattering range $0 < a < \pi/2$.
-  We then establish weak-coupling expansions of the integral equations, the constructive continuum Hamiltonians, the full heat traces, and individual energy levels through $O(g^4)$ (with $O(g^6)$ error), together with an exponentially small band-width bound in the compact sine-Gordon Bloch phase.}
+  We formulate the finite-volume Sinh-Gordon quantization equations and prove global strict monotonicity, uniqueness, real analyticity, and common-strip holomorphy of their roots across the full scattering range $0 < a < \pi/2$.
+  We then establish weak-coupling expansions of the integral equations, the constructive continuum Hamiltonians, the full heat traces, and individual energy levels through $O(g^4)$ (with $O(g^6)$ error), together with an exponentially small band-width bound in the compact Sine-Gordon Bloch phase.}
 
 \section[Cylinder models and quantization]{Models, quantization equations, and proof strategy}\label{sec:setup}
 
@@ -459,26 +459,26 @@ We consider two subcritical two-dimensional scalar models on $\R/L\Z$:
   \]
   where $m > 0$ parametrizes the proposed energies.
   After rescaling to the unit-radius circle, the hyperbolic interaction carries the dimensionless coefficient $\kappa = \mu_{\sh}\,R^{\,2+2b^2}$ in the convention of~\eqref{eq:g4-scaling}.
- \item \emph{Compact sine-Gordon model ($0 < g^2 < 8\pi$).}
+ \item \emph{Compact Sine-Gordon model ($0 < g^2 < 8\pi$).}
   The field takes values in the circle $\R/(2\pi g^{-1}\Z)$ of target period $2\pi/g$, decomposed into spatial winding sectors $w \in \Z$ and quasiperiodic Bloch twist phases $\theta = 2\pi\nu$ with $\nu \in \R/\Z$.
-  In the compact sine-Gordon sections, the dimensionless coupling is written $a = b^2 = g^2/(8\pi) \in (0,1)$ (attractive for $0 < a < 1/2$ and repulsive for $1/2 < a < 1$), with Destri--de~Vega coupling parameter $p = a/(1-a)$, chiral shift parameter $\kappa = g^2/8 = \pi a$, soliton mass $M > 0$, and rescaled unit-radius interaction coefficient $\mu_{\sg}\,R^{\,2-g^2/(4\pi)}$ in the convention of~\eqref{eq:g4-sinescale}.
+  In the compact Sine-Gordon sections, the dimensionless coupling is written $a = b^2 = g^2/(8\pi) \in (0,1)$ (attractive for $0 < a < 1/2$ and repulsive for $1/2 < a < 1$), with Destri--de~Vega coupling parameter $p = a/(1-a)$, chiral shift parameter $\kappa = g^2/8 = \pi a$, soliton mass $M > 0$, and rescaled unit-radius interaction coefficient $\mu_{\sg}\,R^{\,2-g^2/(4\pi)}$ in the convention of~\eqref{eq:g4-sinescale}.
 \end{enumerate}
 \end{definition}
 
-\begin{assumption}[Part~I sinh-Gordon parameter regime]\label{m4c01:assump:part1}
-Throughout Part~I, unless explicitly stated otherwise in the compact sine-Gordon subsections, we adopt the hyperbolic (sinh-Gordon) parameter conventions of Definition~\ref{m4c01:def:cylinder}(i) with $0 < b < 1$, $a = \pi b^2/(1+b^2) \in (0, \pi/2)$, $s = \sin a$, and $r = mL > 0$.
+\begin{assumption}[Part~I Sinh-Gordon parameter regime]\label{m4c01:assump:part1}
+Throughout Part~I, unless explicitly stated otherwise in the compact Sine-Gordon subsections, we adopt the hyperbolic (Sinh-Gordon) parameter conventions of Definition~\ref{m4c01:def:cylinder}(i) with $0 < b < 1$, $a = \pi b^2/(1+b^2) \in (0, \pi/2)$, $s = \sin a$, and $r = mL > 0$.
 \end{assumption}
 
 \begin{remark}[Mass parametrization and dual notation conventions]\label{m4c01:rem:mass-conventions}
 In Standing Assumption~\ref{m4c01:assump:part1}, the parameter $m > 0$ enters as the mass scale of the proposed energies, and Section~\ref{sec:ham} fixes the exact relation between $m$ and the bare interaction coefficient.
 Identifying $m$ independently as the infinite-volume scattering mass is a separate problem.
-Because sinh-Gordon and compact sine-Gordon follow distinct standard notations in the literature, the symbols $a$ and $\kappa$ play dual roles across the monograph as recorded in Definition~\ref{m4c01:def:cylinder}: $a$ denotes the scattering angle $\pi b^2/(1+b^2)$ in Parts~I--II and~XX, whereas $a$ denotes $b^2 = g^2/(8\pi)$ in the compact sine-Gordon parts.
+Because Sinh-Gordon and compact Sine-Gordon follow distinct standard notations in the literature, the symbols $a$ and $\kappa$ play dual roles across the monograph as recorded in Definition~\ref{m4c01:def:cylinder}: $a$ denotes the scattering angle $\pi b^2/(1+b^2)$ in Parts~I--II and~XX, whereas $a$ denotes $b^2 = g^2/(8\pi)$ in the compact Sine-Gordon parts.
 Likewise, $\ell(x)$ denotes $\log(1 + Y(x))$ in the quantization equations, whereas $\ell$ locally denotes a length in the zero-mode coordinate in the ultraviolet proofs.
 \end{remark}
 
 \subsection{Real roots and energy}
 
-Following the published conventions of~\cite[pp.~404--405]{T}, we formulate the finite-volume sinh-Gordon quantization system and its smooth lift.
+Following the published conventions of~\cite[pp.~404--405]{T}, we formulate the finite-volume Sinh-Gordon quantization system and its smooth lift.
 
 \begin{definition}[Sinh-Gordon scattering kernels, quantization equations, and smooth lift]\label{m4c01:def:quant}
 Fix $a \in (0, \pi/2)$, $s = \sin a \in (0,1)$, and $r = mL > 0$.
@@ -523,17 +523,17 @@ Dropping the half-integer shift $i - (M+1)/2$ while modifying the phase branch w
 \subsection{Assertions, headline theorems, and limits of the comparison}
 
 The energy identity and completeness form distinct conjectures in~\cite[Conjectures~2 and~1]{T}.
-The probabilistic construction of the sinh-Gordon Hamiltonian in~\cite[Section~1.4.1]{GGV} raises the problem of deriving its complete spectrum, since the existence of commuting charges alone does not evaluate their joint eigenvalues.
+The probabilistic construction of the Sinh-Gordon Hamiltonian in~\cite[Section~1.4.1]{GGV} raises the problem of deriving its complete spectrum, since the existence of commuting charges alone does not evaluate their joint eigenvalues.
 
 Across the full monograph, Theorem~\ref{thm:g6-final} on page~\pageref{thm:g6-final} collects the unified Hamiltonian spectral lists and exact additive normalizations for both cylinder models.
-For sinh-Gordon theory, Theorem~\ref{thm:g4-exact-small} establishes the exact energy identity at small charge, Theorem~\ref{thm:g5-full} and Corollary~\ref{cor:g6-resolution} establish the complete spectrum and exact multiplicities throughout $0 < b^2 < 1$, and Theorem~\ref{thm:g7-classification} together with Corollary~\ref{cor:g7-claim} establish the uniform strip classification and normalized Claim~3 of~\cite{T}.
-For compact sine-Gordon theory, Theorem~\ref{thm:g6-scalar-all} determines the attractive heat sums for $0 < a < 1/2$, Theorems~\ref{thm:g6-thermalabsolute} and~\ref{thm:g6-thermalmomentum} continue the momentum-resolved spectral determinants across $0 < a < 1$, and Corollary~\ref{cor:g6-infinitely-many} establishes the infrared counting obstruction at $a = 2/5$.
+For Sinh-Gordon theory, Theorem~\ref{thm:g4-exact-small} establishes the exact energy identity at small charge, Theorem~\ref{thm:g5-full} and Corollary~\ref{cor:g6-resolution} establish the complete spectrum and exact multiplicities throughout $0 < b^2 < 1$, and Theorem~\ref{thm:g7-classification} together with Corollary~\ref{cor:g7-claim} establish the uniform strip classification and normalized Claim~3 of~\cite{T}.
+For compact Sine-Gordon theory, Theorem~\ref{thm:g6-scalar-all} determines the attractive heat sums for $0 < a < 1/2$, Theorems~\ref{thm:g6-thermalabsolute} and~\ref{thm:g6-thermalmomentum} continue the momentum-resolved spectral determinants across $0 < a < 1$, and Corollary~\ref{cor:g6-infinitely-many} establishes the infrared counting obstruction at $a = 2/5$.
 
 In Part~I, we begin with a global analysis of the real quantization system and a perturbative comparison on fixed energy windows.
 
 \begin{theorem}[Comparison in a fixed energy window]\label{thm:main}
 Fix $m, L > 0$ and an upper endpoint $B$ lying outside the massive free spectrum shifted by its Casimir energy.
-Equip the sinh-Gordon Hamiltonian with the scalar subtraction of Section~\ref{sec:ham}.
+Equip the Sinh-Gordon Hamiltonian with the scalar subtraction of Section~\ref{sec:ham}.
 For all sufficiently small $g > 0$, the eigenvalues of the Hamiltonian below $B$ stand in multiplicity-preserving bijection with the solutions of~\eqref{eq:ET} below $B$, and whenever the window is nonempty this bijection satisfies
 \[
  \max_{E^{\mathrm{T}}_k < B} \bigl|E^{\mathrm{QFT}}_k - E^{\mathrm{T}}_k\bigr| \le C_{B,m,L}\, g^4.
@@ -544,8 +544,8 @@ The matching can be chosen to preserve total spatial momentum, though it need no
 The proof of Theorem~\ref{thm:main} is completed at the end of Section~\ref{sec:ham}, after deriving the weak-coupling expansions of the quantization equations in Section~\ref{m4c01:sec:weakT} and of the continuum Hamiltonians in Section~\ref{sec:ham}.
 Theorem~\ref{thm:second-level} sharpens the remainder to $O(g^6)$ for any fixed energy window, without asserting uniformity as the window endpoint $B$ tends to infinity.
 
-\begin{remark}[Compact sine-Gordon target, Bloch fibers, and lattice regularization]\label{m4c01:rem:sg-target}
-In sine-Gordon theory, we distinguish a compact circle-valued target from a real zero mode moving in a periodic potential.
+\begin{remark}[Compact Sine-Gordon target, Bloch fibers, and lattice regularization]\label{m4c01:rem:sg-target}
+In Sine-Gordon theory, we distinguish a compact circle-valued target from a real zero mode moving in a periodic potential.
 The latter operator decomposes into a direct integral of Bloch fibers, and the spectrum of a single fiber need not exhaust that of the direct integral.
 Niccoli and Teschner~\cite{NT} treat a lattice regularization.
 In Section~\ref{sec:sgfree}, we compare against the continuum proposal of~\cite{DDV,FRT,FRTodd}, whose charge sectors and complex-root rules preclude a direct application of~\textup{(I)} and~\textup{(B)}.
@@ -565,7 +565,7 @@ Putting $R = L/(2\pi)$ and rescaling to the unit-radius circle, the exponential 
 \]
 in the respective conventions of~\eqref{eq:g4-scaling} and~\eqref{eq:g4-sinescale}.
 Varying the unit-radius coefficient over $(0,\infty)$ covers every positive circumference at fixed charge.
-The dimensionless mass $mL$ (or $ML$ in sine-Gordon) is invariant under a simultaneous change of units.
+The dimensionless mass $mL$ (or $ML$ in Sine-Gordon) is invariant under a simultaneous change of units.
 This invariance explains why an ultraviolet comparison alone cannot establish spectral equality at arbitrary mass.
 
 \paragraph{Sinh-Gordon energy identification.}
@@ -586,7 +586,7 @@ Sections~\ref{sec:g4-flips} and~\ref{sec:g4-spacings} supply two independent est
 The resulting inequality~\eqref{eq:g4-dense-reverse} is evaluated on a dense subspace.
 Every summand in the difference has a definite sign, so no cancellation between distinct physical eigenlines can occur.
 
-\paragraph{Compact sine-Gordon energy identification.}
+\paragraph{Compact Sine-Gordon energy identification.}
 Near either end of the spectral cylinder, the two chiralities again enter with unequal strengths.
 Section~\ref{sec:sg-weak-flips} retains the stronger chiral evolution exactly.
 A commutator expresses the first weak coefficient as a divided difference of free transfers.
@@ -600,7 +600,7 @@ For each physical line, the first two asymptotic terms on the closed right half-
    \left(E + \tau P + \frac{M^2 L}{4}\tan\Bigl(\frac{\pi p}{2}\Bigr)\right)
    + O(|z|^{-3}),
 \]
-where $p = a/(1-a)$ is the Destri--de~Vega coupling parameter used in the sine-Gordon sections.
+where $p = a/(1-a)$ is the Destri--de~Vega coupling parameter used in the Sine-Gordon sections.
 The Hamiltonian fixes the coefficient on the positive real ray, and fusion combined with a Cauchy integral extends it to the boundary in Theorem~\ref{thm:g4-oddexp} before any root pattern is imposed.
 
 \paragraph{Root selection and physical transfers.}
@@ -611,7 +611,7 @@ To separate genuine physical transfers from spurious scalar candidates, the test
 Distinct products can generate the same transfer eigenvalue, so they are quotiented out before this test is applied.
 
 \begin{remark}[Conventions for spectral comparisons]\label{m4c01:rem:comp-conventions}
-The symbol $E^{\mathrm{T}}_k$ always denotes a number computed from the sinh-Gordon quantization equations~\eqref{eq:ET}.
+The symbol $E^{\mathrm{T}}_k$ always denotes a number computed from the Sinh-Gordon quantization equations~\eqref{eq:ET}.
 The eigenvalues of the unit-radius probabilistic Hamiltonian of~\cite{GGV} are denoted by $\lambda_j$.
 At circle radius $R = L/(2\pi)$, the two quantities compared in that normalization are
 \[
@@ -619,14 +619,14 @@ At circle radius $R = L/(2\pi)$, the two quantities compared in that normalizati
  \qquad\text{and}\qquad
  R E^{\mathrm{T}}_k + \frac{1}{12} + \frac{RL m^2}{8\sin a},
 \]
-where $\gamma = g/\sqrt{2\pi}$ and $a = \pi\gamma^2/(4+\gamma^2) = \pi b^2/(1+b^2)$ is the sinh-Gordon scattering angle.
+where $\gamma = g/\sqrt{2\pi}$ and $a = \pi\gamma^2/(4+\gamma^2) = \pi b^2/(1+b^2)$ is the Sinh-Gordon scattering angle.
 The final two terms restore the Casimir and bulk scalars and cancel from all energy gaps.
-The compact sine-Gordon analysis uses the soliton mass $M$ near the free-fermion point $a = b^2 = 1/2$, with the target period and spatial winding specified prior to each spectral comparison.
+The compact Sine-Gordon analysis uses the soliton mass $M$ near the free-fermion point $a = b^2 = 1/2$, with the target period and spatial winding specified prior to each spectral comparison.
 Section~\ref{sec:remaining} records the joint-spectrum conclusions that follow directly from the energy computation.
 \end{remark}
 
 \paragraph{Ultraviolet comparisons, level crossings, and compact row selection.}
-In sinh-Gordon theory, set $b = \gamma/2$, $A = \log(2/(mL))$, and $\kappa = \mu R^{2+2b^2}$ under the mass convention~\eqref{eq:array-mass}.
+In Sinh-Gordon theory, set $b = \gamma/2$, $A = \log(2/(mL))$, and $\kappa = \mu R^{2+2b^2}$ under the mass convention~\eqref{eq:array-mass}.
 The empty tuple indexes $n = 1$, and $n-1$ zeros in the integer tuple index the higher primaries.
 The radial momentum $p_n$ incorporates the full one-sided reflection phase.
 For $1 \le n \le c A$ with $c > 0$ sufficiently small, the common asymptotic expansion of $\lambda_{n-1}$ and $\Lambda_{0^{n-1}}$ is
@@ -645,7 +645,7 @@ On the quantization side, the product of the first two incoming corrections surv
 For excited states near crossings, Theorem~\ref{thm:matched-window} covers all states through energy $3$, or through $6 - |K|$ at fixed spatial momentum $2\pi K/L$ with $|K| \le 2$.
 When leading energies approach closely enough to mix, the effective interaction is encoded in the finite matrix~\eqref{eq:spin-matrix}, and formula~\eqref{eq:local-trace-correction} supplies the common correction for smooth spectral test functions supported below these endpoints.
 
-In the compact sine-Gordon sections, where $\kappa = g^2/8 = \pi b^2$, a candidate entire function $f$ with the prescribed multiplier defines a candidate transfer eigenvalue
+In the compact Sine-Gordon sections, where $\kappa = g^2/8 = \pi b^2$, a candidate entire function $f$ with the prescribed multiplier defines a candidate transfer eigenvalue
 \[
  t_f(u) = \frac{f(u + \ii\kappa) + f(u - \ii\kappa)}{f(u)}.
 \]
@@ -1365,7 +1365,7 @@ The product comparison from Proposition~\ref{m4c01:prop:coercive}(iii) then yiel
 \subsection{A criterion for equality with the cylinder Hamiltonian}
 
 \begin{definition}[Analytically parametrized cylinder Hamiltonian and heat trace]\label{m4c01:def:hcyl}
-For fixed $0 < \gamma < 2$ and radius $R = L/(2\pi)$, let $H(\mu)$ denote the unit-radius sinh-Gordon Hamiltonian constructed in~\cite{GGV}.
+For fixed $0 < \gamma < 2$ and radius $R = L/(2\pi)$, let $H(\mu)$ denote the unit-radius Sinh-Gordon Hamiltonian constructed in~\cite{GGV}.
 Given real analytic functions $\mu(r) > 0$ and $d(r) \in \R$ on $r \in (0, \infty)$, define
 \[
  H_{\mathrm{cyl}}(r) = R^{-1} H\bigl(\mu(r) R^{2 + \gamma^2/2}\bigr) + d(r),
@@ -1403,7 +1403,7 @@ A finite-order perturbative expansion, or asymptotics restricted to $r \to 0$ or
 \end{remark}
 
 
-\section[Weak coupling in integral equations]{Weak coupling in the sinh-Gordon integral equations}
+\section[Weak coupling in integral equations]{Weak coupling in the Sinh-Gordon integral equations}
 \label{m4c01:sec:weakT}
 
 We next derive the weak-coupling ($s \downarrow 0$) expansion of the solutions and proposed energies of~\textup{(I)} and~\textup{(B)} for any fixed finite integer multiset.
@@ -1547,7 +1547,7 @@ Reversing the index order within each group negates $X$ by uniqueness of the min
 Because $DP(X)$ commutes with this reversal and $Q(X)$ is invariant under it, the vector $Y$ is invariant as well, yielding $\sum_a X_{j,a} Y_{j,a} = \sum_a X_{j,a}^3 = 0$.
 \end{proof}
 
-\begin{theorem}[Weak-coupling expansion of sinh-Gordon roots and energies]\label{thm:weakT}
+\begin{theorem}[Weak-coupling expansion of Sinh-Gordon roots and energies]\label{thm:weakT}
 Fix $r > 0$ and a finite integer multiset $d = (d_j)_{j \in \Z}$.
 For all sufficiently small $s > 0$, the principal-phase equations~\textup{(I)} and~\textup{(B)} admit a unique solution with distinct ordered real rapidities for $d$.
 As $s \downarrow 0$,
@@ -1614,7 +1614,7 @@ Formal perturbation theory alone would leave undetermined the number of eigenval
 \subsection{Subtractions and the free operator}
 
 \begin{definition}[Time-zero Gaussian fields and continuum Hamiltonians $H_z$ and $H_m$]\label{m4c01:def:Hz}
-Fix $m, L > 0$ and set $z = g$ for sinh-Gordon or $z = \ii g$ for compact sine-Gordon (zero spatial winding and periodic zero mode), with $g > 0$ small.
+Fix $m, L > 0$ and set $z = g$ for Sinh-Gordon or $z = \ii g$ for compact Sine-Gordon (zero spatial winding and periodic zero mode), with $g > 0$ small.
 Decompose the time-zero field as $\phi = q + \eta$ according to the following conventions.
 \begin{enumerate}
  \item The spatial average $q$ ranges over $\R$ when $z = g$ and over $[-\pi/g, \pi/g]$ with identified endpoints when $z = \ii g$.
@@ -1755,7 +1755,7 @@ For every $\lambda > 0$, there exist constants $d > 0$, $g_0 > 0$, and $C < \inf
 \]
 \end{lemma}
 \begin{proof}
-We give full details because the sine-Gordon zero-mode interval $[-\pi/g, \pi/g]$ grows as $1/g$.
+We give full details because the Sine-Gordon zero-mode interval $[-\pi/g, \pi/g]$ grows as $1/g$.
 We establish a tail estimate for the event $W_z(q) < d|q| - v$ at large $v > 0$, setting $\epsilon = 1/4$ as in Lemma~\ref{m4c01:lem:chaostail}.
 
 \emph{Case 1: Real $z = g$.}
@@ -1950,7 +1950,7 @@ This second computation applies to the compact zero-winding Hamiltonian $H_{\ii 
 \end{remark}
 
 
-\section[Comparison of sinh-Gordon heat traces]{Comparison of the full sinh-Gordon heat traces}
+\section[Comparison of Sinh-Gordon heat traces]{Comparison of the full Sinh-Gordon heat traces}
 \label{sec:heat-trace}
 
 We can sum the first interaction correction over the entire spectrum without needing lower bounds on gaps between distinct free energy levels.
@@ -2108,7 +2108,7 @@ for a fixed $d' > 0$.
 The unweighted second moment $\E_J[V_{g,J}^2]$ is likewise $O(g^4)$ by~\eqref{eq:heat-vmoment}.
 \end{proof}
 
-\begin{theorem}[Order-$g^2$ matching of the full sinh-Gordon heat traces]\label{thm:heat-comparison}
+\begin{theorem}[Order-$g^2$ matching of the full Sinh-Gordon heat traces]\label{thm:heat-comparison}
 Fix $m, L, \tau > 0$.
 As real $z = g \downarrow 0$, both normalized traces
 \[
@@ -2134,7 +2134,7 @@ Passing to the limit $J \to \infty$ via Lemma~\ref{m4c01:lem:heat-cutoff}(i),(ii
 \end{proof}
 
 
-\section[Next coefficient of the heat trace]{The next coefficient of the full sinh-Gordon trace}
+\section[Next coefficient of the heat trace]{The next coefficient of the full Sinh-Gordon trace}
 \label{sec:heat-four}
 
 We now extend the heat-trace match of Theorem~\ref{thm:heat-comparison} through degree four in $g$ at arbitrary positive periods $(r, T)$ (for a perturbative comparison of one-particle levels, see also~\cite{BBLW}).
@@ -2145,7 +2145,7 @@ Let $G$ denote the mass-one Green function on the torus of periods $(r, T)$, and
 Write $D = (G - G_\infty)(0) = \Delta_\tau$, set $I_j = \int G^j$ with respect to torus area measure for $j \in \{2, 4\}$, and set $I_{4,\infty} = \int_{\R^2} G_\infty^4$.
 \end{definition}
 
-\begin{theorem}[Fourth-order matching of the full sinh-Gordon heat traces]\label{thm:heat-four}
+\begin{theorem}[Fourth-order matching of the full Sinh-Gordon heat traces]\label{thm:heat-four}
 Let $Z$ denote either trace in Theorem~\ref{thm:heat-comparison}, and set $\lambda = g^2/8$.
 At any fixed positive periods $r, T > 0$,
 \begin{equation}\label{eq:heat-four}
@@ -2717,7 +2717,7 @@ Summing over all ten complementary splits (represented by the factor $1/2$ in~\e
 Since the integrated Wick powers applied to any fixed occupation vector converge in norm as the mode cutoff is removed and $R_E$ is bounded, the cancellation persists in the limit, proving that $M_E$ is diagonal.
 \end{proof}
 
-\begin{theorem}[Order-$g^4$ matching of individual sinh-Gordon eigenvalues]\label{thm:second-level}
+\begin{theorem}[Order-$g^4$ matching of individual Sinh-Gordon eigenvalues]\label{thm:second-level}
 In Theorem~\ref{thm:main}, the matching error can be sharpened to $C_{B,m,L}\, g^6$.
 In particular, the $g^4$-coefficient of the dimensionless energy $E_d/m$ attached to any fixed integer occupation $d$ equals
 \[
@@ -2755,8 +2755,8 @@ The cluster-rank identity of Proposition~\ref{m4c01:prop:compression} then exhau
 Combining Lemma~\ref{m4c01:lem:second-diag} with $s = g^2/8 - g^4/(64\pi) + O(g^6)$ and the finite-window exclusion completes the proof.
 \end{proof}
 
-\begin{corollary}[Order-$g^4$ expansion for compact sine-Gordon eigenvalues]\label{cor:second-sine}
-In the compact sine-Gordon theory of~\eqref{eq:H-z} with periodic zero mode and zero spatial winding, every fixed free energy window as in Theorem~\ref{thm:main} admits the eigenvalue expansion
+\begin{corollary}[Order-$g^4$ expansion for compact Sine-Gordon eigenvalues]\label{cor:second-sine}
+In the compact Sine-Gordon theory of~\eqref{eq:H-z} with periodic zero mode and zero spatial winding, every fixed free energy window as in Theorem~\ref{thm:main} admits the eigenvalue expansion
 \[
  \frac{E^{\mathrm{QFT}}_d}{m}
  = \frac{E^{\mathrm{free}}_d}{m}
@@ -2776,10 +2776,10 @@ The residual is $O(g^6)$ because the second-order effective operator $z^4(U - V 
 The cluster-rank and spectral-projection argument in the periodic space then applies by~\eqref{eq:compact} and Proposition~\ref{m4c01:prop:compression}.
 \end{proof}
 
-\subsection{Dependence on the sine-Gordon Bloch phase}
+\subsection{Dependence on the Sine-Gordon Bloch phase}
 
 \begin{definition}[Quasiperiodic Bloch fiber operators]\label{m4c01:def:bloch}
-Return to physical units in the zero spatial winding sector of the compact sine-Gordon model.
+Return to physical units in the zero spatial winding sector of the compact Sine-Gordon model.
 Put $P = 2\pi/g$ and impose the quasiperiodic zero-mode boundary condition $f(P/2) = \ee^{\ii\theta} f(-P/2)$ ($\theta \in \R/(2\pi\Z)$) on the form domain of~\eqref{eq:H-z} at $z = \ii g$.
 Write $H_\theta$ for the resulting self-adjoint operator and $E_j(\theta)$ for its ordered eigenvalues counted with multiplicity.
 \end{definition}
@@ -2873,12 +2873,12 @@ Since the resulting quadratic forms on the fixed periodic form domain vary conti
 \end{proof}
 
 % ==================== SLICE 2 ====================
-\monographpart{II}{Reflection phases and Baxter functions}{We analyze the ultraviolet regime of the sinh-Gordon model from both sides and construct the scalar Baxter functions associated with real rapidities. First, Liouville scattering matrices yield exponentially accurate quantization rules and completeness in bounded ultraviolet energy windows for the constructive Hamiltonian, while a dilogarithm cut identity and one-sided differential equations match the primary, level-one, and level-two branches of the quantization equations to exponential precision. Finally, we pass bijectively between real rapidity solutions and entire Baxter solutions of the Wronskian relation, establish a quantitative $O(N^{-2})$ continuum limit from the odd lattice equations, and rule out nonreal zeros in a central band and at large volume.}
+\monographpart{II}{Reflection phases and Baxter functions}{We analyze the ultraviolet regime of the Sinh-Gordon model from both sides and construct the scalar Baxter functions associated with real rapidities. First, Liouville scattering matrices yield exponentially accurate quantization rules and completeness in bounded ultraviolet energy windows for the constructive Hamiltonian, while a dilogarithm cut identity and one-sided differential equations match the primary, level-one, and level-two branches of the quantization equations to exponential precision. Finally, we pass bijectively between real rapidity solutions and entire Baxter solutions of the Wronskian relation, establish a quantitative $O(N^{-2})$ continuum limit from the odd lattice equations, and rule out nonreal zeros in a central band and at large volume.}
 
 \section[Liouville UV quantization]{Ultraviolet quantization from the two Liouville reflections}
 \label{sec:uv-reflections}
 
-In this section we work directly with the self-adjoint sinh-Gordon Hamiltonian of \cite{GGV}. As the spatial radius tends to zero, the two exponential interactions separate and yield a quantization rule with a remainder smaller than every inverse power of the logarithm of the radius. The analytic input is the scattering matrix of Liouville theory computed in \cite{BGKRV}, and no independent identification of a scattering mass with a bare coupling is required. We establish the fixed-momentum matching in Proposition~\ref{prop:uv-momentum}, deduce the scalar low-energy expansion in Theorem~\ref{thm:uv-real}, and extend the matching to arbitrary fixed oscillator levels in Corollary~\ref{cor:uv-every-level}.
+In this section we work directly with the self-adjoint Sinh-Gordon Hamiltonian of \cite{GGV}. As the spatial radius tends to zero, the two exponential interactions separate and yield a quantization rule with a remainder smaller than every inverse power of the logarithm of the radius. The analytic input is the scattering matrix of Liouville theory computed in \cite{BGKRV}, and no independent identification of a scattering mass with a bare coupling is required. We establish the fixed-momentum matching in Proposition~\ref{prop:uv-momentum}, deduce the scalar low-energy expansion in Theorem~\ref{thm:uv-real}, and extend the matching to arbitrary fixed oscillator levels in Corollary~\ref{cor:uv-every-level}.
 
 \begin{assumption}[Ultraviolet coupling regime and local reflection parameters]\label{m4c02:assump:uv-params}
 Throughout Sections~\ref{sec:uv-reflections} and~\ref{sec:uv-complete}, fix $0<\gamma<2$ and set $Q=\gamma/2+2/\gamma$ and $L=2\pi R$. Define the dimensionless coupling, logarithmic half-width, and Liouville normalization constant by
@@ -2891,7 +2891,7 @@ The symbols $\ell$, $\delta$, and $m$ in Sections~\ref{sec:uv-reflections} and~\
 \end{assumption}
 
 \begin{definition}[Unit-radius Hamiltonian and scalar Liouville reflection phase]\label{m4c02:def:uv-reflect}
-Write $H_\kappa$ for the unit-radius sinh-Gordon operator and $\lambda_0(\kappa)\le\lambda_1(\kappa)\le\cdots$ for its eigenvalues counted with multiplicity, so that the dimensionful operator is $R^{-1}H_\kappa$. Define the real analytic odd reflection phase $\delta(p)$ near $p=0$ by $\delta(0)=0$ and
+Write $H_\kappa$ for the unit-radius Sinh-Gordon operator and $\lambda_0(\kappa)\le\lambda_1(\kappa)\le\cdots$ for its eigenvalues counted with multiplicity, so that the dimensionful operator is $R^{-1}H_\kappa$. Define the real analytic odd reflection phase $\delta(p)$ near $p=0$ by $\delta(0)=0$ and
 \begin{equation}\label{eq:uv-reflect}
  -\mathcal{R}(p)=\ee^{\ii\delta(p)}
  =A_\gamma^{-2\ii p/\gamma}
@@ -3354,7 +3354,7 @@ The trace identity eliminates any finite counting discrepancy among ultraviolet 
 \section[UV asymptotics of real quantization]{Ultraviolet asymptotics of the real quantization equations}
 \label{sec:uv-tba}
 
-We now return to the notation of the real sinh-Gordon quantization system (I), (B), (E) introduced in Section~\ref{sec:setup}. We first estimate $\ell$ inside any long root-free interval (Lemma~\ref{lem:uv-tba-max}) and evaluate a dilogarithm cut functional at its maximum (Lemma~\ref{lem:s2-uv-tba-pressure}), then determine the root positions and ultraviolet energy expansion in Theorem~\ref{thm:uv-tba}. Subsection~\ref{sec:teschner-low} and the final subsection derive uniform low-energy exclusions (Proposition~\ref{prop:teschner-low}, Corollary~\ref{cor:teschner-low}) and exact bounds on the first gap (Proposition~\ref{prop:firstgap}).
+We now return to the notation of the real Sinh-Gordon quantization system (I), (B), (E) introduced in Section~\ref{sec:setup}. We first estimate $\ell$ inside any long root-free interval (Lemma~\ref{lem:uv-tba-max}) and evaluate a dilogarithm cut functional at its maximum (Lemma~\ref{lem:s2-uv-tba-pressure}), then determine the root positions and ultraviolet energy expansion in Theorem~\ref{thm:uv-tba}. Subsection~\ref{sec:teschner-low} and the final subsection derive uniform low-energy exclusions (Proposition~\ref{prop:teschner-low}, Corollary~\ref{cor:teschner-low}) and exact bounds on the first gap (Proposition~\ref{prop:firstgap}).
 
 \begin{assumption}[Real quantization parameters and one-source regime]\label{m4c02:assump:uv-tba}
 Throughout this section, let $a\in(0,\pi/2)$ and let $\ell=\log(1+Y)$ denote the solution of (I) in Section~\ref{sec:setup}. Set
@@ -3656,10 +3656,10 @@ By Proposition~\ref{prop:teschner-low} and the vacuum asymptotic of Theorem~\ref
 
 \subsection{The first gap of the proposed list}
 
-Proposition~\ref{prop:teschner-low} also yields an exact ordering statement that singles out the lowest excited level in the sinh-Gordon list at every coupling and circumference.
+Proposition~\ref{prop:teschner-low} also yields an exact ordering statement that singles out the lowest excited level in the Sinh-Gordon list at every coupling and circumference.
 
 \begin{proposition}[Ordering and exact bounds for the first spectral gap]\label{prop:firstgap}
-For every $r>0$ and every $a\in(0,\pi/2)$, the lowest two entries of the sinh-Gordon list are simple and correspond, in order, to the tuples $\varnothing$ and $(0)$. Their gap satisfies
+For every $r>0$ and every $a\in(0,\pi/2)$, the lowest two entries of the Sinh-Gordon list are simple and correspond, in order, to the tuples $\varnothing$ and $(0)$. Their gap satisfies
 \[
  r<L\big(E^{\mathrm{T}}_{(0)}-E^{\mathrm{T}}_{\varnothing}\big)
  <\sqrt{r^2+4\pi^2}.
@@ -3697,7 +3697,7 @@ At fixed $m,L>0$ as $g\downarrow0$, the isolated first free excitation and Theor
  E_1-E_0=m\left(1+\frac{g^2}{8\pi}
  \int_{\R}\frac{\dd x}{\ee^{r\cosh x}-1}\right)+O(g^4)
 \]
-in both the proposed and the constructive sinh-Gordon spectra. At fixed coupling as $L\downarrow0$, Corollary~\ref{cor:teschner-low} yields the common ultraviolet expansion
+in both the proposed and the constructive Sinh-Gordon spectra. At fixed coupling as $L\downarrow0$, Corollary~\ref{cor:teschner-low} yields the common ultraviolet expansion
 \[
  L(E_1-E_0)=\frac{3\pi a(\pi-a)}{4\log^2(2/(mL))}
  +O\big(\log^{-3}(2/(mL))\big).
@@ -4733,12 +4733,12 @@ For the second assertion, note that the two-sided uniformity of \eqref{eq:closed
 \end{proof}
 
 % ==================== SLICE 3 ====================
-\monographpart{III}{Spectral identities and thermal traces}{This part establishes exact spectral identities and thermal trace formulas linking the constructive cylinder Hamiltonians to integrable quantization equations. We first resolve the compact sine-Gordon Hamiltonian at the free-fermion point and analyze the Destri--de Vega counting equations together with their first-order coupling derivative. We then formulate exact torus heat-trace criteria, an exact Liouville spectral gluing expansion, and an ultraviolet thermal-trace analysis matching both leading linear growth and the order-one constant term through deformed half-line solutions and the Virasoro Kac determinant.}
+\monographpart{III}{Spectral identities and thermal traces}{This part establishes exact spectral identities and thermal trace formulas linking the constructive cylinder Hamiltonians to integrable quantization equations. We first resolve the compact Sine-Gordon Hamiltonian at the free-fermion point and analyze the Destri--de Vega counting equations together with their first-order coupling derivative. We then formulate exact torus heat-trace criteria, an exact Liouville spectral gluing expansion, and an ultraviolet thermal-trace analysis matching both leading linear growth and the order-one constant term through deformed half-line solutions and the Virasoro Kac determinant.}
 
-\section[Free-fermion compact sine-Gordon]{The compact sine-Gordon Hamiltonian at the free-fermion point}
+\section[Free-fermion compact Sine-Gordon]{The compact Sine-Gordon Hamiltonian at the free-fermion point}
 \label{sec:sgfree}
 
-This section diagonalizes the compact sine-Gordon Hamiltonian at the free-fermion coupling in every spatial winding sector and compares the resulting spectrum with the Destri--de Vega integral equation. We specify an energy-difference regulator on the bosonic Hilbert space with a winding-independent scalar subtraction and establish convergence in the norm resolvent sense.
+This section diagonalizes the compact Sine-Gordon Hamiltonian at the free-fermion coupling in every spatial winding sector and compares the resulting spectrum with the Destri--de Vega integral equation. We specify an energy-difference regulator on the bosonic Hilbert space with a winding-independent scalar subtraction and establish convergence in the norm resolvent sense.
 
 \begin{assumption}[Free-fermion coupling and winding sector]\label{m4c03:assump:sgfree-regime}
 Throughout Section~\ref{sec:sgfree}, fix spatial circumference $L > 0$, interaction parameter $\mu > 0$, mass $M = 2\pi\mu$, and coupling $g^2 = 4\pi$ in the kinetic normalization $\frac{1}{2}\int\abs{\nabla\phi}^2$. Take the field $\phi$ modulo $2\pi/g$, impose periodicity in the constant mode, and fix a spatial winding number $w \in \Z$ (in particular, $w = 0$ is the sector of periodic real lifts). Define the fermion boundary shift $a \in \{0, 1/2\}$ (used in this section only) and the associated momentum lattice by
@@ -4896,7 +4896,7 @@ Boundedness and self-adjointness of $W_\Lambda$ follow from Lemma~\ref{m4c03:lem
 At spectral parameter $\ii$, the diagonal resolvents $(D_\Lambda - \ii)^{-1}$ converge in operator norm to $(D - \ii)^{-1}$: when every excitation in $A \cup B$ satisfies $\abs{k} \le \Lambda$, the eigenvalues differ only by $C_{a,\Lambda} - C_a(M) \to 0$, whereas otherwise each excitation energy sum is at least $\Lambda$ while both $C_{a,\Lambda}$ and $C_a(M)$ remain uniformly bounded, giving resolvent difference $O(\Lambda^{-1})$. Conjugating back by $U_\Lambda$ preserves norm convergence because multiplying the fixed compact operator $(D - \ii)^{-1}$ on either side by strongly converging unitaries $U_\Lambda, U_\Lambda^*$ converges in operator norm. Thus $(H_\Lambda - \ii)^{-1} \to U^*(D - \ii)^{-1} U$ in operator norm on the original bosonic Hilbert space. For $w \ne 0$, the condition $\abs{A} - \abs{B} = w$ excludes $A = B = \varnothing$.
 \end{proof}
 
-\subsection{Comparison with the sine-Gordon integral equation}
+\subsection{Comparison with the Sine-Gordon integral equation}
 
 \begin{definition}[Destri--de Vega kernel and pure-hole candidate energy]\label{m4c03:def:sgfree-ddv-kernel}
 Following \cite{DDV} under the quantization rules of \cite{FRT,FRTodd}, set $p = g^2/(8\pi - g^2)$ and $\ell = M L$. Define the Fourier multiplier and odd hole phase by
@@ -4941,7 +4941,7 @@ Theorem~\ref{thm:sgfree} also determines all mixed particle and antiparticle ene
 \end{remark}
 
 
-\section[Sine-Gordon counting functions]{Existence and uniqueness for sine-Gordon counting functions}
+\section[Sine-Gordon counting functions]{Existence and uniqueness for Sine-Gordon counting functions}
 \label{sec:sgcount}
 
 We now analyze the interacting Destri--de Vega equations directly. A real-axis reformulation yields an all-volume existence and uniqueness theorem in the repulsive vacuum ($p \ge 1$), governed by the negative jumps of the principal logarithm, and an exact first-order coupling derivative at the free-fermion point $p = 1$.
@@ -5205,7 +5205,7 @@ Consequently, the pure-particle basis state is an eigenvector of the compression
 \end{proof}
 
 \begin{remark}[Order of limits in coupling differentiation]\label{m4c03:rem:sgder-order}
-In Corollary~\ref{cor:sgder}, differentiation in the coupling precedes removal of the interaction cutoff $R$. Exchanging these two limits and identifying the resulting perturbation with the coupling variation of the interacting sine-Gordon Hamiltonian are separate problems.
+In Corollary~\ref{cor:sgder}, differentiation in the coupling precedes removal of the interaction cutoff $R$. Exchanging these two limits and identifying the resulting perturbation with the coupling variation of the interacting Sine-Gordon Hamiltonian are separate problems.
 \end{remark}
 
 
@@ -5216,7 +5216,7 @@ This section derives exact torus heat-trace formulas expressed solely in terms o
 
 \subsection{A Mellin transform in the hyperbolic coupling}
 
-\begin{assumption}[Unit-radius sinh-Gordon loop regime]\label{m4c03:assump:torus-hyp}
+\begin{assumption}[Unit-radius Sinh-Gordon loop regime]\label{m4c03:assump:torus-hyp}
 Throughout this subsection, adopt the unit-radius conventions of Section~\ref{sec:uv-reflections}, fix $0 < \gamma < 2$, and fix a Euclidean time period $T > 0$.
 \end{assumption}
 
@@ -5240,7 +5240,7 @@ In a single real oscillator mode of correlation $\rho = \ee^{-j t}$, the Mehler 
 To control negative moments, restrict each mass $M_\pm$ to $I$. The bridge factors $\ee^{\pm\gamma B_t}$ are controlled by $\sup_{0 \le t \le T}\abs{B_t}$, which possesses all exponential moments. Applying H\"older's inequality against the $L^{1 + \epsilon}$ density bound and the stationary negative-moment bound of \cite[Lemma~2.4]{GGV} yields $\E[M_\pm^{-q}] < \infty$ for every $q > 0$.
 \end{proof}
 
-\begin{proposition}[Bessel and Mellin formulas for the sinh-Gordon heat trace]\label{m4c03:prop:torus-mellin}
+\begin{proposition}[Bessel and Mellin formulas for the Sinh-Gordon heat trace]\label{m4c03:prop:torus-mellin}
 Under Standing Assumption~\ref{m4c03:assump:torus-hyp}, for every $\kappa > 0$ and every complex $v$ with $\operatorname{Re} v > 0$,
 \begin{align}
  \Tr \ee^{-T H_\kappa}
@@ -5280,15 +5280,15 @@ Necessity follows directly from Proposition~\ref{m4c03:prop:torus-mellin}. Conve
 In \eqref{eq:torusK} and \eqref{eq:torusM}, the expectation involves the product $M_+ M_-$ of the two chaos masses built from the \emph{same} loop field. Replacing $M_+$ and $M_-$ by independent copies alters the identity.
 \end{remark}
 
-\subsection{A convergent sine-Gordon test in each winding sector}
+\subsection{A convergent Sine-Gordon test in each winding sector}
 
-We next record a continuum heat-trace expansion for compact sine-Gordon in the regime where the space-time integrated imaginary vertex has a finite second moment.
+We next record a continuum heat-trace expansion for compact Sine-Gordon in the regime where the space-time integrated imaginary vertex has a finite second moment.
 
-\begin{assumption}[Finite-variance compact sine-Gordon regime]\label{m4c03:assump:sgtorus-regime}
+\begin{assumption}[Finite-variance compact Sine-Gordon regime]\label{m4c03:assump:sgtorus-regime}
 Throughout this subsection, use the canonical kinetic normalization $\frac{1}{2}\int\abs{\nabla\phi}^2$, spatial circumference $L > 0$, field period $P = 2\pi/g$, coupling parameter $0 < \xi = g^2/(2\pi) < 2$, spatial winding $w \in \Z$, and interaction parameter $\mu \in \R$.
 \end{assumption}
 
-\begin{definition}[Frequency-cutoff compact sine-Gordon operators]\label{m4c03:def:sgtorus-cutoff}
+\begin{definition}[Frequency-cutoff compact Sine-Gordon operators]\label{m4c03:def:sgtorus-cutoff}
 Let $H_{0,w}$ denote the free boson Hamiltonian in winding sector $w$, including the massless Casimir scalar $-\pi/(6L)$ and the classical winding energy $P^2 w^2/(2L)$. Cutting off only the nonconstant spatial modes at frequency $\abs{j} \le J$ defines the bounded vertex operators
 \[
  V_{+,J}(x) = \left(\frac{2\pi}{L}\right)^{\xi/2}
@@ -5399,7 +5399,7 @@ because at equal times the nonzero spatial Fourier modes of $G$ and $D_0$ differ
 By Jensen's inequality for conditional expectation, the uniform exponential moment bounds of Lemma~\ref{m4c03:lem:sgtorus-cauchy} transfer to all cutoffs $J$. Martingale convergence combined with these uniform exponential bounds yields $L^p$ convergence of the exponential interaction weights for every $1 \le p < \infty$. Integrating over the uniform zero mode $q \in [0, 2\pi/g]$ retains only equal powers of $V_+$ and $V_-$, giving the displayed limit of $\Tr S_J(T)$ via \eqref{eq:SGcoeff}.
 \end{proof}
 
-\begin{theorem}[Convergent sine-Gordon torus heat trace]\label{thm:sgtorus}
+\begin{theorem}[Convergent Sine-Gordon torus heat trace]\label{thm:sgtorus}
 Let $0 < \xi = g^2/(2\pi) < 2$, $w \in \Z$, and $\mu \in \R$. As $J \to \infty$, the cutoff heat operators converge in trace norm at every time $T > 0$ to the heat semigroup of a self-adjoint, semibounded Hamiltonian with compact resolvent. Its heat trace is
 \begin{align}
  Z_w(T, \mu)
@@ -5433,8 +5433,8 @@ because $U$ supported on $[0, t]$ converges to $0$ in $L^2$ by integrability of 
 uniform boundedness implies strong continuity of $S(t)$ at $t = 0$. The spectral theorem for strongly continuous self-adjoint semigroups produces the claimed semibounded Hamiltonian, and the trace-class property at positive times implies compact resolvent.
 \end{proof}
 
-\begin{remark}[Testing candidate sine-Gordon heat traces and breakdown at $g^2 = 4\pi$]\label{m4c03:rem:sgtorus-test}
-In the range $0 < g^2 < 4\pi$, any candidate sine-Gordon heat trace that is entire in $\mu$ can be tested by matching its Taylor coefficients to the time-winding sums of \eqref{eq:SGcoeff} at every positive integer $T$, with matching winding sector and bulk subtraction. Proposition~\ref{prop:local-trace} then identifies all eigenvalues with multiplicity. At $g^2 = 4\pi$, the two-point integral in Lemma~\ref{m4c03:lem:sgtorus-moments} diverges and Section~\ref{sec:sgfree} employs a different regularization.
+\begin{remark}[Testing candidate Sine-Gordon heat traces and breakdown at $g^2 = 4\pi$]\label{m4c03:rem:sgtorus-test}
+In the range $0 < g^2 < 4\pi$, any candidate Sine-Gordon heat trace that is entire in $\mu$ can be tested by matching its Taylor coefficients to the time-winding sums of \eqref{eq:SGcoeff} at every positive integer $T$, with matching winding sector and bulk subtraction. Proposition~\ref{prop:local-trace} then identifies all eigenvalues with multiplicity. At $g^2 = 4\pi$, the two-point integral in Lemma~\ref{m4c03:lem:sgtorus-moments} diverges and Section~\ref{sec:sgfree} employs a different regularization.
 \end{remark}
 
 
@@ -5753,8 +5753,8 @@ Substituting $u = \ee^{\gamma c} M_+$ inside the $c$-integral yields $\gamma^{-1
 
 This section extends the ultraviolet energy asymptotics to tuples whose radial zero-label count $N$ grows proportionally to $A = \log(2/(mL))$ and evaluates the leading linear growth of the full thermal trace (Theorem~\ref{thm:thermal-growing} in Subsection~\ref{m4c03:subsec:thermal-tails}). The exact coefficient of $N^2/A^2$ is determined through a periodic variational problem, and the final subsection sharpens the comparison with the primary trace to order-one precision.
 
-\begin{assumption}[Ultraviolet sinh-Gordon scaling parameters]\label{m4c03:assump:thermal-params}
-Throughout Sections~\ref{sec:thermal-growing} and~\ref{sec:thermal-phase}, retain the sinh-Gordon parameters $b = \gamma/2 \in (0, 1)$, $Q = b + b^{-1}$, $a = \pi b^2/(1 + b^2) \in (0, \pi/2)$, $s = \sin a$, and $r = m L > 0$. Set
+\begin{assumption}[Ultraviolet Sinh-Gordon scaling parameters]\label{m4c03:assump:thermal-params}
+Throughout Sections~\ref{sec:thermal-growing} and~\ref{sec:thermal-phase}, retain the Sinh-Gordon parameters $b = \gamma/2 \in (0, 1)$, $Q = b + b^{-1}$, $a = \pi b^2/(1 + b^2) \in (0, \pi/2)$, $s = \sin a$, and $r = m L > 0$. Set
 \[
  A = \log\frac{2}{r},\qquad H = \frac{\pi}{2},\qquad D = H - a,\qquad
  \Delta = H^2 - D^2 = \frac{\pi^2}{Q^2}.
@@ -6508,7 +6508,7 @@ The equivalence in Theorem~\ref{thm:thermal-kac} concerns the order-one constant
 
 % ==================== SLICE 4 ====================
 \monographpart{IV}{Continuum operators and the compact theory}{%
-This part passes from finite-volume trace formulas and perturbative slopes to continuum commuting operators in both models. We first compute first-order kinetic variations around the free-fermion point, establish spectral determinants for compact sine-Gordon at fixed winding and momentum, and resolve close-pair degeneracies in the counting equations. We then construct continuum B\"acklund kernels, derive a quantum dilogarithm form bound and self-adjoint closure for sinh-Gordon, and build the full commuting family of compact sine-Gordon $Q$-operators, fused transfer matrices, canonical Bethe products, and winding-sector extensions.}
+This part passes from finite-volume trace formulas and perturbative slopes to continuum commuting operators in both models. We first compute first-order kinetic variations around the free-fermion point, establish spectral determinants for compact Sine-Gordon at fixed winding and momentum, and resolve close-pair degeneracies in the counting equations. We then construct continuum B\"acklund kernels, derive a quantum dilogarithm form bound and self-adjoint closure for Sinh-Gordon, and build the full commuting family of compact Sine-Gordon $Q$-operators, fused transfer matrices, canonical Bethe products, and winding-sector extensions.}
 
 \section[Cutoff variation of kinetic energy]{Variation of the compact kinetic energy before removing the cutoff}
 
@@ -6626,7 +6626,7 @@ Proposition~\ref{prop:sgbos} concerns derivatives of \eqref{eq:sgbos} at $p = 1$
 \end{remark}
 
 
-\section[Spectral determinants for sine-Gordon]{Spectral determinants for sine-Gordon at fixed winding and momentum}
+\section[Spectral determinants for Sine-Gordon]{Spectral determinants for Sine-Gordon at fixed winding and momentum}
 \label{sec:sgdet}
 
 For $0 < \xi = g^2/(2\pi) < 2$, the torus integrals of Section~\ref{sec:torus} produce scalar entire functions whose zeros recover all interacting eigenvalues, separated by total momentum.
@@ -6734,10 +6734,10 @@ The coefficients of $\mathcal{D}_k$ use only free Green functions, finite-dimens
 \end{remark}
 
 
-\section[Conjugate pairs in sine-Gordon]{A conjugate pair in the sine-Gordon equations}
+\section[Conjugate pairs in Sine-Gordon]{A conjugate pair in the Sine-Gordon equations}
 \label{sec:sgpair}
 
-A close complex pair of roots in the sine-Gordon counting equations exhibits a singular limit at the free-fermion point $p = 1$. Resolving this singularity directly at arbitrary circumference $L$ yields a first-order comparison in a charge sector where the free level is degenerate even for generic $L$.
+A close complex pair of roots in the Sine-Gordon counting equations exhibits a singular limit at the free-fermion point $p = 1$. Resolving this singularity directly at arbitrary circumference $L$ yields a first-order comparison in a charge sector where the free level is degenerate even for generic $L$.
 
 \begin{assumption}[Hole configuration and reference branch]\label{m4c04:ass:sgpair}
 Fix $H \ge 2$, charge $w = H - 2$, parity $\delta = w \bmod 2$, sign $s_0 = (-1)^\delta$, and $H$ distinct allowed labels $I_1, \dots, I_H \in \Z + (1 - \delta)/2$. Put $\ell = ML$, and write $h_j = \operatorname{arsinh}(2\pi I_j/\ell)$ for their free rapidities, $t_j = \tanh h_j$, and $u_j = 1/\cosh h_j$. Call the pure-hole candidate with the same $H$ labels and charge $H$ the reference branch, and denote by $E_{\mathrm{ref}}'$ its derivative from \eqref{eq:sgder}. Both charges $H$ and $H - 2$ share the same momentum lattice $\mathcal{K}_a$.
@@ -6972,16 +6972,16 @@ The partial sum of Corollary~\ref{cor:sgpartial} retains one branch for each set
 \section[Continuum B\"acklund kernel]{A continuum B\"acklund kernel and its commutator}
 \label{sec:backlund-form}
 
-We construct a family of Hermitian forms directly on the continuum sinh-Gordon Hilbert space and establish their weak commutator identity with the Hamiltonian in Theorem~\ref{thm:backlund-commutator}. Differentiating the kernel produces a product of two vertex insertions at coincident points, and the careful joint limit below yields the finite contact factor $\sin(\pi b^2)/(\pi b^2)$ in that term.
+We construct a family of Hermitian forms directly on the continuum Sinh-Gordon Hilbert space and establish their weak commutator identity with the Hamiltonian in Theorem~\ref{thm:backlund-commutator}. Differentiating the kernel produces a product of two vertex insertions at coincident points, and the careful joint limit below yields the finite contact factor $\sin(\pi b^2)/(\pi b^2)$ in that term.
 
 \subsection{The rotated fields and exact cutoff identities}
 
-\begin{definition}[Continuum sinh-Gordon space and test domain]\label{m4c04:def:backlund-space}
+\begin{definition}[Continuum Sinh-Gordon space and test domain]\label{m4c04:def:backlund-space}
 Decompose the periodic field as $\phi = c + \eta$, where $c \in \R$ is the spatial mean and $\eta$ has the centered Gaussian law $\nu_0$ with covariance
 \[
   D_0(x) = -(2\pi)^{-1}\log|2\sin(\pi x/L)|.
 \]
-Set $b^2 = g^2/(8\pi)$ and $\alpha = g/\sqrt{2}$, so that $\alpha^2/(2\pi) = 2b^2$ and $\alpha^2/4 = \pi b^2$. Define the Hilbert space, free Hamiltonian, and sinh-Gordon potential by
+Set $b^2 = g^2/(8\pi)$ and $\alpha = g/\sqrt{2}$, so that $\alpha^2/(2\pi) = 2b^2$ and $\alpha^2/4 = \pi b^2$. Define the Hilbert space, free Hamiltonian, and Sinh-Gordon potential by
 \[
   \mathcal{H} = L^2(\R \times \Omega, \dd c\,\dd\nu_0),
   \qquad
@@ -7119,7 +7119,7 @@ where the lower bound follows from positive smoothing of $D_0$ and the upper bou
 Now take any convergent sequences $x_N \to x$ and $y_N \to y$ with $M \le N$ and $M \to \infty$. Outside small arcs centered at $x$ and $y$, the deterministic multipliers converge uniformly, while on those arcs the expected absolute contribution is uniformly small by the integrable majorants and the unit first moment of the unshifted Wick measures. By the Gaussian averaging operator $\Gamma_N$ applied to bounded deterministic weights outside the arcs, the integrated shifted vertices converge in $L^1(\nu_0)$ at fixed means. Hence the shifted factors $F_{\pm,N}$ converge in probability while remaining bounded by $1$. The translated test polynomials converge coefficientwise and remain uniformly bounded on every fixed finite set of modes. Because the field rotation preserves $\Omega_N(\eta_\phi)\Omega_N(\eta_\psi)$ and the phase defines a unitary operator on $L^2(\nu_0)$ after vacuum conjugation, the integral with separated factors $A(X)B(Y)$ has modulus at most $\|A\|_{L^2(\nu_0)}\|B\|_{L^2(\nu_0)}$ at fixed means. Applying this separated unitary estimate together with dominated convergence in the means shows that $B_{N,M}(x_N, y_N)$ converges to a limit $B(x, y)$ depending continuously on $(x, y)$. Sequential compactness of $[0,L]^2$ upgrades this to uniform convergence.
 \end{proof}
 
-\begin{lemma}[Operator core for the sinh-Gordon Hamiltonian]\label{lem:backlund-core}
+\begin{lemma}[Operator core for the Sinh-Gordon Hamiltonian]\label{lem:backlund-core}
 If $0 < b^2 < 1/4$, then $\mathcal{D}$ is an operator core for the nonnegative form sum $H = H_0 + V$. Moreover, $V_M u \to V u$ in $\mathcal{H}$ for every $u \in \mathcal{D}$.
 \end{lemma}
 
@@ -7172,7 +7172,7 @@ Then, for all $u, w \in \mathcal{D}$,
   \mathcal{Q}(H_0 u, w) - \mathcal{Q}(u, H_0 w)
   + \lim_{M\to\infty}\big(\mathcal{Q}(V_M u, w) - \mathcal{Q}(u, V_M w)\big) = 0,
 \end{equation}
-where the forms containing fixed $V_M$ are defined by the same limit as $N \to \infty$. If $0 < b^2 < 1/4$ and $\mathcal{Q}$ extends to a bounded form on $\mathcal{H}$, then its representing bounded self-adjoint operator commutes with every spectral projection of the sinh-Gordon Hamiltonian $H = H_0 + V$.
+where the forms containing fixed $V_M$ are defined by the same limit as $N \to \infty$. If $0 < b^2 < 1/4$ and $\mathcal{Q}$ extends to a bounded form on $\mathcal{H}$, then its representing bounded self-adjoint operator commutes with every spectral projection of the Sinh-Gordon Hamiltonian $H = H_0 + V$.
 \end{theorem}
 
 \begin{proof}
@@ -7594,14 +7594,14 @@ By Lemma~\ref{m4c04:lem:backlund-confinement}, $H$ has compact resolvent, and on
 \end{proof}
 
 \begin{remark}[Scope of single-kernel closure]\label{m4c04:rem:backlund-closure-scope}
-Theorem~\ref{thm:backlund-closure} establishes a spectral action for each sinh-Gordon B\"acklund kernel separately. It does not yet prove commutation of distinct kernels inside a degenerate eigenspace, a Baxter functional equation, or an energy formula in terms of kernel eigenvalues.
+Theorem~\ref{thm:backlund-closure} establishes a spectral action for each Sinh-Gordon B\"acklund kernel separately. It does not yet prove commutation of distinct kernels inside a degenerate eigenspace, a Baxter functional equation, or an energy formula in terms of kernel eigenvalues.
 \end{remark}
 
 
-\section[Conserved sine-Gordon operators]{Conserved operators for the compact sine-Gordon Hamiltonian}
+\section[Conserved Sine-Gordon operators]{Conserved operators for the compact Sine-Gordon Hamiltonian}
 \label{sec:defect}
 
-In the compact sine-Gordon theory, one can pass from the formal B\"acklund kernel identity directly to commuting self-adjoint operators on the energy eigenspaces without estimating unsmoothed kernels in operator norm. Inserting two kernels inside a thermal heat trace decouples the real parts of the angular covariances on the two intervening arcs, allowing two independent torus fields to control the entire perturbation expansion through the imaginary charges of sine-Gordon.
+In the compact Sine-Gordon theory, one can pass from the formal B\"acklund kernel identity directly to commuting self-adjoint operators on the energy eigenspaces without estimating unsmoothed kernels in operator norm. Inserting two kernels inside a thermal heat trace decouples the real parts of the angular covariances on the two intervening arcs, allowing two independent torus fields to control the entire perturbation expansion through the imaginary charges of Sine-Gordon.
 
 \begin{assumption}[Zero-winding doubled-circle setup]\label{m4c04:ass:defect}
 Fix zero spatial winding ($w = 0$) and coupling $0 < \xi = g^2/(2\pi) < 2$, and double the period of the constant mode to $2P = 4\pi/g$ equipped with normalized Haar measure. Let $R$ denote the unitary half-period translation $(R F)(\phi) = F(\phi + P)$, whose even subspace ($R = +1$) recovers the original period-$P$ space. Using the Fej\'er multipliers $P_N^{\mathrm{F}}$ of Section~\ref{sec:backlund-form}, set
@@ -8480,7 +8480,7 @@ At every rational value of $\xi = g^2/(2\pi)$, infinitely many winding sectors a
 
 % ==================== SLICE 5 ====================
 \monographpart{V}{Real kernels and chiral reflection matrices}{%
-This part upgrades the continuum B\"acklund kernel of the sinh-Gordon model from a weighted quadratic form to a commuting, holomorphically continued family of self-adjoint operators with logarithmic energy-block bounds and exponential decay across the physical strip.
+This part upgrades the continuum B\"acklund kernel of the Sinh-Gordon model from a weighted quadratic form to a commuting, holomorphically continued family of self-adjoint operators with logarithmic energy-block bounds and exponential decay across the physical strip.
 We also establish a finite cyclic lattice Wronskian identity at the two physical heights and a strip-recovery criterion from boundary data.
 Taking the one-sided limit isolates the free chiral kernel, whose circular Ward identities compute all chiral reflection matrices, prove their levelwise commutation for weak coupling, and match the first exponential zero displacement against the apparent-pole differential equations.}
 
@@ -10530,7 +10530,7 @@ For $b^2 < 1/4$, Theorem~\ref{thm:chiral-commute} ensures that $\mathcal{B}_j(p,
 \end{proof}
 
 % ==================== SLICE 6 ====================
-\monographpart{VI}{The first interaction of the two exponential walls}{This part pushes the ultraviolet comparison of the proposed and constructive sinh-Gordon spectra down to the exact scale $\kappa^2$ of the first interaction between the two exponential walls. On the proposed side, subtracting an infinite arithmetic array cancels the bulk scalar term and an alternating bilinear contour flux extracts the first two-wall correction from the one-sided chiral harmonics. On the constructive side, two-wave perturbation theory, angular smoothing across the full subcritical range $0 < \gamma < 2$, discrete integration by parts, and crossing compression matrices match every eigenvalue through the first chiral-level-two energy windows with error $O(\kappa^2/A)$.}
+\monographpart{VI}{The first interaction of the two exponential walls}{This part pushes the ultraviolet comparison of the proposed and constructive Sinh-Gordon spectra down to the exact scale $\kappa^2$ of the first interaction between the two exponential walls. On the proposed side, subtracting an infinite arithmetic array cancels the bulk scalar term and an alternating bilinear contour flux extracts the first two-wall correction from the one-sided chiral harmonics. On the constructive side, two-wave perturbation theory, angular smoothing across the full subcritical range $0 < \gamma < 2$, discrete integration by parts, and crossing compression matrices match every eigenvalue through the first chiral-level-two energy windows with error $O(\kappa^2/A)$.}
 
 \section[Bulk cancellation via an infinite array]{Bulk cancellation by subtracting an infinite array}
 \label{sec:massive-cancel}
@@ -13089,7 +13089,7 @@ Theorems~\ref{thm:g4-chiral-tail}, \ref{thm:g4-vacuum}, and~\ref{thm:g4-chiral-a
 \end{remark}
 
 \monographpart{VIII}{Arbitrary twists and winding sectors}{%
-This part extends the compact sine-Gordon transfer hierarchy to arbitrary spatial windings $w \in \Z$ and arbitrary Bloch phases $\nu \in \R/\Z$ throughout $0 < \xi = g^2/(2\pi) < 2$. An exponential-type bound of at most $2\kappa < \pi$ in the mean momentum permits Carlson interpolation in the twist, yielding fused transfers, rational closures, and scalar Baxter solutions from finite auxiliary paths. Factoring resonant endpoint coefficients through mixed winding intertwiners removes every small-denominator hypothesis and establishes an exact multiset inclusion between high- and low-winding spectra.%
+This part extends the compact Sine-Gordon transfer hierarchy to arbitrary spatial windings $w \in \Z$ and arbitrary Bloch phases $\nu \in \R/\Z$ throughout $0 < \xi = g^2/(2\pi) < 2$. An exponential-type bound of at most $2\kappa < \pi$ in the mean momentum permits Carlson interpolation in the twist, yielding fused transfers, rational closures, and scalar Baxter solutions from finite auxiliary paths. Factoring resonant endpoint coefficients through mixed winding intertwiners removes every small-denominator hypothesis and establishes an exact multiset inclusion between high- and low-winding spectra.%
 }
 
 \section[Arbitrary winding and Bloch transfers]{Transfer operators at arbitrary winding and Bloch phase}
@@ -13097,7 +13097,7 @@ This part extends the compact sine-Gordon transfer hierarchy to arbitrary spatia
 
 The restriction on the Bloch phase in Theorem~\ref{thm:sg-wind} arose from differentiating the Fourier kernel for $Q$. The two-state transfer enjoys a separate structural property that removes this restriction: its mean translations have angle at most $\kappa$ in absolute value, irrespective of the number of vertices. After removing a free Gaussian factor, this supplies an exponential-type bound in the mean momentum.
 
-\begin{assumption}[Compact sine-Gordon winding and twist regime]\label{m4c07:assump:sg-bloch-regime}
+\begin{assumption}[Compact Sine-Gordon winding and twist regime]\label{m4c07:assump:sg-bloch-regime}
 Throughout Parts~VIII and~IX, fix $w \in \Z$ and $0 < \xi = g^2/(2\pi) < 2$, and set
 \[
  P = \frac{2\pi}{g}, \qquad
@@ -13733,10 +13733,10 @@ The dimension-two alternative of Theorem~\ref{thm:sg-screen} cannot in general b
 \end{remark}
 
 \monographpart{IX}{Eigenstates, multiplicities, and energy recovery}{%
-This part establishes generic separation of all compact sine-Gordon eigenlines by their Baxter zeros and fundamental transfer eigenvalues, recovers exact energies and multiplicities from free oscillator matrix elements via finite row compressions, and resolves all remaining opposite-mean resonances through higher-order extremal links. Combining these results produces a complete spectral selection prescription for arbitrary windings and Bloch phases, clarifies the exact counts of one- and two-dimensional scalar solution spaces along varying resonant twists, and isolates why elementary divisibility and growth bounds alone cannot select the physical spectrum.%
+This part establishes generic separation of all compact Sine-Gordon eigenlines by their Baxter zeros and fundamental transfer eigenvalues, recovers exact energies and multiplicities from free oscillator matrix elements via finite row compressions, and resolves all remaining opposite-mean resonances through higher-order extremal links. Combining these results produces a complete spectral selection prescription for arbitrary windings and Bloch phases, clarifies the exact counts of one- and two-dimensional scalar solution spaces along varying resonant twists, and isolates why elementary divisibility and growth bounds alone cannot select the physical spectrum.%
 }
 
-\section[Separating compact states by zeros]{Separation of compact sine-Gordon states by their zeros}
+\section[Separating compact states by zeros]{Separation of compact Sine-Gordon states by their zeros}
 \label{sec:sg-projective}
 
 We return first to zero spatial winding on the doubled circle of Section~\ref{sec:defect}. Sending the bulk interaction to $0$ while holding one of the two jump couplings fixed yields two commuting free operator families. At small charge, a further quadratic scaling drives these operators to explicit Gaussian kernels whose parameter dependence resolves the occupation number of every oscillator frequency in both chiralities.
@@ -13900,7 +13900,7 @@ Any other separating circle yields the same normalized function by the factoriza
 Theorem~\ref{thm:sg-projective} establishes injectivity of the map from physical eigenlines to zero multisets at generic parameters. Determining which formal solutions of the Bethe equations actually correspond to a physical eigenline is addressed in Section~\ref{sec:sg-energy-rows}.
 \end{remark}
 
-\section[Energy recovery from free rows]{Recovering sine-Gordon energies from transfer or zero data}
+\section[Energy recovery from free rows]{Recovering Sine-Gordon energies from transfer or zero data}
 \label{sec:sg-energy-rows}
 
 We next construct a spectral selection test and an exact energy recovery formula built exclusively from free oscillator matrix elements. Because the test incorporates the continuum vertex weights in addition to the zero list, it imposes an infinite constraint strictly stronger than the local Bethe divisibility conditions, while avoiding evaluation of any interacting heat trace or energy determinant.
@@ -14563,7 +14563,7 @@ and declare two candidate data sets equivalent if they generate the same entire 
 \end{definition}
 
 \begin{theorem}[Exact continuum spectrum from the selection prescription]\label{thm:sg-selection}
-For every parameter tuple $(L, \xi, \rho, w, \nu)$ under Standing Assumption~\ref{m4c07:assump:selection-params}, the set of equivalence classes retained by Definition~\ref{m4c07:def:selection-prescription} is nonempty and at most countable. For each retained class, take the positive limiting eigenvalues $x$ of the compact resolvent compression~\eqref{eq:sg-row-compression} counted with multiplicity and assign the energies $x^{-1} - s_0$ (or equivalently use the shift-free complex compression of Remark~\ref{rem:sg-complex-compression} to obtain $E = \ii + x^{-1}$). The multiset union over all retained classes equals precisely the spectrum of the compact continuum sine-Gordon Hamiltonian in the prescribed $(w,\nu)$ fiber.
+For every parameter tuple $(L, \xi, \rho, w, \nu)$ under Standing Assumption~\ref{m4c07:assump:selection-params}, the set of equivalence classes retained by Definition~\ref{m4c07:def:selection-prescription} is nonempty and at most countable. For each retained class, take the positive limiting eigenvalues $x$ of the compact resolvent compression~\eqref{eq:sg-row-compression} counted with multiplicity and assign the energies $x^{-1} - s_0$ (or equivalently use the shift-free complex compression of Remark~\ref{rem:sg-complex-compression} to obtain $E = \ii + x^{-1}$). The multiset union over all retained classes equals precisely the spectrum of the compact continuum Sine-Gordon Hamiltonian in the prescribed $(w,\nu)$ fiber.
 
 Moreover, for each fixed $(L, w, \nu)$, outside a countable exceptional set of $\xi \in (0,2)$ and then a countable exceptional set of $\rho > 0$ depending on $\xi$, the prescription simplifies: every retained class selects a single eigenline whose energy is the scalar quotient~\eqref{eq:sg-energy-from-roots}, each retained class contains a unique zero multiset once the separating circle and Bloch multiplier are fixed, and the exponent $d$ is determined automatically by~\eqref{eq:sg-bethe-prod}. Distinct retained classes carrying equal energy remain counted separately.
 \end{theorem}
@@ -14596,7 +14596,7 @@ Proposition~\ref{prop:sg-spurious} applies to conditions with an unspecified gro
 
 % ==================== SLICE 8 ====================
 \monographpart{X}{Scaling, spectral inclusion, and pressure}{%
-This part develops global comparison principles and large-mass asymptotics for the subcritical sinh-Gordon model on the cylinder.
+This part develops global comparison principles and large-mass asymptotics for the subcritical Sinh-Gordon model on the cylinder.
 We show first that exact one-sided spectral inclusion on any set of radii with a positive finite accumulation point forces full spectral equality with multiplicities, and that all proposed energy branches separate generically in the infrared.
 We then establish Gevrey-two regularity of the constructive heat trace in the charge, derive discrete large-mass and Mellin uniqueness criteria, and prove existence of the bulk free energy density with an error bounded by the perimeter together with Weyl-type gap bounds for individual levels.}
 
@@ -15736,15 +15736,15 @@ The same bounds for bounded $R \ge 1$ follow upon enlarging $C$, using $0 \le P_
 The two trace inequalities at $T$ and $T/2$ now give $\lambda_0 = 2\pi f_\gamma R^2 + O(R)$. Combining this with \eqref{eq:g4-character-gap} and \eqref{eq:g4-weyl-gaps}, and using $n\sqrt{\abs{k}} \le (n^2 + \abs{k})/2$, establishes \eqref{eq:g4-surface-level}. Finally, put $z = A\kappa^q$ in the Mellin integral of Corollary~\ref{cor:g4-sharp-tail}. For large $z$, the trace satisfies $Z_{\mathrm{ph}} = \ee^{-z + O(\sqrt{z})}$, and Cauchy's inequality gives $C\sqrt{z} \le z/\sqrt{v} + C^2\sqrt{v}/4$. The comparison gamma integrals at rates $1 \pm v^{-1/2}$ therefore shift the logarithm by at most $O(\sqrt{v})$ because the gamma shape parameter is $v/q$, while the omitted bounded interval near zero is negligible and Stirling's $O(\log v)$ error is smaller than $O(\sqrt{v})$. This completes the proof.
 \end{proof}
 % ==================== SLICE 9 ====================
-\monographpart{XI}{Chiral levels and physical multiplicities}{We establish uniform right-tail zero exclusion, a common exponential type, and exact chiral energy differences across all free chiral levels of the one-sided sinh-Gordon kernel. Comparing the chiral vacuum at large imaginary momentum with the one-sided ordinary differential equation identifies the vacuum multiplier exactly and classifies all chiral eigenvalues and reflection phases across the full subcritical coupling range. Combining continuum kernel detection, weak-coupling separation by a conserved operator, ultraviolet parity bounds, and a finite-field algebraic discriminant test, we pass from bare energy value inclusions to full physical multiplicities.}
+\monographpart{XI}{Chiral levels and physical multiplicities}{We establish uniform right-tail zero exclusion, a common exponential type, and exact chiral energy differences across all free chiral levels of the one-sided Sinh-Gordon kernel. Comparing the chiral vacuum at large imaginary momentum with the one-sided ordinary differential equation identifies the vacuum multiplier exactly and classifies all chiral eigenvalues and reflection phases across the full subcritical coupling range. Combining continuum kernel detection, weak-coupling separation by a conserved operator, ultraviolet parity bounds, and a finite-field algebraic discriminant test, we pass from bare energy value inclusions to full physical multiplicities.}
 
 \section[Common chiral type and zero exclusion]{No escaping zeros and a common chiral type}
 \label{sec:g4-chiral}
 
 For the one-sided chiral transfer, evaluation at an imaginary spectral argument admits a positive expansion whose vacuum defines a probability measure on piecewise constant two-state paths. We first control the mean occupation of the two states via the zero-free real vacuum at $p = 0$, then insert two additional jumps to establish concentration of every fixed Fourier mode of the occupation, and finally compare all excited chiral levels with the vacuum.
 
-\begin{assumption}[Free one-sided sinh-Gordon chiral parameters]\label{m4c08:assump:g4-chiral}
-Throughout Section~\ref{sec:g4-chiral}, follow the notation of Theorems~\ref{thm:chiral-tq}--\ref{thm:chiral-ends} for the free one-sided chiral kernels, fix $0 < B = b^2 < 1/2$ and $P < \infty$, denote the sinh-Gordon scattering angle by $a = \pi B/(1 + B)$ (distinct from the compact sine-Gordon parameter), and write $\beta = \pi - a$, $H = \pi/2$, $D = H - a$, $s = \sin a$, and
+\begin{assumption}[Free one-sided Sinh-Gordon chiral parameters]\label{m4c08:assump:g4-chiral}
+Throughout Section~\ref{sec:g4-chiral}, follow the notation of Theorems~\ref{thm:chiral-tq}--\ref{thm:chiral-ends} for the free one-sided chiral kernels, fix $0 < B = b^2 < 1/2$ and $P < \infty$, denote the Sinh-Gordon scattering angle by $a = \pi B/(1 + B)$ (distinct from the compact Sine-Gordon parameter), and write $\beta = \pi - a$, $H = \pi/2$, $D = H - a$, $s = \sin a$, and
 \[
  y_* = \frac{\beta}{2},\qquad
  t = t(x) = B^B\Gamma(1 - B)\left(\frac{\ee^x}{4sc}\right)^{1+B},
@@ -16640,7 +16640,7 @@ Fix $0 < b < 1$, a pair of end partitions $\lambda^\pm$, and a constant $C_0 > 0
 \begin{equation}\label{eq:g4-common-quant}
  2QAp + 2\theta(p) - \varphi_+(p) - \varphi_-(p) = n\pi
 \end{equation}
-admits a unique positive root $p$ in a fixed compact interval $[0, P]$ (with $p \ge c_1/A$), coinciding identically with the constructive quantization rule \eqref{eq:uv-branch} lifted from $0$. Moreover, there exist constants $c, C > 0$ such that the sinh-Gordon tuple $k$ with end partitions $\lambda^\pm$ and $n - 1$ zero labels satisfies, uniformly for $1 \le n \le C_0 A$,
+admits a unique positive root $p$ in a fixed compact interval $[0, P]$ (with $p \ge c_1/A$), coinciding identically with the constructive quantization rule \eqref{eq:uv-branch} lifted from $0$. Moreover, there exist constants $c, C > 0$ such that the Sinh-Gordon tuple $k$ with end partitions $\lambda^\pm$ and $n - 1$ zero labels satisfies, uniformly for $1 \le n \le C_0 A$,
 \begin{equation}\label{eq:g4-common-energy}
  \Lambda_k = m + \frac{1}{2}p^2 + O(\ee^{-cA}).
 \end{equation}
@@ -16804,8 +16804,8 @@ In the simultaneous range $0 < b^2 < 1/8$, Theorem~\ref{thm:g4-detection} exclud
 
 We evaluate the weak-coupling limit of an analytically continued conserved B\"acklund operator near the edge of the spectral strip, separating every free massive occupation vector inside each finite cluster at generic circumference and establishing exact spatial-reflection degeneracy of reflected pairs.
 
-\begin{assumption}[Weak-coupling massive sinh-Gordon normalization]\label{m4c08:assump:g4-weakq}
-Throughout Section~\ref{sec:g4-weakq}, consider the real sinh-Gordon theory of \eqref{eq:H-z} with $z = g > 0$ at fixed $m, L > 0$. In the units of Section~\ref{sec:backlund-form}, its interaction strength is
+\begin{assumption}[Weak-coupling massive Sinh-Gordon normalization]\label{m4c08:assump:g4-weakq}
+Throughout Section~\ref{sec:g4-weakq}, consider the real Sinh-Gordon theory of \eqref{eq:H-z} with $z = g > 0$ at fixed $m, L > 0$. In the units of Section~\ref{sec:backlund-form}, its interaction strength is
 \[
  v = \frac{m^2}{g^2}\rho(b^2)\ee^{g^2 d_0/2},\qquad b^2 = \frac{g^2}{8\pi}.
 \]
@@ -16910,7 +16910,7 @@ because $\mathcal{P}$ reverses the Fourier phase $\int_0^L X'Y\,\dd x$, while ap
 Theorem~\ref{thm:g4-weakq} prevents any multiplicity drop in one direction of spectral inclusion for any prescribed finite list of proposed labels once the coupling is sufficiently small, with the threshold allowed to depend on the list.
 
 \begin{corollary}[Full multiplicities from bare set inclusion at small coupling]\label{cor:g4-weak-sets}
-Let $0 < b_* \le 1$. Suppose that for each $b$ in a dense subset of $(0, b_*)$, every proposed sinh-Gordon energy occurs in the physical spectrum \emph{as a value} on a set of $r > 0$ with a finite positive accumulation point (where the sets of radii may depend on $b$ and on the label). Then for every finite list of distinct proposed labels, there exists $b_0 > 0$ such that for all $0 < b < b_0$ and all $r > 0$, those labels are realized in the physical spectrum with their full multiplicities. More precisely, each reflection-symmetric label occurs in the even spatial-reflection sector, and each two-element reflection orbit $\{k, k^\vee\}$ occurs once in the even sector and once in the odd sector.
+Let $0 < b_* \le 1$. Suppose that for each $b$ in a dense subset of $(0, b_*)$, every proposed Sinh-Gordon energy occurs in the physical spectrum \emph{as a value} on a set of $r > 0$ with a finite positive accumulation point (where the sets of radii may depend on $b$ and on the label). Then for every finite list of distinct proposed labels, there exists $b_0 > 0$ such that for all $0 < b < b_0$ and all $r > 0$, those labels are realized in the physical spectrum with their full multiplicities. More precisely, each reflection-symmetric label occurs in the even spatial-reflection sector, and each two-element reflection orbit $\{k, k^\vee\}$ occurs once in the even sector and once in the odd sector.
 \end{corollary}
 
 \begin{proof}
@@ -17011,7 +17011,7 @@ By Lemma~\ref{lem:g4-split}, select a finite real linear combination $C_\ell$ of
 \subsection{Continuation of the finite counts}
 
 \begin{theorem}[From bare proposed value inclusion to full spectral equality]\label{thm:g4-bare}
-Let $0 < b_* \le 1/2$. Suppose that for a dense subset of $b \in (0, b_*)$, every proposed sinh-Gordon energy occurs as a physical eigenvalue on a set of $r > 0$ accumulating in $(0, \infty)$, where the sets of radii may depend on both $b$ and the proposed label and no multiplicity or completeness assumption is made. Then the physical and proposed spectra in \eqref{eq:g4-scaling} coincide with all multiplicities for every $r > 0$ and every $0 < b \le b_*$.
+Let $0 < b_* \le 1/2$. Suppose that for a dense subset of $b \in (0, b_*)$, every proposed Sinh-Gordon energy occurs as a physical eigenvalue on a set of $r > 0$ accumulating in $(0, \infty)$, where the sets of radii may depend on both $b$ and the proposed label and no multiplicity or completeness assumption is made. Then the physical and proposed spectra in \eqref{eq:g4-scaling} coincide with all multiplicities for every $r > 0$ and every $0 < b \le b_*$.
 \end{theorem}
 
 \begin{proof}
@@ -17028,7 +17028,7 @@ Because this holds separately for every finite group $(m_0, n)$ without requirin
 In this final section of Part~XI, we analyze the reverse bare-value inclusion at arbitrary subcritical coupling $0 < b < 1$ via an algebraic characteristic-discriminant criterion on the squared chiral reflection matrices, and verify the criterion explicitly through total angular level $22$ by exact finite-field arithmetic.
 
 \begin{assumption}[Reverse bare-value inclusion and persistent orbit multiplicities]\label{m4c08:assump:g4-reverse}
-Throughout Section~\ref{sec:g4-reverse}, fix $0 < b < 1$ and work with the full spectra under the \emph{reverse} bare-value inclusion: every physical analytic energy branch occurs as a proposed sinh-Gordon value on some set of radii $r > 0$ with a finite positive accumulation point (possibly different for each branch). For each reflection orbit $O$ of proposed labels, let $m_O \ge 0$ denote the number of global physical analytic branches agreeing identically with $O$ as functions of $r$.
+Throughout Section~\ref{sec:g4-reverse}, fix $0 < b < 1$ and work with the full spectra under the \emph{reverse} bare-value inclusion: every physical analytic energy branch occurs as a proposed Sinh-Gordon value on some set of radii $r > 0$ with a finite positive accumulation point (possibly different for each branch). For each reflection orbit $O$ of proposed labels, let $m_O \ge 0$ denote the number of global physical analytic branches agreeing identically with $O$ as functions of $r$.
 \end{assumption}
 
 By the branch continuation argument of Theorem~\ref{thm:g4-inclusion} and the orbit separation of Theorem~\ref{thm:ir-separation}, under Standing Assumption~\ref{m4c08:assump:g4-reverse} every physical branch is assigned to a unique orbit $O$ and counted exactly once, although a priori some $m_O$ might vanish.
@@ -17127,7 +17127,7 @@ The modular calculation in Proposition~\ref{prop:g4-phase-modular} settles a fin
 
 % ==================== SLICE 10 ====================
 \monographpart{XII}{An interacting Baxter equation}{%
-This part constructs an interacting two-parameter transfer identity and derives the entire scalar Baxter equation and constant Wronskian on every simultaneous eigenline of the real sinh-Gordon theory at small charge. In the first nine sections we build ordered matrix-weighted continuum kernels, prove a transfer identity between two real kernels, establish positive driving coefficients and their exact values via two-variable Herglotz monotonicity, exclude escaping zeros by continuation to the free chiral limit, and obtain a canonical projective bijection between all global real-analytic physical branches and the Baxter functions $Q_k$ labeled by two end partitions and a radial integer. In the remaining sections we extract the Hamiltonian energy sandwich from the first transfer corrections, control ordered reversals and multi-reversal paths through damped Bessel tests to prove exact operator equality $H_\kappa = A_\kappa$ (and hence $X_k(r) = \Lambda_k(r)$ with bulk pressure and heat-trace identities for $0 < b^2 \le 1/256$), and establish a thermodynamic mirror identity that removes additive energy ambiguities from gap equality.}
+This part constructs an interacting two-parameter transfer identity and derives the entire scalar Baxter equation and constant Wronskian on every simultaneous eigenline of the real Sinh-Gordon theory at small charge. In the first nine sections we build ordered matrix-weighted continuum kernels, prove a transfer identity between two real kernels, establish positive driving coefficients and their exact values via two-variable Herglotz monotonicity, exclude escaping zeros by continuation to the free chiral limit, and obtain a canonical projective bijection between all global real-analytic physical branches and the Baxter functions $Q_k$ labeled by two end partitions and a radial integer. In the remaining sections we extract the Hamiltonian energy sandwich from the first transfer corrections, control ordered reversals and multi-reversal paths through damped Bessel tests to prove exact operator equality $H_\kappa = A_\kappa$ (and hence $X_k(r) = \Lambda_k(r)$ with bulk pressure and heat-trace identities for $0 < b^2 \le 1/256$), and establish a thermodynamic mirror identity that removes additive energy ambiguities from gap equality.}
 
 \section[Ordered matrix weights in kernels]{Ordered matrix weights in the interacting kernel}
 \label{sec:g4-matrix}
@@ -17135,7 +17135,7 @@ This part constructs an interacting two-parameter transfer identity and derives 
 We return to the two-wall kernel of Section~\ref{sec:realq-exchange}. The next construction uses two independent spectral parameters: one enters as the argument of an ordinary kernel, while the other enters in the off-diagonal entries of an auxiliary matrix. We first construct the ordered matrix version of the continuum form, which allows a spatially ordered product to be moved across an intermediate field one insertion at a time.
 
 \begin{assumption}[Small-charge parameters and circle conventions]\label{m4c09:ass:g4-small-charge}
-Throughout Part~XII, unless explicitly widened in an individual statement (such as Theorem~\ref{thm:g4-decay}, Theorem~\ref{thm:g4-bijection}, Proposition~\ref{prop:g4-radial-kernel}, Corollary~\ref{cor:g4-closed-charge}, or Section~\ref{sec:g4-mirror}), we work in the small-charge real sinh-Gordon regime
+Throughout Part~XII, unless explicitly widened in an individual statement (such as Theorem~\ref{thm:g4-decay}, Theorem~\ref{thm:g4-bijection}, Proposition~\ref{prop:g4-radial-kernel}, Corollary~\ref{cor:g4-closed-charge}, or Section~\ref{sec:g4-mirror}), we work in the small-charge real Sinh-Gordon regime
 \[
   0 < B = b^2 < \frac{1}{256}, \qquad
   t = \frac{g}{2}, \qquad
@@ -18168,7 +18168,7 @@ The real root tuple solving~\textup{(I)} and~\textup{(B)} is real analytic in $r
 \end{proof}
 
 \begin{theorem}[Projective Baxter identification on every physical branch]\label{thm:g4-middle}
-For $0 < b^2 < 1/256$, every real-analytic joint spectral branch of the real sinh-Gordon theory (coming from the simultaneous orthonormal eigenbasis of Lemma~\ref{m4c09:lem:g4-two-angle}) carries a fixed nondecreasing ordered integer tuple $k$ such that
+For $0 < b^2 < 1/256$, every real-analytic joint spectral branch of the real Sinh-Gordon theory (coming from the simultaneous orthonormal eigenbasis of Lemma~\ref{m4c09:lem:g4-two-angle}) carries a fixed nondecreasing ordered integer tuple $k$ such that
 \begin{equation}\label{eq:g4-projective-real}
   F((1+B)z; r) = c(r)\,Q_k(z; r) \qquad (r > 0),
 \end{equation}
@@ -19495,10 +19495,10 @@ By~\eqref{eq:g4-tail-low} and the free expansion, $\norm{(D_N - I)\phi}_2 = O_\p
 Finally, because the damping factor in~\eqref{eq:g4-aux-mid} has modulus at most $1$ at the translated midpoint, $B_{1,N}(\phi_N) \le B_{1,N}(\phi)$. By the single-reversal calculation on finitely many angular blocks, $B_{1,N}(\phi) = \kappa\langle J_N\phi, \phi\rangle/Z_N$, using only angular normal ordering and bounded imaginary mean shifts. In the shifted Fourier pairing~\eqref{eq:g4-tail-pair}, the contour-shifted decay $C_\phi \ee^{-\delta\abs{p}}$ with any $\delta \in (\pi b, \pi/2)$ (available since $\pi b < \pi/16 < \pi/2$) holds also after multiplying by $\ee^{2bdc}$ and dominates $\ee^{\pi b\abs{p}}$. Therefore Lemma~\ref{m4c09:lem:g4-tail-low}(ii) and the divided difference~\eqref{eq:g4-block-diff} permit dominated convergence via~\eqref{eq:g4-block-limit}, proving~\eqref{eq:g4-dampone}.
 \end{proof}
 
-\section[Small-charge sinh-Gordon identification]{Identification of the sinh-Gordon Hamiltonian at small charge}
+\section[Small-charge Sinh-Gordon identification]{Identification of the Sinh-Gordon Hamiltonian at small charge}
 \label{sec:g4-equality}
 
-We now assemble the lower transfer bound of Theorem~\ref{thm:g4-upper} and the reverse damped-test comparison of Sections~\ref{sec:g4-bessel}--\ref{sec:g4-spacings} into an exact energy sandwich identifying the sinh-Gordon Hamiltonian at small charge. Figure~\ref{fig:shg-energy-sandwich} summarizes the full two-sided comparison pipeline and its downstream consequences established in Sections~\ref{sec:g4-equality}--\ref{sec:g4-mirror}.
+We now assemble the lower transfer bound of Theorem~\ref{thm:g4-upper} and the reverse damped-test comparison of Sections~\ref{sec:g4-bessel}--\ref{sec:g4-spacings} into an exact energy sandwich identifying the Sinh-Gordon Hamiltonian at small charge. Figure~\ref{fig:shg-energy-sandwich} summarizes the full two-sided comparison pipeline and its downstream consequences established in Sections~\ref{sec:g4-equality}--\ref{sec:g4-mirror}.
 
 \begin{figure}[htbp]
 \centering
@@ -19610,11 +19610,11 @@ We now assemble the lower transfer bound of Theorem~\ref{thm:g4-upper} and the r
   \draw[arr] (mid.south -| B1.north) -- (B1.north);
   \draw[arr] (mid.south -| B2.north) -- (B2.north);
 \end{tikzpicture}
-\caption{Architecture of the sinh-Gordon Hamiltonian identification sandwich in Sections~\ref{sec:g4-kinetic}--\ref{sec:g4-mirror}. The left branch extracts the pointwise upper bound $X_k\le\Lambda_k$ from unflipped and single-reversal lower tangents, while the right branch uses multiscale damped tests, full Parseval subtraction, and either of two independent multi-reversal bounds to obtain the reverse quadratic-form inequality on a dense core. Together they yield exact operator equality $H_\kappa=A_\kappa$, exact bulk pressure, closed-endpoint spectral equality, and (for all $0<b<1$) elimination of additive energy ambiguities from gap equality.}
+\caption{Architecture of the Sinh-Gordon Hamiltonian identification sandwich in Sections~\ref{sec:g4-kinetic}--\ref{sec:g4-mirror}. The left branch extracts the pointwise upper bound $X_k\le\Lambda_k$ from unflipped and single-reversal lower tangents, while the right branch uses multiscale damped tests, full Parseval subtraction, and either of two independent multi-reversal bounds to obtain the reverse quadratic-form inequality on a dense core. Together they yield exact operator equality $H_\kappa=A_\kappa$, exact bulk pressure, closed-endpoint spectral equality, and (for all $0<b<1$) elimination of additive energy ambiguities from gap equality.}
 \label{fig:shg-energy-sandwich}
 \end{figure}
 
-\begin{theorem}[Exact identification of the small-charge sinh-Gordon Hamiltonian]\label{thm:g4-exact-small}
+\begin{theorem}[Exact identification of the small-charge Sinh-Gordon Hamiltonian]\label{thm:g4-exact-small}
 Let $0 < b^2 < 1/256$, with the mass relation of~\eqref{eq:array-mass}. For every $r > 0$, the physical energy on the joint eigenline assigned to the tuple $k$ by Corollary~\ref{cor:g4-projective-bijection} satisfies
 \begin{equation}\label{eq:g4-equal}
   X_k(r) = \Lambda_k(r)
@@ -19690,7 +19690,7 @@ The weak-measure closure proof of Corollary~\ref{cor:g4-closed-charge} establish
 \section[Pressure of gaps and absolute energy]{The pressure of the proposed gaps and the absolute energy}
 \label{sec:g4-mirror}
 
-We conclude Part~XII by establishing the thermodynamic mirror identity directly for the proposed sinh-Gordon spectrum across the full subcritical range $0 < b < 1$ (Theorem~\ref{thm:g4-mirror}), including the counting of repeated labels, and showing that together with $90^\circ$ torus symmetry it removes any additive energy ambiguity once all excitation gaps agree (Corollary~\ref{cor:g4-gap-absolute}). This proof uses no continuum integral kernel.
+We conclude Part~XII by establishing the thermodynamic mirror identity directly for the proposed Sinh-Gordon spectrum across the full subcritical range $0 < b < 1$ (Theorem~\ref{thm:g4-mirror}), including the counting of repeated labels, and showing that together with $90^\circ$ torus symmetry it removes any additive energy ambiguity once all excitation gaps agree (Corollary~\ref{cor:g4-gap-absolute}). This proof uses no continuum integral kernel.
 
 \begin{assumption}[Mass-unit conventions across the full subcritical range]\label{m4c09:ass:g4-mirror}
 Throughout Section~\ref{sec:g4-mirror}, we take any subcritical coupling $0 < b < 1$ and set $m = 1$, measuring lengths $L$ and inverse temperatures $R$ in mass units. We write $E_k^{\mathrm{T}}(L)$ for the proposed energy~\eqref{eq:ET} evaluated at $r = L$.
@@ -19886,8 +19886,8 @@ The right side is independent of $R > 0$. Because $\Lambda_\varnothing(R) = \fra
 \end{proof}
 
 % ==================== SLICE 12 ====================
-\monographpart{XIII}{Compact sine-Gordon energies and counting equations}{%
-This part develops the scalar counting theory, transfer bounds, and continuum energy identification for the compact sine-Gordon model across the attractive range $0 < g^2 < 4\pi$. In the first eight sections we construct a zero-interaction scalar expansion rule for all joint energy and transfer branches, prove uniform contractive bounds on the fused transfers and a free-circle scalar energy formula, establish two-way correspondences between scalar Baxter products and Destri--de Vega counting equations for real holes, resting breathers, and moving breather arrays, extract the proposed energy from real and strip-edge transfer asymptotics, prove exact circumference scaling, and analyze the compact vacuum radial differential equation and its growing weak-coupling root window. In the middle sections we extend the radial equation to twisted chiral blocks, prove ferromagnetic spin comparisons and Ursell cumulant bounds, reduce the compact energy limit to free chiral transfers via a uniform weak-flip expansion, and identify the physical continuum energy and momentum with the strip-edge limits. In the concluding sections we establish sharp all-sector $Q$-operator and fused transfer estimates, control both infinite tails at rational and irrational couplings through finite-data contractions, and obtain a complete scalar selection and multiplicity formula for the compact spectrum.}
+\monographpart{XIII}{Compact Sine-Gordon energies and counting equations}{%
+This part develops the scalar counting theory, transfer bounds, and continuum energy identification for the compact Sine-Gordon model across the attractive range $0 < g^2 < 4\pi$. In the first eight sections we construct a zero-interaction scalar expansion rule for all joint energy and transfer branches, prove uniform contractive bounds on the fused transfers and a free-circle scalar energy formula, establish two-way correspondences between scalar Baxter products and Destri--de Vega counting equations for real holes, resting breathers, and moving breather arrays, extract the proposed energy from real and strip-edge transfer asymptotics, prove exact circumference scaling, and analyze the compact vacuum radial differential equation and its growing weak-coupling root window. In the middle sections we extend the radial equation to twisted chiral blocks, prove ferromagnetic spin comparisons and Ursell cumulant bounds, reduce the compact energy limit to free chiral transfers via a uniform weak-flip expansion, and identify the physical continuum energy and momentum with the strip-edge limits. In the concluding sections we establish sharp all-sector $Q$-operator and fused transfer estimates, control both infinite tails at rational and irrational couplings through finite-data contractions, and obtain a complete scalar selection and multiplicity formula for the compact spectrum.}
 
 \section[Scalar expansions at zero interaction]{Counting by scalar expansions at zero interaction}
 \label{sec:sg-count-jets}
@@ -21432,13 +21432,13 @@ Finally, the strip Phragm\'en--Lindel\"of argument of Theorem~\ref{thm:sg-contra
 \section[Scaling and zero-coupling branches]{Changing circumference and counting compact branches at zero coupling}
 \label{sec:g4-sinescale}
 
-In the compact sine-Gordon model, the unit-radius change of variables analogous to Section~\ref{sec:g4-inclusion} carries the opposite sign of the anomalous dimension.
+In the compact Sine-Gordon model, the unit-radius change of variables analogous to Section~\ref{sec:g4-inclusion} carries the opposite sign of the anomalous dimension.
 
 \begin{assumption}[Circumference rescaling conventions]\label{m4c10:assump:sinescale}
 Fix the charge, winding, and physical Bloch phase with $0 < \xi = g^2/(2\pi) < 2$. Set $R = L/(2\pi)$ and adopt the additive energy convention of \eqref{eq:bloch-free} including the angular Casimir term $-\pi/(6L)$.
 \end{assumption}
 
-\begin{proposition}[Unit-radius circumference scaling for compact sine-Gordon]\label{prop:g4-sinescale}
+\begin{proposition}[Unit-radius circumference scaling for compact Sine-Gordon]\label{prop:g4-sinescale}
 Under Standing Assumption~\ref{m4c10:assump:sinescale}, at fixed charge $g$, the joint list of $R H$ and transfer functions on the circle of circumference $L = 2\pi R$ equals that at unit radius with rescaled couplings
 \begin{equation}\label{eq:g4-sinescale}
   \mu_{\mathrm{unit}} = \mu R^{2 - \xi/2},
@@ -21451,7 +21451,7 @@ In particular, the transfer spectral parameter $u$ is unchanged. Under a mass la
 Introduce the angular coordinate $\theta = x/R \in [0, 2\pi]$ and identify the mean indices together with the normalized Gaussian oscillators at the two radii. The free angular frequencies $\omega_l = 2\pi l/L = l/R$, the quadratic mean energy $D$ in \eqref{eq:bloch-free}, and the angular Casimir energy all scale by $1/R$. Both the angular covariance and its Wick subtraction at a fixed Fourier cutoff are scale-invariant, as are the winding ramp and the mean translations. Because $v = -2\mu(2\pi/L)^{\xi/2} = -2\mu R^{-\xi/2}$ in Section~\ref{sec:defect}, the coefficient of the unit-circle cosine integral in $R H$ becomes $R^2 v = -2\mu R^{2 - \xi/2}$. In the transfer expansion \eqref{eq:sg-tq-t}, each spatial mark carries one length differential $\dd x = R\,\dd\theta$, replacing $\rho$ by $\rho R$ consistently with \eqref{eq:sg-product}. These identities pass to the heat-regularized operators with rescaled thermal times and hence to every finite spectral block. Substituting $\mu = C(g) M^{2 - \xi/2}$ yields the final statement.
 \end{proof}
 
-Because the free compact spectrum is discrete at zero interaction, a completeness proof from one-sided inclusion can count finite multiplicities directly at $\beta = 0$, avoiding the subtracted heat-trace comparison required in the real sinh-Gordon theory. We record this criterion explicitly so that relabelings of branches across different source descriptions cannot be miscounted as extra states.
+Because the free compact spectrum is discrete at zero interaction, a completeness proof from one-sided inclusion can count finite multiplicities directly at $\beta = 0$, avoiding the subtracted heat-trace comparison required in the real Sinh-Gordon theory. We record this criterion explicitly so that relabelings of branches across different source descriptions cannot be miscounted as extra states.
 
 \begin{proposition}[Zero-coupling multiplicity completeness criterion]\label{prop:g4-compact-cover}
 Work at unit radius with $\beta = \rho^2$. Suppose a proposed list in a fixed physical fiber admits real-analytic energy branches $Y_j(\beta)$ on $\beta > 0$ in the same additive convention, each with a finite limit as $\beta \downarrow 0$. Assume that these limiting values, counted with multiplicity, coincide exactly with the free energies of Section~\ref{sec:sg-count-jets}. Suppose further that for every identical group of $q$ proposed branches, its common energy occurs physically with multiplicity at least $q$ on some subset of strengths accumulating inside $(0, \infty)$ (the accumulation sets need not coincide across groups). Then the proposed spectrum equals the physical spectrum at every $\beta > 0$, including multiplicities.
@@ -22767,7 +22767,7 @@ Thus $\abs{w_n}$ is bounded below on the smaller right half-disk, and the produc
 \label{sec:g4-normalize}
 
 \begin{assumption}[Periodic physical sector with nonnegative winding]\label{m4c10:assump:normalize}
-Work in a periodic physical sector with winding $w \ge 0$, retaining the compact sine-Gordon parameters of Sections~\ref{sec:sg-pure-product} and~\ref{sec:g4-closed}.
+Work in a periodic physical sector with winding $w \ge 0$, retaining the compact Sine-Gordon parameters of Sections~\ref{sec:sg-pure-product} and~\ref{sec:g4-closed}.
 \end{assumption}
 
 We now determine both driving coefficients directly from the physical transfer whenever a canonical product on the counting line is available, without assuming a finite number of holes in advance.
@@ -22808,7 +22808,7 @@ where the $o(1)$ term follows from dominated convergence at fixed $y>0$. By the 
 \section[Edge limits with exceptional roots]{Ordinary edge limits with finitely many exceptional roots}
 \label{sec:g4-ordinary}
 
-This section removes all string-structure and root-regularity hypotheses from the edge-limit theorem for compact sine-Gordon transfer eigenvalues, assuming only that a scalar Baxter solution has finitely many exceptional zeros off the counting line.
+This section removes all string-structure and root-regularity hypotheses from the edge-limit theorem for compact Sine-Gordon transfer eigenvalues, assuming only that a scalar Baxter solution has finitely many exceptional zeros off the counting line.
 
 \begin{assumption}[Twisted counting conventions with arbitrary bounded defects]\label{m4c11:assump:ordinary}
 Fix an arbitrary winding $w \in \Z$ and an arbitrary real twist with effective parameter $\chi$ from~\eqref{eq:bloch-twist}. In the canonical product take $d \in \chi + 2\Z$, and in the phase lift keep the counting parity $\delta = w \bmod 2$ independently of the mean parity. Retain the normalization $c_\tau(X)$ and edge arguments $u_\tau(X)$ of Proposition~\ref{prop:sg-edge-normalized}. Arbitrary defects of the canonical product on a bounded set are permitted, with no string structure or regularity hypothesis on limiting root positions.
@@ -23051,7 +23051,7 @@ We next verify that the free pairing $\langle f, S(0)h \rangle$ is strictly posi
 \end{proof}
 
 \begin{proposition}[Simplicity and real-analytic continuation of the compact ground state]\label{prop:g4-sgground}
-In the periodic physical sector with zero winding and $0 < \xi < 2$, the lowest eigenvalue of the compact sine-Gordon Hamiltonian is simple for every real cosine coupling $v$. Both the ground-state energy and its fundamental transfer eigenvalue are real analytic in $\beta = \rho^2 > 0$ at the physical coupling.
+In the periodic physical sector with zero winding and $0 < \xi < 2$, the lowest eigenvalue of the compact Sine-Gordon Hamiltonian is simple for every real cosine coupling $v$. Both the ground-state energy and its fundamental transfer eigenvalue are real analytic in $\beta = \rho^2 > 0$ at the physical coupling.
 \end{proposition}
 
 \begin{proof}
@@ -25116,7 +25116,7 @@ Fix $0 < g^2 < 4\pi$, $L, \rho > 0$, a winding $w \in \Z$, and a physical Bloch 
   \draw[warmarr] (tail.south) -- (sel.north);
 \end{tikzpicture}
 \caption{Architecture of the attractive-range ($0 < a < 1/2$) compact
-sine-Gordon Baxter construction, fusion-length bounds, finite-exception
+Sine-Gordon Baxter construction, fusion-length bounds, finite-exception
 classification at rational and irrational charges, tail contraction from
 finite data, and scalar multiplicity selection.}
 \label{fig:sg-attractive-baxter}
@@ -25157,7 +25157,7 @@ The weight~\eqref{eq:g4-weight} requires no interacting energies or interacting 
 
 % ==================== SLICE 15 ====================
 \monographpart{XIV}{Spectral identities and continuation in the charge}{%
-This part establishes the full subcritical sinh-Gordon spectrum across $0<b^2<1$. We first survey the real trace identity alongside the compact counting obstructions and compare the ultraviolet estimates governing the two models. We then enlarge the direct real transfer and damped Hamiltonian comparison up to the exchange threshold $0<b^2\le 1/8$. Finally, we prove a local holomorphic covariance-perturbation estimate on shifted dyadic trees to establish quasianalytic and real analytic continuation of the constructive heat trace, identifying the full sinh-Gordon spectrum, its momentum and reflection sectors, and the joint projective Baxter moments throughout $0<b^2<1$.}
+This part establishes the full subcritical Sinh-Gordon spectrum across $0<b^2<1$. We first survey the real trace identity alongside the compact counting obstructions and compare the ultraviolet estimates governing the two models. We then enlarge the direct real transfer and damped Hamiltonian comparison up to the exchange threshold $0<b^2\le 1/8$. Finally, we prove a local holomorphic covariance-perturbation estimate on shifted dyadic trees to establish quasianalytic and real analytic continuation of the constructive heat trace, identifying the full Sinh-Gordon spectrum, its momentum and reflection sectors, and the joint projective Baxter moments throughout $0<b^2<1$.}
 
 \section[Trace identity and compact counting]{The trace identity and the compact counting question}
 \label{sec:remaining}
@@ -25215,7 +25215,7 @@ The ultraviolet comparison of Theorem~\ref{thm:g4-full-window} alone would not y
 
 \begin{definition}[Regular pointwise counting problem and permissive quotient formulation]\label{m4c12:def:compact-counting-problem}
 Fix $0 < g^2 < 4\pi$ and set $\xi = g^2/(2\pi)$.
-Within a prescribed physical fiber of the compact sine-Gordon theory, the pointwise joint counting problem asks for the physical energy together with the entire fundamental transfer function.
+Within a prescribed physical fiber of the compact Sine-Gordon theory, the pointwise joint counting problem asks for the physical energy together with the entire fundamental transfer function.
 A \emph{regular solution} is a configuration satisfying the product hypotheses of Section~\ref{sec:sg-complex}.
 The \emph{permissive quotient formulation} allows common shifted factors, passes to the quotient after canceling those factors, and replaces the simple count by the oriented count of Section~\ref{sec:g5-counting}.
 \end{definition}
@@ -25236,12 +25236,12 @@ Continuation past $g^2 = 4\pi$ uses thermal sums: at fixed order the coefficient
 
 \subsection{Ultraviolet estimates governing the two models}
 
-\begin{remark}[Comparison of ultraviolet thresholds in sinh-Gordon and compact sine-Gordon]\label{m4c12:rem:uv-comparison}
-In the real sinh-Gordon theory, the cylinder construction of \cite{GGV} supplies an operator throughout the entire subcritical range $0 < \gamma = 2b < 2$, and \eqref{eq:g4-scaling} covers all positive circumferences as the interaction strength ranges over $(0, \infty)$.
+\begin{remark}[Comparison of ultraviolet thresholds in Sinh-Gordon and compact Sine-Gordon]\label{m4c12:rem:uv-comparison}
+In the real Sinh-Gordon theory, the cylinder construction of \cite{GGV} supplies an operator throughout the entire subcritical range $0 < \gamma = 2b < 2$, and \eqref{eq:g4-scaling} covers all positive circumferences as the interaction strength ranges over $(0, \infty)$.
 Continuing a spectral identity at fixed $r$ in the charge requires control of high derivatives of the heat trace.
 In \eqref{eq:g5-forest}, the small-scale power gain before arbitrarily small losses is $(p - 1)(2 - \gamma^2 p/2)$, which is strictly positive for some $p > 1$ throughout $0 < b^2 < 1$, whereas at $b^2 = 1$ this argument yields no positive gain.
 
-In compact sine-Gordon, put $a = g^2/(8\pi)$.
+In compact Sine-Gordon, put $a = g^2/(8\pi)$.
 The ultraviolet construction of the finite-volume Euclidean model across the subcritical range \cite{DH} (where the parameter $\beta$ corresponds to $g^2$) defines the limiting interaction.
 For the ordered transfer, however, one must also control collisions along a single spatial circle.
 For example, the two opposite strong jumps in the chord weight in the proof of Proposition~\ref{prop:g4-closed} produce the local integral
@@ -26724,8 +26724,8 @@ The Denjoy--Carleman uniqueness proof at the end of Theorem~\ref{thm:angle-trace
 \section{The subcritical real spectrum}
 \label{sec:g5-full}
 
-\begin{theorem}[Identification of the full subcritical sinh-Gordon spectrum]\label{thm:g5-full}
-For every $0 < b^2 < 1$ and every $r > 0$, in the normalization of \eqref{eq:g4-scaling}, the constructive sinh-Gordon spectrum coincides precisely with the proposed list $\{\Lambda_k(r)\}_k$ including all multiplicities.
+\begin{theorem}[Identification of the full subcritical Sinh-Gordon spectrum]\label{thm:g5-full}
+For every $0 < b^2 < 1$ and every $r > 0$, in the normalization of \eqref{eq:g4-scaling}, the constructive Sinh-Gordon spectrum coincides precisely with the proposed list $\{\Lambda_k(r)\}_k$ including all multiplicities.
 In particular, \eqref{eq:missing-exact} holds for every real $T > 0$.
 \end{theorem}
 
@@ -26977,7 +26977,7 @@ Because these approximations converge on the real intervals by Proposition~\ref{
 
 % ==================== SLICE 16 ====================
 \monographpart{XV}{Compact counting and exceptional configurations}{%
-In this part we resolve the counting integer, additive normalization, and scope of the compact sine-Gordon nonlinear integral equations in the attractive regime $0 < a < 1/2$.
+In this part we resolve the counting integer, additive normalization, and scope of the compact Sine-Gordon nonlinear integral equations in the attractive regime $0 < a < 1/2$.
 First, a boundary-angle limit of a fused transfer operator measures the asymptotic end powers of any real entire Baxter solution, establishing the standard signed count and twist normalization at generic irrational charge, the exact resonance dichotomy, the congruence criterion at rational charge, and an oriented collision-tolerant reconstruction.
 Second, real-twist continuation from the chiral primary realizes every consecutive block of $w$ pure holes at every positive volume and strength, identifying the centered block with the simple winding-$w$ ground state.
 Finally, we construct explicit periodic doublets at rational coupling showing that regular counting products---and even products admitting unrestricted complete orbits at $a = 2/5$---cannot capture all physical joint transfer data without an independent limiting or multiplicity prescription.}
@@ -27666,7 +27666,7 @@ The remaining steps of Theorem~\ref{thm:g4-complete} apply unchanged, and Lemma~
 \section[Consecutive compact hole labels]{Physical realization of consecutive compact hole labels}
 \label{sec:g5-consecutive}
 
-In this section we prove that every consecutive block of $w \ge 1$ pure holes in the periodic compact sine-Gordon theory is realized on a physical joint eigenline at every positive volume and strength, and that the centered block identifies the simple ground state of winding $w$.
+In this section we prove that every consecutive block of $w \ge 1$ pure holes in the periodic compact Sine-Gordon theory is realized on a physical joint eigenline at every positive volume and strength, and that the centered block identifies the simple ground state of winding $w$.
 
 \begin{assumption}[Compact normalization for pure-hole continuation]\label{m4c12:assump:g5-consecutive}
 Throughout Section~\ref{sec:g5-consecutive}, adopt the normalization of Theorem~\ref{thm:g4-sgresult}, setting $0 < a = \xi/4 < 1/2$, $\kappa = \pi a$, $\lambda_0 = 1 - a$, $p = a/\lambda_0$, $\gamma = 1/\lambda_0$, and $\ell = ML$.
@@ -27953,7 +27953,7 @@ The fixed momentum subspace is preserved throughout because its orthogonal proje
 We now specialize to periodic boundary conditions and identify the winding-$w$ ground state.
 
 \begin{theorem}[Physical realization of consecutive compact pure-hole blocks]\label{thm:g5-consecutive}
-Let $w \ge 1$ be the spatial winding in the periodic compact sine-Gordon theory.
+Let $w \ge 1$ be the spatial winding in the periodic compact Sine-Gordon theory.
 For each integer $m \in \Z$, consider the $w$ consecutive pure-hole labels
 \begin{equation}\label{eq:g5-block}
  I_j = m + j - \frac{w + 1}{2},\qquad 1 \le j \le w.
@@ -31822,7 +31822,7 @@ The analytic patches of Proposition~\ref{prop:g6-energy-charts} alone do not sup
 \end{remark}
 
 % ==================== SLICE 19 ====================
-\monographpart{XVIII}{The compact spectrum through the ultraviolet thresholds}{This part extends the compact sine-Gordon thermal construction across the entire range $0 < a < 1$, passing through the ultraviolet thresholds $a_n = 1 - 1/(2n)$. A common positive lattice transfer, dyadic finite-range shell decompositions, and an Ornstein--Uhlenbeck contour deformation yield entire compensated trace bounds and holomorphic charge continuation of relative thermal coefficients. Meromorphic shell continuation fixes the common absolute energy origin, while tilted seams, two-ring contiguity, and local field replacement recover momentum-resolved spectral determinants, limiting time-slice observables, simplicity of the zero-flux vacuum, and Osterwalder--Schrader cyclicity on the infinite cylinder.}
+\monographpart{XVIII}{The compact spectrum through the ultraviolet thresholds}{This part extends the compact Sine-Gordon thermal construction across the entire range $0 < a < 1$, passing through the ultraviolet thresholds $a_n = 1 - 1/(2n)$. A common positive lattice transfer, dyadic finite-range shell decompositions, and an Ornstein--Uhlenbeck contour deformation yield entire compensated trace bounds and holomorphic charge continuation of relative thermal coefficients. Meromorphic shell continuation fixes the common absolute energy origin, while tilted seams, two-ring contiguity, and local field replacement recover momentum-resolved spectral determinants, limiting time-slice observables, simplicity of the zero-flux vacuum, and Osterwalder--Schrader cyclicity on the infinite cylinder.}
 
 \begin{figure}[htbp]
 \centering
@@ -31927,7 +31927,7 @@ The analytic patches of Proposition~\ref{prop:g6-energy-charts} alone do not sup
   \draw[arr] (b4.east) -- (b5.west);
   \draw[arr] (b5.east) -- (b6.west);
 \end{tikzpicture}
-\caption{Architecture of the compact sine-Gordon ultraviolet threshold continuation across $0 < a < 1$ in Part~XVIII. Local scalar subtraction on dyadic finite-range shells and an Ornstein--Uhlenbeck contour deformation carry the subcritical ($0 < a < 1/2$) thermal traces across all thresholds $a_n = 1 - 1/(2n)$, fixing the absolute bulk energy convention by meromorphic shell continuation and reconstructing momentum-resolved spectral determinants, limiting time-slice observables, and the cylinder Osterwalder--Schrader space.}
+\caption{Architecture of the compact Sine-Gordon ultraviolet threshold continuation across $0 < a < 1$ in Part~XVIII. Local scalar subtraction on dyadic finite-range shells and an Ornstein--Uhlenbeck contour deformation carry the subcritical ($0 < a < 1/2$) thermal traces across all thresholds $a_n = 1 - 1/(2n)$, fixing the absolute bulk energy convention by meromorphic shell continuation and reconstructing momentum-resolved spectral determinants, limiting time-slice observables, and the cylinder Osterwalder--Schrader space.}
 \label{fig:sg-threshold-continuation}
 \end{figure}
 
@@ -33597,15 +33597,15 @@ For the correlation decay inequality, consider first finite sums of cylinder wor
 \end{proof}
 
 % ==================== SLICE 20 ====================
-\monographpart{XIX}{Chiral continuation and the two spectral formulas}{We extend the one-ended chiral divisors and two-ended massive scalar jets of compact sine-Gordon across the free-fermion point and through the exceptional couplings in the repulsive interval, after factoring out common resonant exponentials. We then synthesize the complete spectral and momentum prescriptions for both the sinh-Gordon and compact sine-Gordon models on a spatial circle of arbitrary circumference, together with their winding sums, resonant dilation laws, and exact scope boundaries.}
+\monographpart{XIX}{Chiral continuation and the two spectral formulas}{We extend the one-ended chiral divisors and two-ended massive scalar jets of compact Sine-Gordon across the free-fermion point and through the exceptional couplings in the repulsive interval, after factoring out common resonant exponentials. We then synthesize the complete spectral and momentum prescriptions for both the Sinh-Gordon and compact Sine-Gordon models on a spatial circle of arbitrary circumference, together with their winding sums, resonant dilation laws, and exact scope boundaries.}
 
 \section[One-ended repulsive continuation]{Continuation of the one-ended divisors to the repulsive interval}
 \label{sec:g6-repulsive}
 
-We continue the scalar initial data of the compact sine-Gordon model across the repulsive interval, including the common normalization at every pole of the chiral free energy.
+We continue the scalar initial data of the compact Sine-Gordon model across the repulsive interval, including the common normalization at every pole of the chiral free energy.
 
-\begin{assumption}[Subcritical compact sine-Gordon parameters and kernels]\label{m4c15:ass:g6-part19-params}
-Throughout Part~XIX, the compact sine-Gordon coupling parameter satisfies $a = g^2/(8\pi) \in (0,1)$, and we retain
+\begin{assumption}[Subcritical compact Sine-Gordon parameters and kernels]\label{m4c15:ass:g6-part19-params}
+Throughout Part~XIX, the compact Sine-Gordon coupling parameter satisfies $a = g^2/(8\pi) \in (0,1)$, and we retain
 \[
   \kappa = \pi a, \qquad
   \lambda_0 = 1 - a, \qquad
@@ -33973,11 +33973,11 @@ Theorem~\ref{thm:g6-repulsive-jets} establishes the existence and local converge
 We now assemble the complete spectral conclusions for both models, specifying the exact energy convention in each case.
 
 \begin{assumption}[Infinite-cylinder geometry and model conventions]\label{m4c15:ass:g6-final-geom}
-Throughout this section, the time direction is infinite and space is a circle of circumference $L > 0$. The real hyperbolic sinh-Gordon problem (addressed by the two numbered spectral conjectures in~\cite{T}) and the compact sine-Gordon problem (compared with the counting equations of~\cite{DDV} in Section~6 of~\cite{T}) are treated separately under their respective subcritical regimes $0 < b^2 < 1$ and $0 < a = g^2/(8\pi) < 1$.
+Throughout this section, the time direction is infinite and space is a circle of circumference $L > 0$. The real hyperbolic Sinh-Gordon problem (addressed by the two numbered spectral conjectures in~\cite{T}) and the compact Sine-Gordon problem (compared with the counting equations of~\cite{DDV} in Section~6 of~\cite{T}) are treated separately under their respective subcritical regimes $0 < b^2 < 1$ and $0 < a = g^2/(8\pi) < 1$.
 \end{assumption}
 
 \begin{definition}[Absolute compact Hamiltonian normalization]\label{m4c15:def:g6-abs-ham}
-In compact sine-Gordon at coupling $0 < a < 1$, winding $w \in \Z$, and Bloch twist $\nu \in \R/\Z$, write $\sigma = (w, \nu)$ and $\sigma_0 = (0, 0)$. The \emph{absolute sector Hamiltonian} is the shifted operator
+In compact Sine-Gordon at coupling $0 < a < 1$, winding $w \in \Z$, and Bloch twist $\nu \in \R/\Z$, write $\sigma = (w, \nu)$ and $\sigma_0 = (0, 0)$. The \emph{absolute sector Hamiltonian} is the shifted operator
 \[
   H_\sigma^{\mathrm{abs}} = \Hs_\sigma - T^{-1}\log Z_{\sigma_0}^{\mathrm{abs}}(T; \mu)\,\ind,
 \]
@@ -33987,14 +33987,14 @@ where $\Hs_\sigma$ is the sector Hamiltonian of~\eqref{eq:g6-transfer-limit} and
 \begin{theorem}[Energy and completeness on a spatial circle]\label{thm:g6-final}
 For each circumference $L > 0$, the following prescriptions yield the complete energy lists with multiplicities in the specified conventions.
 \begin{enumerate}
-\item In sinh-Gordon with $0 < b^2 < 1$ and the mass convention~\eqref{eq:array-mass}, for every finite nondecreasing integer tuple $k$ (including the empty tuple), solve \textup{(I)} and \textup{(B)} with the lift of Section~\ref{sec:setup}. Retain one copy of the energy and spatial momentum
+\item In Sinh-Gordon with $0 < b^2 < 1$ and the mass convention~\eqref{eq:array-mass}, for every finite nondecreasing integer tuple $k$ (including the empty tuple), solve \textup{(I)} and \textup{(B)} with the lift of Section~\ref{sec:setup}. Retain one copy of the energy and spatial momentum
 \begin{equation}\label{eq:g6-final-real}
   E = m\sum_j \cosh t_j - \frac{m}{2\pi}\int_\R \cosh x\,\log\big(1 + Y_k(x)\big)\,\dd x,
   \qquad
   P = \frac{2\pi}{L}\sum_j k_j.
 \end{equation}
 This is the simultaneous spectral list of $H^{\mathrm{sub}}$ and spatial momentum. The energy in unit-radius constructive units is recovered by~\eqref{eq:g4-scaling}, and the projections of Theorem~\ref{thm:g6-lines} implement the labeling on the physical Hilbert space.
-\item In compact sine-Gordon with $0 < a = g^2/(8\pi) < 1$, fix a winding $w \in \Z$ and a Bloch twist $\nu \in \R/\Z$, choosing a representative of $\nu$, and adopt the absolute convention~\eqref{eq:g6-thermal-abs-germ}. For time $t > 0$, form the input functions on $0 < a < 1/2$ by summing the scalar list of Theorem~\ref{thm:g6-scalar-all} with weight $\exp(-tE + \ii\alpha LP)$, using the complete sums to extract Taylor coefficients at $\mu = 0$. The untranslated reference logarithm supplies~\eqref{eq:g6-thermal-abs-germ} in the reference sector, while for every sector the translated ratios supply~\eqref{eq:g6-thermal-rotcoeff}. Continue these coefficients via Theorems~\ref{thm:g6-thermalabsolute} and~\ref{thm:g6-thermalmomentum}, and evaluate the entire continuation in $\mu$ of the germ~\eqref{eq:g6-thermal-rotgerm}, denoting the resulting function by $\mathcal{Z}(\alpha, t)$. For each $k \in \Z$, set
+\item In compact Sine-Gordon with $0 < a = g^2/(8\pi) < 1$, fix a winding $w \in \Z$ and a Bloch twist $\nu \in \R/\Z$, choosing a representative of $\nu$, and adopt the absolute convention~\eqref{eq:g6-thermal-abs-germ}. For time $t > 0$, form the input functions on $0 < a < 1/2$ by summing the scalar list of Theorem~\ref{thm:g6-scalar-all} with weight $\exp(-tE + \ii\alpha LP)$, using the complete sums to extract Taylor coefficients at $\mu = 0$. The untranslated reference logarithm supplies~\eqref{eq:g6-thermal-abs-germ} in the reference sector, while for every sector the translated ratios supply~\eqref{eq:g6-thermal-rotcoeff}. Continue these coefficients via Theorems~\ref{thm:g6-thermalabsolute} and~\ref{thm:g6-thermalmomentum}, and evaluate the entire continuation in $\mu$ of the germ~\eqref{eq:g6-thermal-rotgerm}, denoting the resulting function by $\mathcal{Z}(\alpha, t)$. For each $k \in \Z$, set
 \begin{align*}
   p_j &= \int_0^1 \ee^{-2\pi\ii(k + \nu w)\alpha} \mathcal{Z}(\alpha, jt)\,\dd\alpha, \\
   d_0 &= 1, \qquad
@@ -34045,8 +34045,8 @@ For a noncompact real zero mode in a periodic potential, the Bloch decomposition
 \begin{proposition}[Circumference dilation and the resonant energy anomaly]\label{m4c15:prop:g6-dilation}
 Let $c > 0$ be a dilation factor.
 \begin{enumerate}
-  \item In the real sinh-Gordon theory, simultaneous dilation $(L, m, \mu) \mapsto (cL, m/c, c^{-2 - 2b^2}\mu)$ preserves $r = mL$, and the energy formula~\eqref{eq:g6-final-real} scales homogeneously by $c^{-1}$.
-  \item In the compact sine-Gordon theory, set $\delta = 2 - 2a$ and fix a sector $(w, \nu, k)$, using the same unit of length for both finite parts. As identities of multisets,
+  \item In the real Sinh-Gordon theory, simultaneous dilation $(L, m, \mu) \mapsto (cL, m/c, c^{-2 - 2b^2}\mu)$ preserves $r = mL$, and the energy formula~\eqref{eq:g6-final-real} scales homogeneously by $c^{-1}$.
+  \item In the compact Sine-Gordon theory, set $\delta = 2 - 2a$ and fix a sector $(w, \nu, k)$, using the same unit of length for both finite parts. As identities of multisets,
   \begin{equation}\label{eq:g6-scale-final}
     c E(cL, \mu) = E(L, c^\delta \mu) +
     \begin{cases}
@@ -34073,19 +34073,19 @@ against $\rho_j Lt/(b - a)$ produces the extra constant Laurent term $-2j c^2 (\
 \begin{remark}[Scope boundaries of the two spectral constructions]\label{m4c15:rem:g6-scope}
 The two parts of Theorem~\ref{thm:g6-final} carry the following exact scope boundaries.
 \begin{enumerate}
-  \item The first formula resolves the spectral conjectures for the subcritical sinh-Gordon Hamiltonian under the mass convention of Section~\ref{sec:ham}. It does not independently identify $m$ through infinite-volume scattering. The projective comparison to the explicit Fourier kernel is established in Theorem~\ref{thm:g6-realcontinuation}. Control of fixed matrix elements in Theorem~\ref{thm:g6-charge} alone does not continue a product with a varying spectral projection, so the normalized spectral family of Corollary~\ref{cor:g6-resolution} is used outside the direct comparison range. Part~XX treats the converse scalar Baxter problem corresponding to Claim~3 of~\cite{T}.
-  \item The second formula is a scalar continuation prescription for the compact sine-Gordon energies that preserves the limiting information of approaching a degenerate parameter from generic parameters. Theorems~\ref{thm:g5-residue-obstruction} and~\ref{thm:g6-energy} clarify why single-parameter counting prescriptions require care even below the first ultraviolet threshold, and the construction does not classify arbitrary singular solutions of the counting equations. The continued chiral functions of Section~\ref{sec:g6-repulsive} and the two-ended germs of Section~\ref{sec:g6-repulsive-jets} are independent scalar results, and the proof of the compact spectrum above does not assume an all-strength physical transfer identity for those germs.
+  \item The first formula resolves the spectral conjectures for the subcritical Sinh-Gordon Hamiltonian under the mass convention of Section~\ref{sec:ham}. It does not independently identify $m$ through infinite-volume scattering. The projective comparison to the explicit Fourier kernel is established in Theorem~\ref{thm:g6-realcontinuation}. Control of fixed matrix elements in Theorem~\ref{thm:g6-charge} alone does not continue a product with a varying spectral projection, so the normalized spectral family of Corollary~\ref{cor:g6-resolution} is used outside the direct comparison range. Part~XX treats the converse scalar Baxter problem corresponding to Claim~3 of~\cite{T}.
+  \item The second formula is a scalar continuation prescription for the compact Sine-Gordon energies that preserves the limiting information of approaching a degenerate parameter from generic parameters. Theorems~\ref{thm:g5-residue-obstruction} and~\ref{thm:g6-energy} clarify why single-parameter counting prescriptions require care even below the first ultraviolet threshold, and the construction does not classify arbitrary singular solutions of the counting equations. The continued chiral functions of Section~\ref{sec:g6-repulsive} and the two-ended germs of Section~\ref{sec:g6-repulsive-jets} are independent scalar results, and the proof of the compact spectrum above does not assume an all-strength physical transfer identity for those germs.
   \item Both spectral statements apply strictly on the open subcritical intervals and make no assertion at criticality $b^2 = 1$ or $a = 1$.
 \end{enumerate}
 \end{remark}
 
-\monographpart{XX}{The scalar Baxter problem and Claim~3}{We resolve the converse scalar Baxter problem for sinh-Gordon on the infinite cylinder without assuming reality, zero locations, or simplicity in advance. Under the uniform open-strip asymptotic condition, we prove reality, infinitesimal uniqueness, local deformation across multiple zeros, zero confinement, and a complete classification bijectively indexed by sorted integer tuples, extending up to the self-dual angle $a = \pi/2$. We contrast this rigidity against uncountable smaller-strip and single-line counterexamples, establish separation by high odd asymptotic coefficients at one end, formulate the heat-regularized operator Wronskian in trace norm, and obtain the normalized Claim~3 correspondence.}
+\monographpart{XX}{The scalar Baxter problem and Claim~3}{We resolve the converse scalar Baxter problem for Sinh-Gordon on the infinite cylinder without assuming reality, zero locations, or simplicity in advance. Under the uniform open-strip asymptotic condition, we prove reality, infinitesimal uniqueness, local deformation across multiple zeros, zero confinement, and a complete classification bijectively indexed by sorted integer tuples, extending up to the self-dual angle $a = \pi/2$. We contrast this rigidity against uncountable smaller-strip and single-line counterexamples, establish separation by high odd asymptotic coefficients at one end, formulate the heat-regularized operator Wronskian in trace norm, and obtain the normalized Claim~3 correspondence.}
 
 \section[Baxter asymptotics at the edges]{Edge control from the Baxter asymptotics}
 \label{sec:g7-strip}
 
 \begin{assumption}[Sinh-Gordon rapidity parameters in Part~XX]\label{m4c15:ass:g7-params}
-Throughout Part~XX we return to the sinh-Gordon rapidity variables of Section~\ref{sec:entire-baxter}, so $a = \pi b^2/(1 + b^2)$ denotes the sinh-Gordon scattering angle rather than the compact sine-Gordon coupling of Part~XIX. Unless explicitly extended to the self-dual endpoint $a = \pi/2$ in Section~\ref{sec:g7-endpoint}, we fix
+Throughout Part~XX we return to the Sinh-Gordon rapidity variables of Section~\ref{sec:entire-baxter}, so $a = \pi b^2/(1 + b^2)$ denotes the Sinh-Gordon scattering angle rather than the compact Sine-Gordon coupling of Part~XIX. Unless explicitly extended to the self-dual endpoint $a = \pi/2$ in Section~\ref{sec:g7-endpoint}, we fix
 \[
   H = \frac{\pi}{2}, \qquad
   0 < a < H, \qquad
@@ -35581,7 +35581,7 @@ Theorem~\ref{thm:g7-classification} identifies $\cQ_{a,r}/\{\pm 1\}$ bijectively
            fit={(7.55, \n1) (14.35, 9.65)}, inner sep=0pt] {};
   \end{scope}
 \end{tikzpicture}
-\caption{Contrast between the uniform open-strip classification (left) and the strictly smaller-strip counterexample regime (right) for the sinh-Gordon Baxter Wronskian. Uniform control up to $|\operatorname{Im} z| = \pi/2$ kills the entire antiperiodic term $h$, yielding reality, zero confinement, the normalized Claim~3 bijection, and the heat-regularized operator Wronskian. Restricting condition~\textup{(Q2)} to closed substrips $|\operatorname{Im} z| \le \pi/2 - \eta$ leaves uncontrolled boundary collars that admit uncountably many additional positive zero-free solutions matching all asymptotic vacuum coefficients at both ends.}
+\caption{Contrast between the uniform open-strip classification (left) and the strictly smaller-strip counterexample regime (right) for the Sinh-Gordon Baxter Wronskian. Uniform control up to $|\operatorname{Im} z| = \pi/2$ kills the entire antiperiodic term $h$, yielding reality, zero confinement, the normalized Claim~3 bijection, and the heat-regularized operator Wronskian. Restricting condition~\textup{(Q2)} to closed substrips $|\operatorname{Im} z| \le \pi/2 - \eta$ leaves uncontrolled boundary collars that admit uncountably many additional positive zero-free solutions matching all asymptotic vacuum coefficients at both ends.}
 \label{fig:wronskian-strip}
 \end{figure}
 
@@ -35616,7 +35616,7 @@ Two changes alter the conclusion of Corollary~\ref{cor:g7-claim}:
   \item Counting both signs $+Q$ and $-Q$ literally doubles every eigenline multiplicity.
   \item Imposing condition~\textup{(Q2)} only on strictly smaller substrips $|\operatorname{Im} z| \le H - \eta$ admits uncountably many additional normalized solutions by Theorems~\ref{thm:g7-weak-counter} and~\ref{thm:g7-all-data}, so that even the complete sequence of vacuum asymptotic coefficients at both ends fails to isolate the vacuum line (Figure~\ref{fig:wronskian-strip}).
 \end{enumerate}
-Neither caveat affects the separate compact sine-Gordon spectral construction of Part~XIX.
+Neither caveat affects the separate compact Sine-Gordon spectral construction of Part~XIX.
 \end{remark}
 % =====================================================================
 % Back Matter: Categorized Notation Index and Unified Bibliography
@@ -35627,7 +35627,7 @@ Neither caveat affects the separate compact sine-Gordon spectral construction of
 \section*{Notation Index}
 \markboth{Notation Index}{}
 
-The table below collects the principal recurring symbols across Parts~I--XX together with their definitions and primary locations. Because sinh-Gordon and compact sine-Gordon use distinct standard parameters in the literature, the two conventions for $a$ and $\kappa$ are listed explicitly.
+The table below collects the principal recurring symbols across Parts~I--XX together with their definitions and primary locations. Because Sinh-Gordon and compact Sine-Gordon use distinct standard parameters in the literature, the two conventions for $a$ and $\kappa$ are listed explicitly.
 
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{9.2cm}>{\raggedright\arraybackslash}p{2.9cm}@{}}
 \toprule
@@ -35648,29 +35648,29 @@ $L$, $R = L/(2\pi)$ & Spatial circle circumference and radius on $\R \times (\R/
 $\phi$, $\phi_{\mathrm{T}}$, $\phi_{\mathrm{GGV}}$ & Kinetic field ($\frac{1}{2}\int \abs{\nabla\phi}^2$), Teschner field $\sqrt{8\pi}\,\phi$, and GGV field $\sqrt{2\pi}\,\phi$ & Sec.~\ref{sec:setup} \\
 $g$, $b^2 = g^2/(8\pi)$ & Subcritical coupling ($0 < b^2 < 1$) and self-dual point $b^2 = 1$ ($a = \pi/2$) & Secs.~\ref{sec:setup}, \ref{sec:g7-endpoint} \\
 $m$, $r = mL$ & Sinh-Gordon physical mass scale and dimensionless circumference & Secs.~\ref{sec:setup}, \ref{sec:array} \\
-$a$ (sinh-Gordon) & Scattering angle $a = \pi b^2/(1+b^2) \in (0, \pi/2]$ (Parts~I--II, XX) & Secs.~\ref{sec:setup}, \ref{sec:g7-strip} \\
-$a$ (sine-Gordon) & Compact coupling $a = b^2 = g^2/(8\pi) \in (0, 1)$, attractive on $(0, 1/2)$ and repulsive on $(1/2, 1)$ & Parts~XIII--XIX \\
+$a$ (Sinh-Gordon) & Scattering angle $a = \pi b^2/(1+b^2) \in (0, \pi/2]$ (Parts~I--II, XX) & Secs.~\ref{sec:setup}, \ref{sec:g7-strip} \\
+$a$ (Sine-Gordon) & Compact coupling $a = b^2 = g^2/(8\pi) \in (0, 1)$, attractive on $(0, 1/2)$ and repulsive on $(1/2, 1)$ & Parts~XIII--XIX \\
 $p$, $\xi$ & Sine-Gordon DDV parameter $p = a/(1-a)$ and $\xi = \pi p$ (or $\xi = 4a$ in Part~XVII) & Secs.~\ref{sec:sgcount}, \ref{sec:g6-massive-jets} \\
-$\kappa$ (sinh-Gordon) & Unit-radius interaction coefficient $\mu_{\sh} R^{2+2b^2}$ (Parts~II--XII) & Secs.~\ref{sec:array}, \ref{sec:g4-bulk} \\
-$\kappa$ (sine-Gordon) & Chiral shift parameter $\kappa = g^2/8 = \pi a$ (Parts~IV, VIII--IX, XIII--XIX) & Secs.~\ref{sec:sg-tq}, \ref{sec:sg-wind} \\
+$\kappa$ (Sinh-Gordon) & Unit-radius interaction coefficient $\mu_{\sh} R^{2+2b^2}$ (Parts~II--XII) & Secs.~\ref{sec:array}, \ref{sec:g4-bulk} \\
+$\kappa$ (Sine-Gordon) & Chiral shift parameter $\kappa = g^2/8 = \pi a$ (Parts~IV, VIII--IX, XIII--XIX) & Secs.~\ref{sec:sg-tq}, \ref{sec:sg-wind} \\
 $\Wick{\cdot}{R}$, $\wick{\cdot}$ & Normal (Wick) ordering with respect to the circle or Gaussian covariance & Secs.~\ref{sec:setup}, \ref{sec:torus} \\
 $H^{\sub}$, $H_\kappa$, $P$ & Subtracted Hamiltonian, unit-radius constructive Hamiltonian, and spatial momentum $2\pi K/L$ & Secs.~\ref{sec:setup}, \ref{sec:g4-equality}, \ref{sec:g6-final} \\[5pt]
 
 \multicolumn{3}{@{}l}{\textbf{\color{accent}Sinh-Gordon TBA, Baxter functions, and integral kernels}} \\[2pt]
-$k = (k_1 \le \dots \le k_M)$ & Finite sorted integer label indexing sinh-Gordon eigenstates & Secs.~\ref{sec:setup}, \ref{sec:g4-bijection} \\
+$k = (k_1 \le \dots \le k_M)$ & Finite sorted integer label indexing Sinh-Gordon eigenstates & Secs.~\ref{sec:setup}, \ref{sec:g4-bijection} \\
 $t_j$, $Y_k(x)$, $\Lambda_k$ & Real rapidities solving (I)--(B), TBA pseudoenergy exponential, and proposed energy & Secs.~\ref{sec:setup}, \ref{sec:entire-baxter} \\
-$Q_k(z)$, $T_k(z)$, $W$ & Entire sinh-Gordon Baxter function, transfer eigenvalue, and Baxter Wronskian & Secs.~\ref{sec:entire-baxter}, \ref{sec:g4-wronskian} \\
+$Q_k(z)$, $T_k(z)$, $W$ & Entire Sinh-Gordon Baxter function, transfer eigenvalue, and Baxter Wronskian & Secs.~\ref{sec:entire-baxter}, \ref{sec:g4-wronskian} \\
 $B_N(T)$ & Liouville gluing heat approximant on $N$ single-exponential segments & Sec.~\ref{sec:glue-exact} \\
 $R_h(p)$, $J$, $W(p)$ & Chiral reflection matrix on level $h$, parity involution, and level-$2$ intertwiner & Secs.~\ref{sec:array-two}, \ref{sec:chiral-mellin} \\
 $\mathcal{B}_\gamma$, $d_*(p)$, $\mathcal{G}_b$ & Two-wall interaction bilinear form, level-$1$ eigenvalue shift, and power-gap coefficient & Secs.~\ref{sec:chiral-first}, \ref{sec:massive-primary} \\
 $Q(u)$, $\mathbf{Q}(z)$, $P_k$ & Fourier integral kernel, spectral Baxter operator, and rank-one eigenline projections & Secs.~\ref{sec:realq-cut}, \ref{sec:g6-lines} \\
 $\mathcal{Q}_{a,r}/\{\pm 1\}$ & Sign classes of normalized entire Wronskian solutions with uniform open-strip asymptotics & Secs.~\ref{sec:g7-classification}, \ref{sec:g7-physical} \\[5pt]
 
-\multicolumn{3}{@{}l}{\textbf{\color{accent}Compact sine-Gordon, counting equations, and ultraviolet thresholds}} \\[2pt]
+\multicolumn{3}{@{}l}{\textbf{\color{accent}Compact Sine-Gordon, counting equations, and ultraviolet thresholds}} \\[2pt]
 $w \in \Z$, $\nu \in \R/\Z$ & Compact field winding number and quasiperiodic Bloch twist phase & Secs.~\ref{sec:sgcount}, \ref{sec:sg-wind} \\
 $T_m(u)$, $Q(u)$, $t_f(u)$ & Fused compact transfer operators, Baxter operators, and candidate scalar transfer & Secs.~\ref{sec:sg-tq}, \ref{sec:sg-fusion} \\
 $Z(u)$, $I_j$, $h_j$ & DDV counting function, integer hole/root quantum numbers, and real hole positions & Secs.~\ref{sec:sgcount}, \ref{sec:g5-counting} \\
-$a_n = 1 - 1/(2n)$ & Sequence of compact sine-Gordon ultraviolet thresholds approaching $a = 1$ & Secs.~\ref{sec:g6-thermalloc}--\ref{sec:g6-thermalabsolute} \\
+$a_n = 1 - 1/(2n)$ & Sequence of compact Sine-Gordon ultraviolet thresholds approaching $a = 1$ & Secs.~\ref{sec:g6-thermalloc}--\ref{sec:g6-thermalabsolute} \\
 $D_{w,\nu,P}(z, t)$ & Momentum-resolved entire compact spectral determinant across $0 < a < 1$ & Secs.~\ref{sec:sgdet}, \ref{sec:g6-thermalmomentum} \\
 $\mathcal{H}_{\mathrm{OS}}$, $T_t$, $\Phi_f$ & Osterwalder--Schrader ground-state space, limiting compact transfer, and time-slice fields & Secs.~\ref{sec:g6-thermalfields}--\ref{sec:g6-thermalirreducible} \\
 \end{longtable}
@@ -35693,7 +35693,7 @@ G.~Baverez, C.~Guillarmou, A.~Kupiainen, R.~Rhodes, and V.~Vargas,
 
 \bibitem{DDV}
 C.~Destri and H.~J.~de~Vega,
-\emph{Non linear integral equation and excited-states scaling functions in the sine-Gordon model},
+\emph{Non linear integral equation and excited-states scaling functions in the Sine-Gordon model},
 Nuclear Physics~B \textbf{504} (1997), 621--664,
 \href{https://arxiv.org/abs/hep-th/9701107}{arXiv:hep-th/9701107}.
 
@@ -35705,7 +35705,7 @@ Letters in Mathematical Physics \textbf{114} (2024), 136,
 
 \bibitem{DH}
 J.~Dimock and T.~R.~Hurd,
-\emph{Construction of the two-dimensional sine-Gordon model for $\beta < 8\pi$},
+\emph{Construction of the two-dimensional Sine-Gordon model for $\beta < 8\pi$},
 Communications in Mathematical Physics \textbf{156} (1993), 547--580.
 
 \bibitem{FLS}
@@ -35715,13 +35715,13 @@ P.~Fendley, F.~Lesage, and H.~Saleur,
 
 \bibitem{FRTodd}
 G.~Feverati, F.~Ravanini, and G.~Tak\'acs,
-\emph{Scaling functions in the odd charge sector of sine-Gordon/massive Thirring theory},
+\emph{Scaling functions in the odd charge sector of Sine-Gordon/massive Thirring theory},
 Physics Letters~B \textbf{444} (1998), 442--450,
 \href{https://arxiv.org/abs/hep-th/9807160}{arXiv:hep-th/9807160}.
 
 \bibitem{FRT}
 G.~Feverati, F.~Ravanini, and G.~Tak\'acs,
-\emph{Nonlinear integral equation and finite volume spectrum of sine-Gordon theory},
+\emph{Nonlinear integral equation and finite volume spectrum of Sine-Gordon theory},
 Nuclear Physics~B \textbf{540} (1999), 543--586,
 \href{https://arxiv.org/abs/hep-th/9805117}{arXiv:hep-th/9805117}.
 
@@ -35737,7 +35737,7 @@ C.~Guillarmou, A.~Kupiainen, R.~Rhodes, and V.~Vargas,
 
 \bibitem{HegSG}
 \'A.~Heged\H{u}s,
-\emph{On the finite volume expectation values of local operators in the sine-Gordon model},
+\emph{On the finite volume expectation values of local operators in the Sine-Gordon model},
 Nuclear Physics~B \textbf{948} (2019), 114749,
 \href{https://doi.org/10.1016/j.nuclphysb.2019.114749}{doi:10.1016/j.nuclphysb.2019.114749}.
 
@@ -35749,7 +35749,7 @@ Journal of Mathematical Physics \textbf{56} (2015), 091902,
 
 \bibitem{LZsg}
 S.~Lukyanov and A.~Zamolodchikov,
-\emph{Exact expectation values of local fields in quantum sine-Gordon model},
+\emph{Exact expectation values of local fields in quantum Sine-Gordon model},
 Nuclear Physics~B \textbf{493} (1997), 571--587,
 \href{https://arxiv.org/abs/hep-th/9611238}{arXiv:hep-th/9611238}.
 
@@ -35776,7 +35776,7 @@ Communications in Mathematical Physics \textbf{102} (1986), 679--686,
 
 \bibitem{T}
 J.~Teschner,
-\emph{On the spectrum of the sinh-Gordon model in finite volume},
+\emph{On the spectrum of the Sinh-Gordon model in finite volume},
 Nuclear Physics~B \textbf{799} (2008), 403--429,
 \href{https://doi.org/10.1016/j.nuclphysb.2008.01.021}{doi:10.1016/j.nuclphysb.2008.01.021}.
 

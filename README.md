@@ -6,6 +6,7 @@ Research manuscripts on integrable two-dimensional Euclidean quantum field theor
 
 ## Contents
 
+0. **`centaurs.pdf`** — *End of the age of centaurs?* (overview article, experimental methodology, prompt transcripts, and multi-round independent verification transcripts)
 1. **`Exceptional E8 Lie symmetry in the 2d Ising model/`**
    - Cleaned exposition: `E8-Toda-Ising-Conjecture.pdf` (`.tex`)
    - Astra exposition & archive: `Astra exposition/magnetic-ising-e8.pdf` (`.tex`), `magnetic-ising-e8-review.pdf`, `magnetic-ising-e8-source.zip`
